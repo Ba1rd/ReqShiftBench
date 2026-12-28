@@ -1,4 +1,10 @@
-# SkillEvoBench v0.13.0-pilot.1 · 银行月结
+# SkillEvoBench v0.13.0-pilot.2 · 金融、科算与政企
+
+从 [三份原始 Skill](verticals/workflows.json) 的实际步骤构建 [经营差异、通道标定和履约凭证核查](verticals/README.md)。本批包括三个需求事件，原始集和变化集各九份作业，另有九对离线对照。
+
+本次材料全部位于 [verticals](verticals/) 下。请先读[构建与核查方法](verticals/METHOD.md)，评测时仅发放单题材料和分配的原件。
+
+## 历史试点 v0.13.0-pilot.1 · 银行月结
 
 同一笔款先入账又被部分冲回，客户在另一账户的在途款还需要主管跟进吗？两张收单都能用同一条流水时，一份看似可行的核销底稿能否通过整批核对？本版用两个需求变化事件观察这些问题。
 

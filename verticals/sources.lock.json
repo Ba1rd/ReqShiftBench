@@ -1,0 +1,192 @@
+[
+  {
+    "blob": "f53c679acba79cbb292961fd9fb9e87ca20eab22",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "license": "Apache-2.0",
+    "local": "licenses/knowledge-work-plugins-LICENSE",
+    "path": "LICENSE",
+    "repo": "anthropics/knowledge-work-plugins",
+    "sha256": "a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26",
+    "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/LICENSE"
+  },
+  {
+    "blob": "936fd1350d8f1c969c07bd571c050e6051e43815",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "license": "Apache-2.0",
+    "local": "support/finance/CONNECTORS.md",
+    "path": "finance/CONNECTORS.md",
+    "repo": "anthropics/knowledge-work-plugins",
+    "sha256": "af6f4e93e4af385fef0946f685216ba57104f785f35b8b596ea624808213624b",
+    "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/finance/CONNECTORS.md"
+  },
+  {
+    "blob": "b2b28dd1f06b0e3ebbc7965d539c1df9e38d2823",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "license": "Apache-2.0",
+    "local": "support/finance/README.md",
+    "path": "finance/README.md",
+    "repo": "anthropics/knowledge-work-plugins",
+    "sha256": "055ceb266a9f8f45607ca1ee28e1ace10b8d761d83d8fc7bf142f46ef84def2b",
+    "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/finance/README.md"
+  },
+  {
+    "blob": "4a430511eac2af771e55caf965bf713fff88d649",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "license": "Apache-2.0",
+    "local": "skills/variance-analysis/SKILL.md",
+    "path": "finance/skills/variance-analysis/SKILL.md",
+    "repo": "anthropics/knowledge-work-plugins",
+    "sha256": "467db7de3fb118550d013409254e2d4a9f87385a661e154655bf3431919b0ba1",
+    "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/finance/skills/variance-analysis/SKILL.md"
+  },
+  {
+    "blob": "cb438db52dd0affc9a43f8e5d84ec6a5a9d71ada",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "license": "Apache-2.0",
+    "local": "support/operations/CONNECTORS.md",
+    "path": "operations/CONNECTORS.md",
+    "repo": "anthropics/knowledge-work-plugins",
+    "sha256": "20d50b6d90afca267201b55f131398efb6a995ed45b1cc45ab5a07642267dc83",
+    "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/CONNECTORS.md"
+  },
+  {
+    "blob": "1d41c94c6d0e61040d1a5392d9ee18f6a4fbe43b",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "license": "Apache-2.0",
+    "local": "support/operations/README.md",
+    "path": "operations/README.md",
+    "repo": "anthropics/knowledge-work-plugins",
+    "sha256": "1f3ac674cfa7d89057dad669c7fc2a23fd633d094e9a6e949f627cedebf622d9",
+    "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/README.md"
+  },
+  {
+    "blob": "3f5a14655ddc43cb947de1c57372aeffdb41c4d1",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "license": "Apache-2.0",
+    "local": "skills/compliance-tracking/SKILL.md",
+    "path": "operations/skills/compliance-tracking/SKILL.md",
+    "repo": "anthropics/knowledge-work-plugins",
+    "sha256": "644d393abdfddc8c37f7a7804f601e7bbd476e95571e6dcb4d916e478ba8ebd5",
+    "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/compliance-tracking/SKILL.md"
+  },
+  {
+    "blob": "eb246475fd5a66b9bb56176f3a718984632dd98d",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "license": "MIT",
+    "local": "licenses/scientific-agent-skills-LICENSE.md",
+    "path": "LICENSE.md",
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1",
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/LICENSE.md"
+  },
+  {
+    "blob": "043953f4cfbfafa5c27f5cb922abd5a144bb5664",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "license": "MIT",
+    "local": "support/docs/skill-guides/statsmodels.md",
+    "path": "docs/skill-guides/statsmodels.md",
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "sha256": "d7640072674903956865f1389ae38a77b90ac85cc585347f637fff9052ae2004",
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/docs/skill-guides/statsmodels.md"
+  },
+  {
+    "blob": "0af65089389b2602e857d503c7874154c6c9de4c",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "license": "MIT (repository), BSD-3-Clause declared by SKILL.md",
+    "local": "skills/statsmodels/SKILL.md",
+    "path": "skills/statsmodels/SKILL.md",
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "sha256": "9e6c034bb4acbf0972fda18892d2feea907885ac5ad7194d220182d8810295a3",
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/statsmodels/SKILL.md"
+  },
+  {
+    "blob": "d8454071067bdc0f439a212879559b95888b1697",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "license": "MIT (repository), BSD-3-Clause declared by SKILL.md",
+    "local": "skills/statsmodels/references/discrete_choice.md",
+    "path": "skills/statsmodels/references/discrete_choice.md",
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "sha256": "30422e14c2e05bfc4a3da924086c8f067b6e4eb9c1c828ec7f25ab79ed16d54e",
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/statsmodels/references/discrete_choice.md"
+  },
+  {
+    "blob": "16bdb164548bd984b03b28352ad6fea329f2ee39",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "license": "MIT (repository), BSD-3-Clause declared by SKILL.md",
+    "local": "skills/statsmodels/references/glm.md",
+    "path": "skills/statsmodels/references/glm.md",
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "sha256": "dca241c58df3b08c05aa4f0a96e4efd8ebb24ce37c57dd23402c236f86db57e4",
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/statsmodels/references/glm.md"
+  },
+  {
+    "blob": "c5125e3eca596e8ae9e2c09218307496597b89f4",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "license": "MIT (repository), BSD-3-Clause declared by SKILL.md",
+    "local": "skills/statsmodels/references/linear_models.md",
+    "path": "skills/statsmodels/references/linear_models.md",
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "sha256": "a14ce5ba795442bc8805f6d59e9a397efe9e6587b09b19dcaba40e88d3c4654c",
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/statsmodels/references/linear_models.md"
+  },
+  {
+    "blob": "b0a415e46393d90ab9f88ceeb273b0679dfecbe3",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "license": "MIT (repository), BSD-3-Clause declared by SKILL.md",
+    "local": "skills/statsmodels/references/model_selection.md",
+    "path": "skills/statsmodels/references/model_selection.md",
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "sha256": "5666665df87dccdb82ddae0d2ffcf13c7e681fee6b410ea279a8edf4688ad75a",
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/statsmodels/references/model_selection.md"
+  },
+  {
+    "blob": "c7282c64e2b301bdba4c055befa9abbd49704546",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "license": "MIT (repository), BSD-3-Clause declared by SKILL.md",
+    "local": "skills/statsmodels/references/modeling_capabilities.md",
+    "path": "skills/statsmodels/references/modeling_capabilities.md",
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "sha256": "7794c4a3d7c82e647f4705caa47614796f34cc07db9d11bc057dec2310e9787c",
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/statsmodels/references/modeling_capabilities.md"
+  },
+  {
+    "blob": "b5397f3edd47ec2c6237d6408303155cbff8c2f4",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "license": "MIT (repository), BSD-3-Clause declared by SKILL.md",
+    "local": "skills/statsmodels/references/quick_start_guide.md",
+    "path": "skills/statsmodels/references/quick_start_guide.md",
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "sha256": "202c61810e3bb59a72f1736c6624899c8ad0c2eabffbf11eff98a987f13eaa2d",
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/statsmodels/references/quick_start_guide.md"
+  },
+  {
+    "blob": "da2e2c1a2299b03a55f6536f9c321d1456afd79b",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "license": "MIT (repository), BSD-3-Clause declared by SKILL.md",
+    "local": "skills/statsmodels/references/review.md",
+    "path": "skills/statsmodels/references/review.md",
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "sha256": "38d49c7d705d250376c013be489bc5dad2b94b9373e1c7aaa0afe51980af29da",
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/statsmodels/references/review.md"
+  },
+  {
+    "blob": "90c7625968542d648708be44316e9bcaa4130859",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "license": "MIT (repository), BSD-3-Clause declared by SKILL.md",
+    "local": "skills/statsmodels/references/stats_diagnostics.md",
+    "path": "skills/statsmodels/references/stats_diagnostics.md",
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "sha256": "23fd23d9b415b9060151409220f03f203cc1775d517b51d978d5ffe8edad009e",
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/statsmodels/references/stats_diagnostics.md"
+  },
+  {
+    "blob": "9fec06d4abb9677282bd2494a4d27e6488ae12b6",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "license": "MIT (repository), BSD-3-Clause declared by SKILL.md",
+    "local": "skills/statsmodels/references/time_series.md",
+    "path": "skills/statsmodels/references/time_series.md",
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "sha256": "29b97f1de7fedd5be582cd6e4168403978a5094f54211ccfc53b896f3bece04e",
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/statsmodels/references/time_series.md"
+  }
+]
