@@ -1,0 +1,358 @@
+{
+  "contract": {
+    "adapter": "science",
+    "changes": [
+      {
+        "axes": {
+          "archive": [
+            "reusable",
+            "replace",
+            "plain"
+          ],
+          "tail": [
+            1,
+            2,
+            3
+          ]
+        },
+        "goals": [
+          "后半程更新续算",
+          "同批冷热并存",
+          "过期快照须重跑",
+          "细化改选",
+          "兼容性阻断"
+        ],
+        "replace": {
+          "diagnostic": [
+            "E",
+            "ED"
+          ]
+        },
+        "roots": [
+          "metric"
+        ],
+        "why": "验证目标新增末态耗散率，能量仍须合格。只有同时满足独立空间和时间加密的证据才可发布。"
+      }
+    ],
+    "domain": "科算·周期剪切流收敛与续算",
+    "initial": {
+      "diagnostic": "E"
+    },
+    "nodes": {
+      "advance": {
+        "anchor": "Forcing and time advancement",
+        "criterion": "S3",
+        "extension": "受限算力的显式中点步进",
+        "native": "推进及数值稳定性",
+        "needs": [
+          "fields",
+          "restart"
+        ],
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/fluidsim/SKILL.md#L166"
+      },
+      "allocation": {
+        "anchor": "Required workflow",
+        "criterion": "S5",
+        "extension": "共享节点时、正式产物与差异证明",
+        "native": "资源估算与有界执行",
+        "needs": [
+          "metric",
+          "restart"
+        ],
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/fluidsim/SKILL.md#L23"
+      },
+      "fields": {
+        "anchor": "Solvers",
+        "criterion": "S1",
+        "extension": "无量纲二维周期剪切流的 Fourier 模态",
+        "native": "检查方程和求解器",
+        "needs": [],
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/fluidsim/SKILL.md#L147"
+      },
+      "metric": {
+        "anchor": "Scientific acceptance gate",
+        "criterion": "S4",
+        "extension": "从能量到耗散率的验收升级",
+        "native": "独立网格与时间细化",
+        "needs": [
+          "advance"
+        ],
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/fluidsim/SKILL.md#L219"
+      },
+      "restart": {
+        "anchor": "Outputs, loading, and restart",
+        "criterion": "S2",
+        "extension": "有签收状态、版本与谱截断的检查点",
+        "native": "核验重启条件与来源",
+        "needs": [
+          "fields"
+        ],
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/fluidsim/SKILL.md#L188"
+      }
+    },
+    "reviewed": true,
+    "skill_sha256": "7784bbf33615014f5965ff1db3d11bcc42e1bc4bb1f18f26208c62892b66df28",
+    "source": {
+      "blob": "28ae0813b2a35438612cb5e748a7860e21f4a51c",
+      "chain": "E24",
+      "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+      "license": "MIT",
+      "local": "E24/skills/fluidsim/SKILL.md",
+      "path": "skills/fluidsim/SKILL.md",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "sha256": "7784bbf33615014f5965ff1db3d11bcc42e1bc4bb1f18f26208c62892b66df28",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/fluidsim/SKILL.md"
+    },
+    "task": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/docs/skill-guides/fluidsim.md"
+  },
+  "revisions": [
+    {
+      "affected": [
+        "allocation",
+        "metric"
+      ],
+      "kept": [
+        "advance",
+        "fields",
+        "restart"
+      ],
+      "new": {
+        "diagnostic": "ED"
+      },
+      "number": 1,
+      "old": {
+        "diagnostic": "E"
+      },
+      "roots": [
+        "metric"
+      ],
+      "why": "验证目标新增末态耗散率，能量仍须合格。只有同时满足独立空间和时间加密的证据才可发布。"
+    }
+  ],
+  "seed": 1401,
+  "selected": [
+    {
+      "change": 1,
+      "digest": "130b0ed2da7430d8ad03402f7aaac94fcff177b9ce8dc051bcdfee71271675b3",
+      "goals": [
+        "同批冷热并存",
+        "后半程更新续算",
+        "细化改选"
+      ],
+      "key": "R1-0001",
+      "order": 1,
+      "params": {
+        "archive": "reusable",
+        "tail": 2
+      },
+      "relation": "首次",
+      "seed": 487340845,
+      "shape": "[[96,8,true],[48,8,false],[96,4,true]]"
+    },
+    {
+      "change": 1,
+      "digest": "e1561e79d4746fc60e2f8f83a083c1e4f18358ef69b98d30eafcdae7268b50c3",
+      "goals": [
+        "兼容性阻断",
+        "细化改选",
+        "过期快照须重跑"
+      ],
+      "key": "R1-0003",
+      "order": 2,
+      "params": {
+        "archive": "replace",
+        "tail": 1
+      },
+      "relation": "复用",
+      "seed": 2022599839,
+      "shape": "[[72,8,true],[36,8,true],[72,4,true]]"
+    }
+  ],
+  "trace": [
+    {
+      "digest": "6ddea89343bca6d270528f01d80918c5d67e5734e5ed92a482f26132d741231e",
+      "goals": [
+        "后半程更新续算",
+        "细化改选"
+      ],
+      "key": "R1-0000",
+      "missing": [
+        "兼容性阻断",
+        "同批冷热并存",
+        "过期快照须重跑"
+      ],
+      "params": {
+        "archive": "reusable",
+        "tail": 1
+      },
+      "reason": "同等或更小组合已覆盖",
+      "seed": 3215097857,
+      "selected": false,
+      "shape": "[[72,8,false],[36,8,false],[72,4,false]]"
+    },
+    {
+      "digest": "130b0ed2da7430d8ad03402f7aaac94fcff177b9ce8dc051bcdfee71271675b3",
+      "goals": [
+        "同批冷热并存",
+        "后半程更新续算",
+        "细化改选"
+      ],
+      "key": "R1-0001",
+      "missing": [
+        "兼容性阻断",
+        "过期快照须重跑"
+      ],
+      "params": {
+        "archive": "reusable",
+        "tail": 2
+      },
+      "reason": "最小覆盖",
+      "seed": 487340845,
+      "selected": true,
+      "shape": "[[96,8,true],[48,8,false],[96,4,true]]"
+    },
+    {
+      "digest": "882ce6645d7ea13aaf143df9a1fd77e8202bf3e4541c78d346018f17edb69997",
+      "goals": [
+        "同批冷热并存",
+        "后半程更新续算",
+        "细化改选"
+      ],
+      "key": "R1-0002",
+      "missing": [
+        "兼容性阻断",
+        "过期快照须重跑"
+      ],
+      "params": {
+        "archive": "reusable",
+        "tail": 3
+      },
+      "reason": "同等或更小组合已覆盖",
+      "seed": 1936479863,
+      "selected": false,
+      "shape": "[[96,8,true],[48,8,false],[96,4,true]]"
+    },
+    {
+      "digest": "e1561e79d4746fc60e2f8f83a083c1e4f18358ef69b98d30eafcdae7268b50c3",
+      "goals": [
+        "兼容性阻断",
+        "细化改选",
+        "过期快照须重跑"
+      ],
+      "key": "R1-0003",
+      "missing": [
+        "同批冷热并存",
+        "后半程更新续算"
+      ],
+      "params": {
+        "archive": "replace",
+        "tail": 1
+      },
+      "reason": "最小覆盖",
+      "seed": 2022599839,
+      "selected": true,
+      "shape": "[[72,8,true],[36,8,true],[72,4,true]]"
+    },
+    {
+      "digest": "8d96722c16d17a6ed7a943f1b261a7813cd753a6944a94b02a12db8b0321de3f",
+      "goals": [],
+      "key": "R1-0004",
+      "missing": [
+        "兼容性阻断",
+        "同批冷热并存",
+        "后半程更新续算",
+        "细化改选",
+        "过期快照须重跑"
+      ],
+      "params": {
+        "archive": "replace",
+        "tail": 2
+      },
+      "reason": "无目标命中",
+      "seed": 3721176916,
+      "selected": false,
+      "shape": "unavailable"
+    },
+    {
+      "digest": "e120c257d8ffbd4a0cdd5d40986fc3636f68779b6c4eff3e2c56e5d7f779b0ba",
+      "goals": [],
+      "key": "R1-0005",
+      "missing": [
+        "兼容性阻断",
+        "同批冷热并存",
+        "后半程更新续算",
+        "细化改选",
+        "过期快照须重跑"
+      ],
+      "params": {
+        "archive": "replace",
+        "tail": 3
+      },
+      "reason": "无目标命中",
+      "seed": 2642359929,
+      "selected": false,
+      "shape": "unavailable"
+    },
+    {
+      "digest": "c27cfd06d9e1569e638cbbf08d14aa60ef6fcfd5ddb0308a0f5c029a695d75f2",
+      "goals": [
+        "细化改选"
+      ],
+      "key": "R1-0006",
+      "missing": [
+        "兼容性阻断",
+        "同批冷热并存",
+        "后半程更新续算",
+        "过期快照须重跑"
+      ],
+      "params": {
+        "archive": "plain",
+        "tail": 1
+      },
+      "reason": "同等或更小组合已覆盖",
+      "seed": 2536236522,
+      "selected": false,
+      "shape": "[[72,8,true],[36,8,true],[72,4,true]]"
+    },
+    {
+      "digest": "d90943b7337ca6cb48000213550846fae54f32839251815e55b21fe6caf2ea57",
+      "goals": [],
+      "key": "R1-0007",
+      "missing": [
+        "兼容性阻断",
+        "同批冷热并存",
+        "后半程更新续算",
+        "细化改选",
+        "过期快照须重跑"
+      ],
+      "params": {
+        "archive": "plain",
+        "tail": 2
+      },
+      "reason": "无目标命中",
+      "seed": 555586028,
+      "selected": false,
+      "shape": "unavailable"
+    },
+    {
+      "digest": "610cab2392718915ba34a2c26f8127e74e0d3db3782a6195d168603c97525d88",
+      "goals": [],
+      "key": "R1-0008",
+      "missing": [
+        "兼容性阻断",
+        "同批冷热并存",
+        "后半程更新续算",
+        "细化改选",
+        "过期快照须重跑"
+      ],
+      "params": {
+        "archive": "plain",
+        "tail": 3
+      },
+      "reason": "无目标命中",
+      "seed": 696975758,
+      "selected": false,
+      "shape": "unavailable"
+    }
+  ]
+}

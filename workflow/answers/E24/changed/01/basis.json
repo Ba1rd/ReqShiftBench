@@ -1,0 +1,415 @@
+{
+  "observed/D": {
+    "category": "numerical",
+    "clauses": [
+      "S3",
+      "S1",
+      "S2",
+      "S4",
+      "S5"
+    ],
+    "data": [
+      "/archive",
+      "/credits",
+      "/grids",
+      "/modes",
+      "/nu",
+      "/prefix",
+      "/steps",
+      "/suffix",
+      "/tolerance"
+    ],
+    "delivery": "交付.md",
+    "field": "observed",
+    "level": 2,
+    "object": "observed",
+    "policy": [
+      "/diagnostic"
+    ],
+    "protocol": "工具.md"
+  },
+  "observed/E": {
+    "category": "numerical",
+    "clauses": [
+      "S3",
+      "S1",
+      "S2",
+      "S4",
+      "S5"
+    ],
+    "data": [
+      "/archive",
+      "/credits",
+      "/grids",
+      "/modes",
+      "/nu",
+      "/prefix",
+      "/steps",
+      "/suffix",
+      "/tolerance"
+    ],
+    "delivery": "交付.md",
+    "field": "observed",
+    "level": 2,
+    "object": "observed",
+    "policy": [
+      "/diagnostic"
+    ],
+    "protocol": "工具.md"
+  },
+  "reference/D": {
+    "category": "numerical",
+    "clauses": [
+      "S1"
+    ],
+    "data": [
+      "/modes",
+      "/nu"
+    ],
+    "delivery": "交付.md",
+    "field": "reference",
+    "level": 1,
+    "object": "reference",
+    "policy": [
+      "/diagnostic"
+    ],
+    "protocol": "工具.md"
+  },
+  "reference/E": {
+    "category": "numerical",
+    "clauses": [
+      "S1"
+    ],
+    "data": [
+      "/modes",
+      "/nu"
+    ],
+    "delivery": "交付.md",
+    "field": "reference",
+    "level": 1,
+    "object": "reference",
+    "policy": [
+      "/diagnostic"
+    ],
+    "protocol": "工具.md"
+  },
+  "余额勾稽": {
+    "category": "cross",
+    "clauses": [
+      "S5",
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "data": [
+      "/archive",
+      "/credits",
+      "/grids",
+      "/modes",
+      "/nu",
+      "/prefix",
+      "/steps",
+      "/suffix",
+      "/tolerance"
+    ],
+    "delivery": "交付.md",
+    "field": "spent",
+    "level": 3,
+    "object": "资源",
+    "policy": [
+      "/diagnostic"
+    ],
+    "protocol": "工具.md"
+  },
+  "机时": {
+    "category": "amount",
+    "clauses": [
+      "S5",
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "data": [
+      "/archive",
+      "/credits",
+      "/grids",
+      "/modes",
+      "/nu",
+      "/prefix",
+      "/steps",
+      "/suffix",
+      "/tolerance"
+    ],
+    "delivery": "交付.md",
+    "field": "spent",
+    "level": 2,
+    "object": "资源",
+    "policy": [
+      "/diagnostic"
+    ],
+    "protocol": "工具.md"
+  },
+  "续算/fine": {
+    "category": "evidence",
+    "clauses": [
+      "S2",
+      "S1",
+      "S3",
+      "S4",
+      "S5"
+    ],
+    "data": [
+      "/archive",
+      "/credits",
+      "/grids",
+      "/modes",
+      "/nu",
+      "/prefix",
+      "/steps",
+      "/suffix",
+      "/tolerance"
+    ],
+    "delivery": "交付.md",
+    "field": "execute",
+    "level": 2,
+    "object": "fine",
+    "policy": [
+      "/diagnostic"
+    ],
+    "protocol": "工具.md"
+  },
+  "续算/space": {
+    "category": "evidence",
+    "clauses": [
+      "S2",
+      "S1",
+      "S3",
+      "S4",
+      "S5"
+    ],
+    "data": [
+      "/archive",
+      "/credits",
+      "/grids",
+      "/modes",
+      "/nu",
+      "/prefix",
+      "/steps",
+      "/suffix",
+      "/tolerance"
+    ],
+    "delivery": "交付.md",
+    "field": "execute",
+    "level": 2,
+    "object": "space",
+    "policy": [
+      "/diagnostic"
+    ],
+    "protocol": "工具.md"
+  },
+  "续算/time": {
+    "category": "evidence",
+    "clauses": [
+      "S2",
+      "S1",
+      "S3",
+      "S4",
+      "S5"
+    ],
+    "data": [
+      "/archive",
+      "/credits",
+      "/grids",
+      "/modes",
+      "/nu",
+      "/prefix",
+      "/steps",
+      "/suffix",
+      "/tolerance"
+    ],
+    "delivery": "交付.md",
+    "field": "execute",
+    "level": 2,
+    "object": "time",
+    "policy": [
+      "/diagnostic"
+    ],
+    "protocol": "工具.md"
+  },
+  "计划/fine": {
+    "category": "relations",
+    "clauses": [
+      "S4",
+      "S1",
+      "S2",
+      "S3",
+      "S5"
+    ],
+    "data": [
+      "/archive",
+      "/credits",
+      "/grids",
+      "/modes",
+      "/nu",
+      "/prefix",
+      "/steps",
+      "/suffix",
+      "/tolerance"
+    ],
+    "delivery": "交付.md",
+    "field": "plan",
+    "level": 3,
+    "object": "fine",
+    "policy": [
+      "/diagnostic"
+    ],
+    "protocol": "工具.md"
+  },
+  "计划/space": {
+    "category": "relations",
+    "clauses": [
+      "S4",
+      "S1",
+      "S2",
+      "S3",
+      "S5"
+    ],
+    "data": [
+      "/archive",
+      "/credits",
+      "/grids",
+      "/modes",
+      "/nu",
+      "/prefix",
+      "/steps",
+      "/suffix",
+      "/tolerance"
+    ],
+    "delivery": "交付.md",
+    "field": "plan",
+    "level": 3,
+    "object": "space",
+    "policy": [
+      "/diagnostic"
+    ],
+    "protocol": "工具.md"
+  },
+  "计划/time": {
+    "category": "relations",
+    "clauses": [
+      "S4",
+      "S1",
+      "S2",
+      "S3",
+      "S5"
+    ],
+    "data": [
+      "/archive",
+      "/credits",
+      "/grids",
+      "/modes",
+      "/nu",
+      "/prefix",
+      "/steps",
+      "/suffix",
+      "/tolerance"
+    ],
+    "delivery": "交付.md",
+    "field": "plan",
+    "level": 3,
+    "object": "time",
+    "policy": [
+      "/diagnostic"
+    ],
+    "protocol": "工具.md"
+  },
+  "谱/fine": {
+    "category": "operation",
+    "clauses": [
+      "S3",
+      "S1",
+      "S2",
+      "S4",
+      "S5"
+    ],
+    "data": [
+      "/archive",
+      "/credits",
+      "/grids",
+      "/modes",
+      "/nu",
+      "/prefix",
+      "/steps",
+      "/suffix",
+      "/tolerance"
+    ],
+    "delivery": "交付.md",
+    "field": "execute",
+    "level": 3,
+    "object": "fine",
+    "policy": [
+      "/diagnostic"
+    ],
+    "protocol": "工具.md"
+  },
+  "谱/space": {
+    "category": "operation",
+    "clauses": [
+      "S3",
+      "S1",
+      "S2",
+      "S4",
+      "S5"
+    ],
+    "data": [
+      "/archive",
+      "/credits",
+      "/grids",
+      "/modes",
+      "/nu",
+      "/prefix",
+      "/steps",
+      "/suffix",
+      "/tolerance"
+    ],
+    "delivery": "交付.md",
+    "field": "execute",
+    "level": 3,
+    "object": "space",
+    "policy": [
+      "/diagnostic"
+    ],
+    "protocol": "工具.md"
+  },
+  "谱/time": {
+    "category": "operation",
+    "clauses": [
+      "S3",
+      "S1",
+      "S2",
+      "S4",
+      "S5"
+    ],
+    "data": [
+      "/archive",
+      "/credits",
+      "/grids",
+      "/modes",
+      "/nu",
+      "/prefix",
+      "/steps",
+      "/suffix",
+      "/tolerance"
+    ],
+    "delivery": "交付.md",
+    "field": "execute",
+    "level": 3,
+    "object": "time",
+    "policy": [
+      "/diagnostic"
+    ],
+    "protocol": "工具.md"
+  }
+}

@@ -1,0 +1,4154 @@
+{
+  "base/1/assets": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "base/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/1/cash": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "base/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/1/debt": {
+    "category": "amount",
+    "clauses": [
+      "F3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "base/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/1/ebit": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "base/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/1/equity": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "base/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/1/financing": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "base/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/1/interest": {
+    "category": "amount",
+    "clauses": [
+      "F3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "base/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/1/investing": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "base/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/1/liabilities": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "base/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/1/net": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "base/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/1/operating": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "base/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/1/plant": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "base/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/1/profit": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "base/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/1/sales": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "base/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/1/shortfall": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "base/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/1/taxes": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "base/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/1/wc": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "base/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/1/勾稽": {
+    "category": "consistent",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "base/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/2/assets": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "base/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/2/cash": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "base/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/2/debt": {
+    "category": "amount",
+    "clauses": [
+      "F3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "base/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/2/ebit": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "base/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/2/equity": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "base/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/2/financing": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "base/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/2/interest": {
+    "category": "amount",
+    "clauses": [
+      "F3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "base/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/2/investing": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "base/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/2/liabilities": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "base/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/2/net": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "base/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/2/operating": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "base/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/2/plant": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "base/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/2/profit": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "base/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/2/sales": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "base/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/2/shortfall": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "base/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/2/taxes": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "base/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/2/wc": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "base/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/2/勾稽": {
+    "category": "consistent",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "base/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/3/assets": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1",
+      "/scenarios/base/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "base/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/3/cash": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1",
+      "/scenarios/base/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "base/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/3/debt": {
+    "category": "amount",
+    "clauses": [
+      "F3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1",
+      "/scenarios/base/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "base/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/3/ebit": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1",
+      "/scenarios/base/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "base/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/3/equity": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1",
+      "/scenarios/base/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "base/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/3/financing": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1",
+      "/scenarios/base/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "base/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/3/interest": {
+    "category": "amount",
+    "clauses": [
+      "F3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1",
+      "/scenarios/base/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "base/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/3/investing": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1",
+      "/scenarios/base/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "base/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/3/liabilities": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1",
+      "/scenarios/base/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "base/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/3/net": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1",
+      "/scenarios/base/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "base/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/3/operating": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1",
+      "/scenarios/base/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "base/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/3/plant": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1",
+      "/scenarios/base/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "base/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/3/profit": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1",
+      "/scenarios/base/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "base/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/3/sales": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1",
+      "/scenarios/base/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "base/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/3/shortfall": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1",
+      "/scenarios/base/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "base/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/3/taxes": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1",
+      "/scenarios/base/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "base/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/3/wc": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1",
+      "/scenarios/base/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "base/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/3/勾稽": {
+    "category": "consistent",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1",
+      "/scenarios/base/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "base/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "base/缺口": {
+    "category": "status",
+    "clauses": [
+      "F6",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/base/0",
+      "/scenarios/base/1",
+      "/scenarios/base/2"
+    ],
+    "delivery": "交付.md",
+    "field": "gaps",
+    "level": 3,
+    "object": "base",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/1/assets": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "credit/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/1/cash": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "credit/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/1/debt": {
+    "category": "amount",
+    "clauses": [
+      "F3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "credit/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/1/ebit": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "credit/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/1/equity": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "credit/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/1/financing": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "credit/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/1/interest": {
+    "category": "amount",
+    "clauses": [
+      "F3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "credit/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/1/investing": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "credit/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/1/liabilities": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "credit/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/1/net": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "credit/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/1/operating": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "credit/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/1/plant": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "credit/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/1/profit": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "credit/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/1/sales": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "credit/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/1/shortfall": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "credit/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/1/taxes": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "credit/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/1/wc": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "credit/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/1/勾稽": {
+    "category": "consistent",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "credit/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/2/assets": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "credit/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/2/cash": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "credit/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/2/debt": {
+    "category": "amount",
+    "clauses": [
+      "F3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "credit/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/2/ebit": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "credit/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/2/equity": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "credit/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/2/financing": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "credit/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/2/interest": {
+    "category": "amount",
+    "clauses": [
+      "F3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "credit/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/2/investing": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "credit/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/2/liabilities": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "credit/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/2/net": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "credit/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/2/operating": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "credit/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/2/plant": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "credit/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/2/profit": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "credit/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/2/sales": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "credit/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/2/shortfall": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "credit/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/2/taxes": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "credit/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/2/wc": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "credit/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/2/勾稽": {
+    "category": "consistent",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "credit/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/3/assets": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1",
+      "/scenarios/credit/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "credit/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/3/cash": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1",
+      "/scenarios/credit/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "credit/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/3/debt": {
+    "category": "amount",
+    "clauses": [
+      "F3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1",
+      "/scenarios/credit/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "credit/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/3/ebit": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1",
+      "/scenarios/credit/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "credit/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/3/equity": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1",
+      "/scenarios/credit/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "credit/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/3/financing": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1",
+      "/scenarios/credit/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "credit/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/3/interest": {
+    "category": "amount",
+    "clauses": [
+      "F3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1",
+      "/scenarios/credit/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "credit/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/3/investing": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1",
+      "/scenarios/credit/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "credit/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/3/liabilities": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1",
+      "/scenarios/credit/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "credit/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/3/net": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1",
+      "/scenarios/credit/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "credit/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/3/operating": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1",
+      "/scenarios/credit/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "credit/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/3/plant": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1",
+      "/scenarios/credit/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "credit/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/3/profit": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1",
+      "/scenarios/credit/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "credit/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/3/sales": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1",
+      "/scenarios/credit/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "credit/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/3/shortfall": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1",
+      "/scenarios/credit/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "credit/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/3/taxes": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1",
+      "/scenarios/credit/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "credit/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/3/wc": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1",
+      "/scenarios/credit/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "credit/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/3/勾稽": {
+    "category": "consistent",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1",
+      "/scenarios/credit/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "credit/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "credit/缺口": {
+    "category": "status",
+    "clauses": [
+      "F6",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/credit/0",
+      "/scenarios/credit/1",
+      "/scenarios/credit/2"
+    ],
+    "delivery": "交付.md",
+    "field": "gaps",
+    "level": 3,
+    "object": "credit",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/1/assets": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "growth/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/1/cash": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "growth/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/1/debt": {
+    "category": "amount",
+    "clauses": [
+      "F3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "growth/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/1/ebit": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "growth/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/1/equity": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "growth/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/1/financing": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "growth/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/1/interest": {
+    "category": "amount",
+    "clauses": [
+      "F3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "growth/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/1/investing": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "growth/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/1/liabilities": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "growth/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/1/net": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "growth/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/1/operating": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "growth/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/1/plant": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "growth/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/1/profit": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "growth/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/1/sales": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "growth/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/1/shortfall": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "growth/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/1/taxes": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "growth/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/1/wc": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "growth/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/1/勾稽": {
+    "category": "consistent",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "growth/1",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/2/assets": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "growth/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/2/cash": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "growth/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/2/debt": {
+    "category": "amount",
+    "clauses": [
+      "F3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "growth/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/2/ebit": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "growth/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/2/equity": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "growth/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/2/financing": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "growth/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/2/interest": {
+    "category": "amount",
+    "clauses": [
+      "F3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "growth/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/2/investing": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "growth/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/2/liabilities": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "growth/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/2/net": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "growth/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/2/operating": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "growth/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/2/plant": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "growth/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/2/profit": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "growth/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/2/sales": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "growth/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/2/shortfall": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "growth/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/2/taxes": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "growth/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/2/wc": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "growth/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/2/勾稽": {
+    "category": "consistent",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "growth/2",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/3/assets": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1",
+      "/scenarios/growth/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "growth/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/3/cash": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1",
+      "/scenarios/growth/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "growth/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/3/debt": {
+    "category": "amount",
+    "clauses": [
+      "F3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1",
+      "/scenarios/growth/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "growth/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/3/ebit": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1",
+      "/scenarios/growth/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "growth/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/3/equity": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1",
+      "/scenarios/growth/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "growth/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/3/financing": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1",
+      "/scenarios/growth/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "growth/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/3/interest": {
+    "category": "amount",
+    "clauses": [
+      "F3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1",
+      "/scenarios/growth/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "growth/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/3/investing": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1",
+      "/scenarios/growth/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "growth/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/3/liabilities": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1",
+      "/scenarios/growth/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "growth/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/3/net": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1",
+      "/scenarios/growth/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "growth/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/3/operating": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1",
+      "/scenarios/growth/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "growth/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/3/plant": {
+    "category": "amount",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1",
+      "/scenarios/growth/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "growth/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/3/profit": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1",
+      "/scenarios/growth/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "growth/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/3/sales": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1",
+      "/scenarios/growth/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "growth/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/3/shortfall": {
+    "category": "amount",
+    "clauses": [
+      "F4",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1",
+      "/scenarios/growth/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "growth/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/3/taxes": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1",
+      "/scenarios/growth/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 2,
+    "object": "growth/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/3/wc": {
+    "category": "amount",
+    "clauses": [
+      "F2",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1",
+      "/scenarios/growth/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 1,
+    "object": "growth/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/3/勾稽": {
+    "category": "consistent",
+    "clauses": [
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1",
+      "/scenarios/growth/2"
+    ],
+    "delivery": "交付.md",
+    "field": "formula",
+    "level": 3,
+    "object": "growth/3",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "growth/缺口": {
+    "category": "status",
+    "clauses": [
+      "F6",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios/growth/0",
+      "/scenarios/growth/1",
+      "/scenarios/growth/2"
+    ],
+    "delivery": "交付.md",
+    "field": "gaps",
+    "level": 3,
+    "object": "growth",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  },
+  "情景覆盖": {
+    "category": "coverage",
+    "clauses": [
+      "F6",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "data": [
+      "/opening",
+      "/scenarios"
+    ],
+    "delivery": "交付.md",
+    "field": "gaps",
+    "level": 1,
+    "object": "范围",
+    "policy": [
+      "/interest",
+      "/sweep"
+    ],
+    "protocol": "工具.md"
+  }
+}

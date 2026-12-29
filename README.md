@@ -1,4 +1,18 @@
-# SkillEvoBench v0.13.0-pilot.3 · 工作交接后的需求变更
+# SkillEvoBench v0.14.0-pilot.1 · 按工作流生成的需求变化链
+
+同一业务变更在新材料上能否可靠复用？下一次变更生效后，原有流程哪里仍然适用？本版从三份固定提交的 GitHub 原始 Skill 出发，按业务目标选择不同长度的委托序列。
+
+| 任务 | 原始侧首份委托 | 变化侧首份委托 | 需要核查的交付 |
+| --- | --- | --- | --- |
+| 三表预算与授信 | [期初计息](workflow/tasks/E14/original/01/) | [平均计息](workflow/tasks/E14/changed/01/) | 跨表公式、各情景现金和额度 |
+| 周期剪切流 | [动能验证](workflow/tasks/E24/original/01/) | [增加耗散率](workflow/tasks/E24/changed/01/) | 谱、加密见证、续算和机时 |
+| 公共服务项目 | [自有实绩](workflow/tasks/E34/original/01/) | [授权联合实绩](workflow/tasks/E34/changed/01/) | 合规矩阵、资源承诺和模拟回执 |
+
+[任务入口](workflow/README.md) · [生成与核查方法](workflow/METHOD.md) · [原件和许可](workflow/sources.lock.json) · [目录与摘要](workflow/manifest.json)
+
+每份委托都可以独立完成。请分发单题材料，隔离标准答案、其他任务与工作流选题记录。所有正式操作在本地仿真。旧版内容留在原目录供历史复核。
+
+## 历史试点 v0.13.0-pilot.3 · 工作交接后的需求变更
 
 开工交付后，一批原始凭单被更正，部分对象开始试行新制度。结案前又收到撤回通知。如何保留有效的新事实，只撤指定范围的制度影响，并说明结果为什么改变？
 

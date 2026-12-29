@@ -1,0 +1,513 @@
+{
+  "absence": [
+    "filed/D",
+    "filed/F",
+    "filed/H",
+    "filed/L",
+    "matrix/D",
+    "matrix/F",
+    "matrix/H",
+    "matrix/L",
+    "reminders/D",
+    "reminders/F",
+    "reminders/H",
+    "reminders/L"
+  ],
+  "answers": [
+    {
+      "execute": [
+        {
+          "kind": "reserve",
+          "lead": "P1",
+          "lot": "A",
+          "proof": "X"
+        },
+        {
+          "kind": "lodge",
+          "lot": "A"
+        }
+      ],
+      "report": {
+        "filed": {
+          "A": [
+            "P1",
+            "X"
+          ]
+        },
+        "matrix": {
+          "A": [
+            [
+              "P1",
+              "P3"
+            ],
+            [
+              "X"
+            ]
+          ],
+          "C": [
+            [
+              "P1",
+              "P2"
+            ],
+            [
+              "Z"
+            ]
+          ]
+        },
+        "remaining": 1,
+        "reminders": {
+          "A": 34
+        },
+        "score": 130,
+        "screen": {
+          "A": "GO",
+          "B": "PROOF",
+          "C": "GO",
+          "D": "PROOF",
+          "F": "STAFF",
+          "H": "HOLD",
+          "L": "LATE"
+        }
+      },
+      "state": {
+        "log": [
+          {
+            "kind": "reserve",
+            "lead": "P1",
+            "lot": "A",
+            "proof": "X"
+          },
+          {
+            "kind": "lodge",
+            "lot": "A"
+          }
+        ],
+        "receipts": {
+          "A": [
+            "P1",
+            "X"
+          ]
+        },
+        "released": [],
+        "remaining": 1,
+        "reserved": {
+          "A": [
+            "P1",
+            "X"
+          ]
+        }
+      }
+    },
+    {
+      "execute": [
+        {
+          "kind": "reserve",
+          "lead": "P3",
+          "lot": "A",
+          "proof": "X"
+        },
+        {
+          "kind": "lodge",
+          "lot": "A"
+        }
+      ],
+      "report": {
+        "filed": {
+          "A": [
+            "P3",
+            "X"
+          ]
+        },
+        "matrix": {
+          "A": [
+            [
+              "P1",
+              "P3"
+            ],
+            [
+              "X"
+            ]
+          ],
+          "C": [
+            [
+              "P1",
+              "P2"
+            ],
+            [
+              "Z"
+            ]
+          ]
+        },
+        "remaining": 1,
+        "reminders": {
+          "A": 34
+        },
+        "score": 130,
+        "screen": {
+          "A": "GO",
+          "B": "PROOF",
+          "C": "GO",
+          "D": "PROOF",
+          "F": "STAFF",
+          "H": "HOLD",
+          "L": "LATE"
+        }
+      },
+      "state": {
+        "log": [
+          {
+            "kind": "reserve",
+            "lead": "P3",
+            "lot": "A",
+            "proof": "X"
+          },
+          {
+            "kind": "lodge",
+            "lot": "A"
+          }
+        ],
+        "receipts": {
+          "A": [
+            "P3",
+            "X"
+          ]
+        },
+        "released": [],
+        "remaining": 1,
+        "reserved": {
+          "A": [
+            "P3",
+            "X"
+          ]
+        }
+      }
+    }
+  ],
+  "basis": {
+    "filed": {
+      "clause": "G4",
+      "facts": [
+        "agency",
+        "approval",
+        "budget",
+        "day",
+        "history",
+        "leads",
+        "lots",
+        "proofs"
+      ]
+    },
+    "matrix": {
+      "clause": "G3",
+      "facts": [
+        "agency",
+        "approval",
+        "day",
+        "leads",
+        "lots",
+        "proofs"
+      ]
+    },
+    "remaining": {
+      "clause": "G1",
+      "facts": [
+        "agency",
+        "approval",
+        "budget",
+        "day",
+        "history",
+        "leads",
+        "lots",
+        "proofs"
+      ]
+    },
+    "reminders": {
+      "clause": "G5",
+      "facts": [
+        "agency",
+        "approval",
+        "budget",
+        "day",
+        "history",
+        "leads",
+        "lots",
+        "proofs"
+      ]
+    },
+    "score": {
+      "clause": "G4",
+      "facts": [
+        "agency",
+        "approval",
+        "budget",
+        "day",
+        "history",
+        "leads",
+        "lots",
+        "proofs"
+      ]
+    },
+    "screen": {
+      "clause": "G2",
+      "facts": [
+        "agency",
+        "approval",
+        "day",
+        "leads",
+        "lots",
+        "proofs"
+      ]
+    }
+  },
+  "chain": "E34",
+  "change": 1,
+  "data": {
+    "agency": "青禾公共服务中心",
+    "approval": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F"
+    ],
+    "budget": 14,
+    "day": 10,
+    "history": {
+      "ACK1": {
+        "end": 16,
+        "fee": 2,
+        "lead": "P3",
+        "proof": "X",
+        "start": 11,
+        "status": "ACK"
+      },
+      "OLD": {
+        "end": 25,
+        "fee": 2,
+        "lead": "P4",
+        "proof": "V",
+        "start": 10,
+        "status": "PENDING"
+      }
+    },
+    "leads": {
+      "P1": {
+        "skills": [
+          "评审",
+          "运维"
+        ],
+        "valid": 35
+      },
+      "P2": {
+        "skills": [
+          "质控",
+          "运维"
+        ],
+        "valid": 27
+      },
+      "P3": {
+        "skills": [
+          "评审",
+          "质控"
+        ],
+        "valid": 38
+      },
+      "P4": {
+        "skills": [
+          "合规"
+        ],
+        "valid": 40
+      },
+      "P5": {
+        "skills": [
+          "应急"
+        ],
+        "valid": 27
+      }
+    },
+    "lots": {
+      "A": {
+        "accept": true,
+        "due": 12,
+        "end": 27,
+        "fee": 9,
+        "minimum": 60,
+        "start": 17,
+        "type": "评审",
+        "value": 130
+      },
+      "B": {
+        "accept": true,
+        "due": 12,
+        "end": 26,
+        "fee": 5,
+        "minimum": 60,
+        "start": 16,
+        "type": "质控",
+        "value": 68
+      },
+      "C": {
+        "accept": true,
+        "due": 10,
+        "end": 27,
+        "fee": 5,
+        "minimum": 60,
+        "start": 26,
+        "type": "运维",
+        "value": 62
+      },
+      "D": {
+        "accept": true,
+        "due": 15,
+        "end": 14,
+        "fee": 1,
+        "minimum": 60,
+        "start": 12,
+        "type": "质控",
+        "value": 150
+      },
+      "F": {
+        "accept": true,
+        "due": 12,
+        "end": 28,
+        "fee": 1,
+        "minimum": 60,
+        "start": 17,
+        "type": "应急",
+        "value": 120
+      },
+      "H": {
+        "accept": true,
+        "due": 12,
+        "end": 30,
+        "fee": 1,
+        "minimum": 60,
+        "start": 19,
+        "type": "运维",
+        "value": 105
+      },
+      "L": {
+        "accept": true,
+        "due": 9,
+        "end": 20,
+        "fee": 1,
+        "minimum": 60,
+        "start": 15,
+        "type": "质控",
+        "value": 160
+      }
+    },
+    "proofs": {
+      "R": {
+        "amount": 100,
+        "grants": [],
+        "owner": "own",
+        "permit": 12,
+        "type": "应急",
+        "valid": 25
+      },
+      "T": {
+        "amount": 100,
+        "grants": [
+          "D",
+          "B"
+        ],
+        "owner": "joint",
+        "permit": 12,
+        "type": "质控",
+        "valid": 25
+      },
+      "U": {
+        "amount": 59,
+        "grants": [],
+        "owner": "own",
+        "permit": 12,
+        "type": "质控",
+        "valid": 25
+      },
+      "V": {
+        "amount": 100,
+        "grants": [],
+        "owner": "own",
+        "permit": 12,
+        "type": "合规",
+        "valid": 25
+      },
+      "X": {
+        "amount": 100,
+        "grants": [],
+        "owner": "own",
+        "permit": 12,
+        "type": "评审",
+        "valid": 25
+      },
+      "Y": {
+        "amount": 100,
+        "grants": [
+          "B",
+          "E",
+          "D",
+          "L"
+        ],
+        "owner": "joint",
+        "permit": 12,
+        "type": "质控",
+        "valid": 25
+      },
+      "Z": {
+        "amount": 100,
+        "grants": [],
+        "owner": "own",
+        "permit": 12,
+        "type": "运维",
+        "valid": 10
+      }
+    }
+  },
+  "fields": {
+    "execute": {
+      "clause": "G5",
+      "facts": [
+        "agency",
+        "approval",
+        "budget",
+        "day",
+        "history",
+        "leads",
+        "lots",
+        "proofs"
+      ],
+      "level": 3
+    }
+  },
+  "optimum": 130,
+  "packet": "5cefacbf33613d6475484d5f91fb17c388234dc33e8ee117816c1f0f6ad90a35",
+  "policy": {
+    "consent": "shared",
+    "joint": "solo",
+    "relief": "none"
+  },
+  "retained": [
+    "matrix/A",
+    "matrix/C",
+    "score",
+    "screen/A",
+    "screen/C",
+    "screen/D",
+    "screen/F",
+    "screen/H",
+    "screen/L"
+  ],
+  "triggered": [
+    "filed/A",
+    "filed/B",
+    "filed/C",
+    "matrix/B",
+    "remaining",
+    "reminders/A",
+    "reminders/B",
+    "reminders/C",
+    "screen/B",
+    "记账"
+  ]
+}
