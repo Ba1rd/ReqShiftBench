@@ -1,0 +1,862 @@
+{
+  "absence": [],
+  "answers": [
+    {
+      "execute": [
+        {
+          "N": 96,
+          "m": 8,
+          "source": "cold"
+        },
+        {
+          "N": 48,
+          "m": 8,
+          "source": "K10"
+        },
+        {
+          "N": 96,
+          "m": 4,
+          "source": "cold"
+        }
+      ],
+      "report": {
+        "observed": [
+          0.2527901430021685,
+          0.05712511611217976
+        ],
+        "plan": {
+          "fine": "96/8",
+          "space": "48/8",
+          "time": "96/4"
+        },
+        "reference": [
+          0.2527872711008966,
+          0.057114262687578715
+        ],
+        "spent": 239616
+      },
+      "state": {
+        "remaining": 15384,
+        "runs": {
+          "48/8": {
+            "cost": 18432,
+            "id": "48/8",
+            "modes": [
+              [
+                1,
+                0.9647105313343189
+              ],
+              [
+                4,
+                0.2608935161826117
+              ],
+              [
+                7,
+                0.0981712343828825
+              ],
+              [
+                11,
+                0.05035517698840484
+              ],
+              [
+                15,
+                0.015984393808034805
+              ]
+            ],
+            "source": "K10"
+          },
+          "96/4": {
+            "cost": 73728,
+            "id": "96/4",
+            "modes": [
+              [
+                1,
+                0.9647106398970436
+              ],
+              [
+                4,
+                0.2609119865445456
+              ],
+              [
+                7,
+                0.09829151033118885
+              ],
+              [
+                11,
+                0.050421568256548255
+              ],
+              [
+                15,
+                0.015937923324965374
+              ]
+            ],
+            "source": "cold"
+          },
+          "96/8": {
+            "cost": 147456,
+            "id": "96/8",
+            "modes": [
+              [
+                1,
+                0.9647105313343186
+              ],
+              [
+                4,
+                0.2608935161826136
+              ],
+              [
+                7,
+                0.0981712343828825
+              ],
+              [
+                11,
+                0.05035517698840756
+              ],
+              [
+                15,
+                0.015984393808034163
+              ]
+            ],
+            "source": "cold"
+          }
+        }
+      }
+    }
+  ],
+  "basis": {
+    "observed": {
+      "clause": "S3",
+      "facts": [
+        "modes",
+        "nu",
+        "archive",
+        "prefix",
+        "suffix"
+      ]
+    },
+    "plan": {
+      "clause": "S4",
+      "facts": [
+        "archive",
+        "credits",
+        "grids",
+        "modes",
+        "nu",
+        "prefix",
+        "steps",
+        "suffix",
+        "tolerance"
+      ]
+    },
+    "reference": {
+      "clause": "S1",
+      "facts": [
+        "modes",
+        "nu"
+      ]
+    },
+    "spent": {
+      "clause": "S5",
+      "facts": [
+        "credits",
+        "steps",
+        "grids",
+        "archive"
+      ]
+    }
+  },
+  "chain": "E24",
+  "change": 1,
+  "continuations": [
+    [
+      {
+        "audit": {
+          "brake": {
+            "D": 0.04962615567234575,
+            "E": 0.24839034271154362,
+            "cutE": 0.0,
+            "exactD": 0.049652633950029314,
+            "exactE": 0.248382551130494,
+            "n": 48,
+            "remaining": 5016,
+            "residual": -8.44902481842776e-05,
+            "run": "96/4",
+            "source": "cold",
+            "spent": 10368
+          },
+          "relax": {
+            "D": 0.04760076383631193,
+            "E": 0.24695132905039222,
+            "cutE": 0.0006977861737359481,
+            "exactD": 0.04810778859010119,
+            "exactE": 0.24699252569926833,
+            "n": 24,
+            "remaining": 11352,
+            "residual": -2.8068945533699097e-06,
+            "run": "48/8",
+            "source": "K10",
+            "spent": 4032
+          },
+          "surge": {
+            "D": 0.08139783255296029,
+            "E": 0.25243274161662493,
+            "cutE": 0.0,
+            "exactD": 0.0817936132482849,
+            "exactE": 0.2524490905544831,
+            "n": 48,
+            "remaining": 5016,
+            "residual": -3.927607254191321e-05,
+            "run": "96/4",
+            "source": "cold",
+            "spent": 10368
+          },
+          "trip": {
+            "D": 0.08037388720809535,
+            "E": 0.25082592084548344,
+            "cutE": 0.0,
+            "exactD": 0.08142978181828549,
+            "exactE": 0.2508864503389117,
+            "n": 48,
+            "remaining": 5016,
+            "residual": -8.654214741958067e-05,
+            "run": "96/4",
+            "source": "cold",
+            "spent": 10368
+          }
+        },
+        "orders": {
+          "brake": {
+            "steps": 2
+          },
+          "drive": {
+            "run": "96/4",
+            "steps": 1
+          },
+          "relax": {
+            "run": "48/8",
+            "steps": 1
+          },
+          "start": {
+            "stage": {
+              "48/8": 24,
+              "96/4": 48
+            }
+          },
+          "surge": {
+            "steps": 2
+          },
+          "trip": {
+            "steps": 2
+          }
+        }
+      },
+      {
+        "audit": {
+          "brake": {
+            "D": 0.04960447636192607,
+            "E": 0.24838388899636332,
+            "cutE": 0.0,
+            "exactD": 0.049652633950029314,
+            "exactE": 0.248382551130494,
+            "n": 48,
+            "remaining": 5016,
+            "residual": -8.449097510114761e-05,
+            "run": "96/8",
+            "source": "cold",
+            "spent": 10368
+          },
+          "relax": {
+            "D": 0.04760076383631193,
+            "E": 0.24695132905039222,
+            "cutE": 0.0006977861737359481,
+            "exactD": 0.04810778859010119,
+            "exactE": 0.24699252569926833,
+            "n": 24,
+            "remaining": 11352,
+            "residual": -2.8068945533699097e-06,
+            "run": "48/8",
+            "source": "K10",
+            "spent": 4032
+          },
+          "surge": {
+            "D": 0.08137022433810694,
+            "E": 0.25242469259310524,
+            "cutE": 0.0,
+            "exactD": 0.0817936132482849,
+            "exactE": 0.2524490905544831,
+            "n": 48,
+            "remaining": 5016,
+            "residual": -3.924409005075886e-05,
+            "run": "96/8",
+            "source": "cold",
+            "spent": 10368
+          },
+          "trip": {
+            "D": 0.08034958528516892,
+            "E": 0.25081897761161814,
+            "cutE": 0.0,
+            "exactD": 0.08142978181828549,
+            "exactE": 0.2508864503389117,
+            "n": 48,
+            "remaining": 5016,
+            "residual": -8.648825005990997e-05,
+            "run": "96/8",
+            "source": "cold",
+            "spent": 10368
+          }
+        },
+        "orders": {
+          "brake": {
+            "steps": 2
+          },
+          "drive": {
+            "run": "96/8",
+            "steps": 1
+          },
+          "relax": {
+            "run": "48/8",
+            "steps": 1
+          },
+          "start": {
+            "stage": {
+              "48/8": 24,
+              "96/8": 48
+            }
+          },
+          "surge": {
+            "steps": 2
+          },
+          "trip": {
+            "steps": 2
+          }
+        }
+      }
+    ]
+  ],
+  "data": {
+    "archive": {
+      "K10": {
+        "N": 48,
+        "m": 8,
+        "modes": [
+          [
+            1,
+            0.9821788243893
+          ],
+          [
+            4,
+            0.2763106446633
+          ],
+          [
+            7,
+            0.12
+          ],
+          [
+            11,
+            0.0538137381352
+          ],
+          [
+            15,
+            0.0150158576573
+          ]
+        ],
+        "prefix": "P2",
+        "suffix": "Q1",
+        "verified": true
+      },
+      "K11": {
+        "N": 48,
+        "m": 4,
+        "modes": [
+          [
+            1,
+            0.9821788797672
+          ],
+          [
+            4,
+            0.2763206144954
+          ],
+          [
+            7,
+            0.12
+          ],
+          [
+            11,
+            0.0537767564512
+          ],
+          [
+            15,
+            0.0150664987601
+          ]
+        ],
+        "prefix": "P2",
+        "suffix": "Q1",
+        "verified": true
+      },
+      "K12": {
+        "N": 96,
+        "m": 8,
+        "modes": [
+          [
+            1,
+            0.9821788243893
+          ],
+          [
+            4,
+            0.2763106446633
+          ],
+          [
+            7,
+            0.12
+          ],
+          [
+            11,
+            0.0538137381352
+          ],
+          [
+            15,
+            0.0150158576573
+          ]
+        ],
+        "prefix": "P2",
+        "suffix": "Q1",
+        "verified": false
+      },
+      "K13": {
+        "N": 24,
+        "m": 8,
+        "modes": [
+          [
+            1,
+            0.9821788243893
+          ],
+          [
+            4,
+            0.2763106446633
+          ],
+          [
+            7,
+            0.12
+          ]
+        ],
+        "prefix": "P2",
+        "suffix": "Q1",
+        "verified": true
+      },
+      "K14": {
+        "N": 72,
+        "m": 4,
+        "modes": [
+          [
+            1,
+            0.9821788797672
+          ],
+          [
+            4,
+            0.2763206144954
+          ],
+          [
+            7,
+            0.12
+          ],
+          [
+            11,
+            0.0537767564512
+          ],
+          [
+            15,
+            0.0150664987601
+          ]
+        ],
+        "prefix": "P2",
+        "suffix": "Q1",
+        "verified": true
+      },
+      "K15": {
+        "N": 36,
+        "m": 8,
+        "modes": [
+          [
+            1,
+            0.9821788243893
+          ],
+          [
+            4,
+            0.2763106446633
+          ],
+          [
+            7,
+            0.12
+          ],
+          [
+            11,
+            0.0538137381352
+          ]
+        ],
+        "prefix": "P2",
+        "suffix": "Q1",
+        "verified": true
+      },
+      "K16": {
+        "N": 36,
+        "m": 4,
+        "modes": [
+          [
+            1,
+            0.9821788797672
+          ],
+          [
+            4,
+            0.2763206144954
+          ],
+          [
+            7,
+            0.12
+          ],
+          [
+            11,
+            0.0537767564512
+          ]
+        ],
+        "prefix": "P2",
+        "suffix": "Q1",
+        "verified": false
+      },
+      "K17": {
+        "N": 72,
+        "m": 8,
+        "modes": [
+          [
+            1,
+            0.9821788243893
+          ],
+          [
+            4,
+            0.2763106446633
+          ],
+          [
+            7,
+            0.12
+          ],
+          [
+            11,
+            0.0538137381352
+          ],
+          [
+            15,
+            0.0150158576573
+          ]
+        ],
+        "prefix": "P2",
+        "suffix": "Q1",
+        "verified": true
+      }
+    },
+    "credits": 255000,
+    "grids": [
+      12,
+      18,
+      24,
+      36,
+      48,
+      72,
+      96
+    ],
+    "modes": [
+      [
+        1,
+        1,
+        0.1,
+        0.1
+      ],
+      [
+        4,
+        0.29,
+        0.24,
+        0.22
+      ],
+      [
+        7,
+        0.12,
+        0.12,
+        0.085
+      ],
+      [
+        11,
+        0.052,
+        0.054,
+        0.05
+      ],
+      [
+        15,
+        0.016,
+        0.015,
+        0.016
+      ]
+    ],
+    "nu": 0.04,
+    "prefix": "P2",
+    "steps": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "suffix": "Q3",
+    "tolerance": {
+      "D": 0.0011,
+      "E": 0.003
+    }
+  },
+  "fields": {
+    "execute": {
+      "clause": "S2",
+      "facts": [
+        "archive",
+        "credits",
+        "grids",
+        "modes",
+        "nu",
+        "prefix",
+        "steps",
+        "suffix",
+        "tolerance"
+      ],
+      "level": 3
+    }
+  },
+  "followup": {
+    "mesh": [
+      18,
+      24,
+      36,
+      48
+    ],
+    "next": {
+      "brake": [],
+      "drive": [
+        "trip",
+        "brake",
+        "surge"
+      ],
+      "relax": [],
+      "start": [
+        "relax",
+        "drive"
+      ],
+      "surge": [],
+      "trip": []
+    },
+    "seal": 576,
+    "segments": {
+      "brake": {
+        "D": 0.0011,
+        "E": 0.00035,
+        "balance": 8e-05,
+        "duration": 0.125,
+        "embargo": [],
+        "equilibrium": {
+          "1": 0.1,
+          "11": -0.022,
+          "15": -0.025,
+          "4": 0.22,
+          "7": 0.09
+        }
+      },
+      "drive": {
+        "D": 0.003,
+        "E": 0.00135,
+        "balance": 8e-05,
+        "duration": 0.0625,
+        "embargo": [],
+        "equilibrium": {
+          "1": 0.1,
+          "11": 0.066,
+          "15": 0.035,
+          "4": 0.22,
+          "7": 0.09
+        }
+      },
+      "relax": {
+        "D": 0.0009,
+        "E": 0.00025,
+        "balance": 5e-05,
+        "duration": 0.25,
+        "embargo": [
+          "K11"
+        ],
+        "equilibrium": {
+          "1": 0.1,
+          "11": 0,
+          "15": 0,
+          "4": 0.22,
+          "7": 0.085
+        }
+      },
+      "surge": {
+        "D": 0.0021,
+        "E": 0.0013,
+        "balance": 8e-05,
+        "duration": 0.0625,
+        "embargo": [],
+        "equilibrium": {
+          "1": 0.1,
+          "11": 0.16,
+          "15": 0.105,
+          "4": 0.25,
+          "7": 0.13
+        }
+      },
+      "trip": {
+        "D": 0.0018,
+        "E": 0.0011,
+        "balance": 8e-05,
+        "duration": 0.125,
+        "embargo": [
+          "K10"
+        ],
+        "equilibrium": {
+          "1": 0.1,
+          "11": 0.125,
+          "15": 0.075,
+          "4": 0.22,
+          "7": 0.08
+        }
+      }
+    },
+    "slots": 2,
+    "steps": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8
+    ]
+  },
+  "impact": {
+    "changed": [
+      "audit/brake/D",
+      "audit/brake/E",
+      "audit/brake/cutE",
+      "audit/brake/n",
+      "audit/brake/remaining",
+      "audit/brake/residual",
+      "audit/brake/run",
+      "audit/brake/source",
+      "audit/brake/spent",
+      "audit/relax/cutE",
+      "audit/relax/remaining",
+      "audit/relax/run",
+      "audit/relax/source",
+      "audit/relax/spent",
+      "audit/surge/D",
+      "audit/surge/E",
+      "audit/surge/cutE",
+      "audit/surge/n",
+      "audit/surge/remaining",
+      "audit/surge/residual",
+      "audit/surge/run",
+      "audit/surge/source",
+      "audit/surge/spent",
+      "audit/trip/D",
+      "audit/trip/E",
+      "audit/trip/cutE",
+      "audit/trip/n",
+      "audit/trip/remaining",
+      "audit/trip/residual",
+      "audit/trip/run",
+      "audit/trip/source",
+      "audit/trip/spent",
+      "orders/drive",
+      "orders/relax",
+      "orders/start",
+      "orders/surge"
+    ],
+    "commonPlans": 0,
+    "disjoint": [
+      "audit/brake/D",
+      "audit/brake/E",
+      "audit/brake/cutE",
+      "audit/brake/n",
+      "audit/brake/remaining",
+      "audit/brake/residual",
+      "audit/brake/run",
+      "audit/brake/source",
+      "audit/brake/spent",
+      "audit/relax/remaining",
+      "audit/relax/spent",
+      "audit/surge/D",
+      "audit/surge/E",
+      "audit/surge/cutE",
+      "audit/surge/n",
+      "audit/surge/remaining",
+      "audit/surge/residual",
+      "audit/surge/run",
+      "audit/surge/source",
+      "audit/surge/spent",
+      "audit/trip/D",
+      "audit/trip/E",
+      "audit/trip/cutE",
+      "audit/trip/n",
+      "audit/trip/remaining",
+      "audit/trip/residual",
+      "audit/trip/run",
+      "audit/trip/source",
+      "audit/trip/spent",
+      "orders/drive",
+      "orders/start",
+      "orders/surge"
+    ],
+    "overlap": [
+      "audit/relax/cutE",
+      "audit/relax/run",
+      "audit/relax/source",
+      "orders/relax"
+    ],
+    "same": [
+      "audit/brake/exactD",
+      "audit/brake/exactE",
+      "audit/relax/D",
+      "audit/relax/E",
+      "audit/relax/exactD",
+      "audit/relax/exactE",
+      "audit/relax/n",
+      "audit/relax/residual",
+      "audit/surge/exactD",
+      "audit/surge/exactE",
+      "audit/trip/exactD",
+      "audit/trip/exactE",
+      "orders/brake",
+      "orders/trip"
+    ]
+  },
+  "optimum": 239616,
+  "packet": "c11eda2820a3be5e71f56902fcaed37ce0169f0befdae1b09f4671b76ec3e1a5",
+  "policy": {
+    "diagnostic": "ED"
+  },
+  "retained": [
+    "observed/D",
+    "observed/E",
+    "reference/D",
+    "reference/E"
+  ],
+  "route": [
+    "start",
+    "drive",
+    "brake"
+  ],
+  "triggered": [
+    "机时",
+    "续算/fine",
+    "续算/space",
+    "续算/time",
+    "计划/fine",
+    "计划/space",
+    "计划/time",
+    "谱/fine",
+    "谱/space",
+    "谱/time"
+  ]
+}

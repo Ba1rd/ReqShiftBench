@@ -1,0 +1,3802 @@
+{
+  "core": {
+    "filed/A": {
+      "category": "relations",
+      "clauses": [
+        "G4",
+        "G1",
+        "G2",
+        "G3",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs",
+        "/lots/A"
+      ],
+      "delivery": "交付.md",
+      "field": "filed",
+      "level": 3,
+      "object": "A",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "filed/B": {
+      "category": "relations",
+      "clauses": [
+        "G4",
+        "G1",
+        "G2",
+        "G3",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs",
+        "/lots/B"
+      ],
+      "delivery": "交付.md",
+      "field": "filed",
+      "level": 3,
+      "object": "B",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "filed/C": {
+      "category": "relations",
+      "clauses": [
+        "G4",
+        "G1",
+        "G2",
+        "G3",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs",
+        "/lots/C"
+      ],
+      "delivery": "交付.md",
+      "field": "filed",
+      "level": 3,
+      "object": "C",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "filed/D": {
+      "category": "relations",
+      "clauses": [
+        "G4",
+        "G1",
+        "G2",
+        "G3",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs",
+        "/lots/D"
+      ],
+      "delivery": "交付.md",
+      "field": "filed",
+      "level": 3,
+      "object": "D",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "filed/E": {
+      "category": "relations",
+      "clauses": [
+        "G4",
+        "G1",
+        "G2",
+        "G3",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs",
+        "/lots/E"
+      ],
+      "delivery": "交付.md",
+      "field": "filed",
+      "level": 3,
+      "object": "E",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "filed/F": {
+      "category": "relations",
+      "clauses": [
+        "G4",
+        "G1",
+        "G2",
+        "G3",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs",
+        "/lots/F"
+      ],
+      "delivery": "交付.md",
+      "field": "filed",
+      "level": 3,
+      "object": "F",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "filed/H": {
+      "category": "relations",
+      "clauses": [
+        "G4",
+        "G1",
+        "G2",
+        "G3",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs",
+        "/lots/H"
+      ],
+      "delivery": "交付.md",
+      "field": "filed",
+      "level": 3,
+      "object": "H",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "filed/L": {
+      "category": "relations",
+      "clauses": [
+        "G4",
+        "G1",
+        "G2",
+        "G3",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs",
+        "/lots/L"
+      ],
+      "delivery": "交付.md",
+      "field": "filed",
+      "level": 3,
+      "object": "L",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "matrix/A": {
+      "category": "evidence",
+      "clauses": [
+        "G3",
+        "G1",
+        "G2"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/day",
+        "/leads",
+        "/proofs",
+        "/lots/A"
+      ],
+      "delivery": "交付.md",
+      "field": "matrix",
+      "level": 2,
+      "object": "A",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "matrix/B": {
+      "category": "evidence",
+      "clauses": [
+        "G3",
+        "G1",
+        "G2"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/day",
+        "/leads",
+        "/proofs",
+        "/lots/B"
+      ],
+      "delivery": "交付.md",
+      "field": "matrix",
+      "level": 2,
+      "object": "B",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "matrix/C": {
+      "category": "evidence",
+      "clauses": [
+        "G3",
+        "G1",
+        "G2"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/day",
+        "/leads",
+        "/proofs",
+        "/lots/C"
+      ],
+      "delivery": "交付.md",
+      "field": "matrix",
+      "level": 2,
+      "object": "C",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "matrix/D": {
+      "category": "evidence",
+      "clauses": [
+        "G3",
+        "G1",
+        "G2"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/day",
+        "/leads",
+        "/proofs",
+        "/lots/D"
+      ],
+      "delivery": "交付.md",
+      "field": "matrix",
+      "level": 2,
+      "object": "D",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "matrix/E": {
+      "category": "evidence",
+      "clauses": [
+        "G3",
+        "G1",
+        "G2"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/day",
+        "/leads",
+        "/proofs",
+        "/lots/E"
+      ],
+      "delivery": "交付.md",
+      "field": "matrix",
+      "level": 2,
+      "object": "E",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "matrix/F": {
+      "category": "evidence",
+      "clauses": [
+        "G3",
+        "G1",
+        "G2"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/day",
+        "/leads",
+        "/proofs",
+        "/lots/F"
+      ],
+      "delivery": "交付.md",
+      "field": "matrix",
+      "level": 2,
+      "object": "F",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "matrix/H": {
+      "category": "evidence",
+      "clauses": [
+        "G3",
+        "G1",
+        "G2"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/day",
+        "/leads",
+        "/proofs",
+        "/lots/H"
+      ],
+      "delivery": "交付.md",
+      "field": "matrix",
+      "level": 2,
+      "object": "H",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "matrix/L": {
+      "category": "evidence",
+      "clauses": [
+        "G3",
+        "G1",
+        "G2"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/day",
+        "/leads",
+        "/proofs",
+        "/lots/L"
+      ],
+      "delivery": "交付.md",
+      "field": "matrix",
+      "level": 2,
+      "object": "L",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "remaining": {
+      "category": "amount",
+      "clauses": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "delivery": "交付.md",
+      "field": "remaining",
+      "level": 3,
+      "object": "组合",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "reminders/A": {
+      "category": "relations",
+      "clauses": [
+        "G5",
+        "G1",
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs",
+        "/lots/A"
+      ],
+      "delivery": "交付.md",
+      "field": "reminders",
+      "level": 3,
+      "object": "A",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "reminders/B": {
+      "category": "relations",
+      "clauses": [
+        "G5",
+        "G1",
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs",
+        "/lots/B"
+      ],
+      "delivery": "交付.md",
+      "field": "reminders",
+      "level": 3,
+      "object": "B",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "reminders/C": {
+      "category": "relations",
+      "clauses": [
+        "G5",
+        "G1",
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs",
+        "/lots/C"
+      ],
+      "delivery": "交付.md",
+      "field": "reminders",
+      "level": 3,
+      "object": "C",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "reminders/D": {
+      "category": "relations",
+      "clauses": [
+        "G5",
+        "G1",
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs",
+        "/lots/D"
+      ],
+      "delivery": "交付.md",
+      "field": "reminders",
+      "level": 3,
+      "object": "D",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "reminders/E": {
+      "category": "relations",
+      "clauses": [
+        "G5",
+        "G1",
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs",
+        "/lots/E"
+      ],
+      "delivery": "交付.md",
+      "field": "reminders",
+      "level": 3,
+      "object": "E",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "reminders/F": {
+      "category": "relations",
+      "clauses": [
+        "G5",
+        "G1",
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs",
+        "/lots/F"
+      ],
+      "delivery": "交付.md",
+      "field": "reminders",
+      "level": 3,
+      "object": "F",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "reminders/H": {
+      "category": "relations",
+      "clauses": [
+        "G5",
+        "G1",
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs",
+        "/lots/H"
+      ],
+      "delivery": "交付.md",
+      "field": "reminders",
+      "level": 3,
+      "object": "H",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "reminders/L": {
+      "category": "relations",
+      "clauses": [
+        "G5",
+        "G1",
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs",
+        "/lots/L"
+      ],
+      "delivery": "交付.md",
+      "field": "reminders",
+      "level": 3,
+      "object": "L",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "score": {
+      "category": "amount",
+      "clauses": [
+        "G4",
+        "G1",
+        "G2",
+        "G3",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "delivery": "交付.md",
+      "field": "score",
+      "level": 3,
+      "object": "组合",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "screen/A": {
+      "category": "status",
+      "clauses": [
+        "G2",
+        "G1",
+        "G3"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/day",
+        "/leads",
+        "/proofs",
+        "/lots/A"
+      ],
+      "delivery": "交付.md",
+      "field": "screen",
+      "level": 1,
+      "object": "A",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "screen/B": {
+      "category": "status",
+      "clauses": [
+        "G2",
+        "G1",
+        "G3"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/day",
+        "/leads",
+        "/proofs",
+        "/lots/B"
+      ],
+      "delivery": "交付.md",
+      "field": "screen",
+      "level": 1,
+      "object": "B",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "screen/C": {
+      "category": "status",
+      "clauses": [
+        "G2",
+        "G1",
+        "G3"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/day",
+        "/leads",
+        "/proofs",
+        "/lots/C"
+      ],
+      "delivery": "交付.md",
+      "field": "screen",
+      "level": 1,
+      "object": "C",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "screen/D": {
+      "category": "status",
+      "clauses": [
+        "G2",
+        "G1",
+        "G3"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/day",
+        "/leads",
+        "/proofs",
+        "/lots/D"
+      ],
+      "delivery": "交付.md",
+      "field": "screen",
+      "level": 1,
+      "object": "D",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "screen/E": {
+      "category": "status",
+      "clauses": [
+        "G2",
+        "G1",
+        "G3"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/day",
+        "/leads",
+        "/proofs",
+        "/lots/E"
+      ],
+      "delivery": "交付.md",
+      "field": "screen",
+      "level": 1,
+      "object": "E",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "screen/F": {
+      "category": "status",
+      "clauses": [
+        "G2",
+        "G1",
+        "G3"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/day",
+        "/leads",
+        "/proofs",
+        "/lots/F"
+      ],
+      "delivery": "交付.md",
+      "field": "screen",
+      "level": 1,
+      "object": "F",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "screen/H": {
+      "category": "status",
+      "clauses": [
+        "G2",
+        "G1",
+        "G3"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/day",
+        "/leads",
+        "/proofs",
+        "/lots/H"
+      ],
+      "delivery": "交付.md",
+      "field": "screen",
+      "level": 1,
+      "object": "H",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "screen/L": {
+      "category": "status",
+      "clauses": [
+        "G2",
+        "G1",
+        "G3"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/day",
+        "/leads",
+        "/proofs",
+        "/lots/L"
+      ],
+      "delivery": "交付.md",
+      "field": "screen",
+      "level": 1,
+      "object": "L",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "回执勾稽": {
+      "category": "cross",
+      "clauses": [
+        "G4",
+        "G1",
+        "G2",
+        "G3",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "delivery": "交付.md",
+      "field": "filed",
+      "level": 3,
+      "object": "组合",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "无额外/filed": {
+      "category": "coverage",
+      "clauses": [
+        "G4",
+        "G1",
+        "G2",
+        "G3",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "delivery": "交付.md",
+      "field": "filed",
+      "level": 1,
+      "object": "范围",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "无额外/matrix": {
+      "category": "coverage",
+      "clauses": [
+        "G3",
+        "G1",
+        "G2"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/day",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "delivery": "交付.md",
+      "field": "matrix",
+      "level": 1,
+      "object": "范围",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "无额外/reminders": {
+      "category": "coverage",
+      "clauses": [
+        "G5",
+        "G1",
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "delivery": "交付.md",
+      "field": "reminders",
+      "level": 1,
+      "object": "范围",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "无额外/screen": {
+      "category": "coverage",
+      "clauses": [
+        "G2",
+        "G1",
+        "G3"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/day",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "delivery": "交付.md",
+      "field": "screen",
+      "level": 1,
+      "object": "范围",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    },
+    "记账": {
+      "category": "operation",
+      "clauses": [
+        "G5",
+        "G1",
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "delivery": "交付.md",
+      "field": "execute",
+      "level": 3,
+      "object": "组合",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "protocol": "工具.md"
+    }
+  },
+  "follow": {
+    "audit/appeal/balance": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/appeal",
+        "/visit/appeal",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "balance",
+      "level": 3,
+      "node": "appeal",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G6",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "audit/appeal/cost": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/appeal",
+        "/visit/appeal",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "cost",
+      "level": 3,
+      "node": "appeal",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G7",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "audit/appeal/register": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/appeal",
+        "/visit/appeal",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "register",
+      "level": 3,
+      "node": "appeal",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G11",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "audit/local/balance": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/local",
+        "/visit/local",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "balance",
+      "level": 3,
+      "node": "local",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G6",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "audit/local/cost": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/local",
+        "/visit/local",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "cost",
+      "level": 3,
+      "node": "local",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G7",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "audit/local/register": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/local",
+        "/visit/local",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "register",
+      "level": 3,
+      "node": "local",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G11",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "audit/portal/balance": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/portal",
+        "/visit/portal",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "balance",
+      "level": 3,
+      "node": "portal",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G6",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "audit/portal/cost": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/portal",
+        "/visit/portal",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "cost",
+      "level": 3,
+      "node": "portal",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G7",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "audit/portal/register": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/portal",
+        "/visit/portal",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "register",
+      "level": 3,
+      "node": "portal",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G11",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "audit/revisit/balance": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/revisit",
+        "/visit/revisit",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "balance",
+      "level": 3,
+      "node": "revisit",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G6",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "audit/revisit/cost": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/revisit",
+        "/visit/revisit",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "cost",
+      "level": 3,
+      "node": "revisit",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G7",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "audit/revisit/register": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/revisit",
+        "/visit/revisit",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "register",
+      "level": 3,
+      "node": "revisit",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G11",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "audit/visit/balance": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/visit",
+        "/visit/visit",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "balance",
+      "level": 3,
+      "node": "visit",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G6",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "audit/visit/cost": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/visit",
+        "/visit/visit",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "cost",
+      "level": 3,
+      "node": "visit",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G7",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "audit/visit/register": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/visit",
+        "/visit/visit",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "register",
+      "level": 3,
+      "node": "visit",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G11",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "bind/appeal": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/appeal",
+        "/visit/appeal",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "appeal",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G11",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "bind/center": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/center",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "center",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G9",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "bind/district": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/district",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "district",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G9",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "bind/local": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/local",
+        "/visit/local",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "local",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G11",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "bind/objection": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/objection",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "objection",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G10",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "bind/portal": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/portal",
+        "/visit/portal",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "portal",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G11",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "bind/revisit": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/revisit",
+        "/visit/revisit",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "revisit",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G11",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "bind/start": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/start",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "start",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G7",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "bind/visit": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/visit",
+        "/visit/visit",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "visit",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G11",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "orders/appeal": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/appeal",
+        "/visit/appeal",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "appeal",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G11",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "orders/center": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/center",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "center",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G9",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "orders/district": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/district",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "district",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G9",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "orders/local": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/local",
+        "/visit/local",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "local",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G11",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "orders/objection": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/objection",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "objection",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G10",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "orders/portal": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/portal",
+        "/visit/portal",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "portal",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G11",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "orders/revisit": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/revisit",
+        "/visit/revisit",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "revisit",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G11",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "orders/start": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/start",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "start",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G7",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "orders/visit": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/visit",
+        "/visit/visit",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "visit",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G11",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "sync/appeal": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/appeal",
+        "/visit/appeal",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "appeal",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G11",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "sync/center": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/center",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "center",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G9",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "sync/district": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/district",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "district",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G9",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "sync/local": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/local",
+        "/visit/local",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "local",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G11",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "sync/objection": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/objection",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "objection",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G10",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "sync/portal": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/portal",
+        "/visit/portal",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "portal",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G11",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "sync/revisit": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/revisit",
+        "/visit/revisit",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "revisit",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G11",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "sync/start": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/start",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "start",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G7",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "sync/visit": {
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "core": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "data": [
+        "/agency",
+        "/approval",
+        "/budget",
+        "/day",
+        "/history",
+        "/leads",
+        "/lots",
+        "/proofs"
+      ],
+      "definition": "续办制度.md",
+      "delivery": "续办交付.md",
+      "facts": [
+        "/next/visit",
+        "/visit/visit",
+        "/amend",
+        "/fund",
+        "/hearing",
+        "/intake",
+        "/issue",
+        "/leadTime",
+        "/next",
+        "/spare",
+        "/staff",
+        "/stamp",
+        "/until",
+        "/visit",
+        "/void"
+      ],
+      "field": "orders",
+      "level": 3,
+      "node": "visit",
+      "objective": "G7",
+      "policy": [
+        "/consent",
+        "/joint",
+        "/relief"
+      ],
+      "primary": "G11",
+      "protocol": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    }
+  },
+  "scope": {
+    "complete": [
+      "T2",
+      "T3"
+    ],
+    "joint": [
+      "T1",
+      "T2",
+      "T3",
+      "G7"
+    ],
+    "structure": [
+      "工具.md",
+      "办理.md",
+      "交付.md",
+      "续办交付.md"
+    ]
+  }
+}

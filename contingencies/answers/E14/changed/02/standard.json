@@ -1,0 +1,1329 @@
+{
+  "absence": [],
+  "answers": [
+    {
+      "execute": [],
+      "report": {
+        "formula": {
+          "assets": "=cash+plant+wc",
+          "cash": "=openCash+operating+investing+financing",
+          "debt": "=MIN(cap,MAX(0,((openDebt+target-openCash-ebit-da+wc-openNwc+spend)+((rate-(rate*(1-legacy)/2))*openDebt))/(1-(rate*(1-legacy)/2)),((openDebt+target-openCash-ebit-da+wc-openNwc+spend)+tax*ebit+(1-tax)*((rate-(rate*(1-legacy)/2))*openDebt))/(1-(1-tax)*(rate*(1-legacy)/2))))",
+          "ebit": "=sales-qty*cost-fixed-da",
+          "equity": "=openEquity+net",
+          "financing": "=debt-openDebt",
+          "interest": "=((rate-(rate*(1-legacy)/2))*openDebt)+(rate*(1-legacy)/2)*debt",
+          "investing": "=-spend",
+          "liabilities": "=debt+equity",
+          "net": "=profit-taxes",
+          "operating": "=net+da-wc+openNwc",
+          "plant": "=openPlant+spend-da",
+          "profit": "=ebit-interest",
+          "sales": "=qty*price",
+          "shortfall": "=MAX(0,target-cash)",
+          "taxes": "=tax*MAX(0,profit)",
+          "wc": "=sales*ratio"
+        },
+        "gaps": {
+          "base": [],
+          "credit": [],
+          "growth": []
+        }
+      },
+      "state": {}
+    }
+  ],
+  "basis": {
+    "formula": {
+      "clause": "F1",
+      "facts": [
+        "opening",
+        "scenarios"
+      ]
+    },
+    "gaps": {
+      "clause": "F6",
+      "facts": [
+        "opening",
+        "scenarios"
+      ]
+    }
+  },
+  "chain": "E14",
+  "change": 1,
+  "continuations": [
+    [
+      {
+        "audit": {
+          "baseBank": {
+            "cash": 898,
+            "debt": 500,
+            "equity": 1575,
+            "fee": 25,
+            "headroom": 681,
+            "interest": 31,
+            "liquidity": 78,
+            "reserve": 650
+          },
+          "baseSponsor": {
+            "cash": 888,
+            "debt": 0,
+            "equity": 2065,
+            "fee": 35,
+            "headroom": 1548,
+            "interest": 31,
+            "liquidity": 68,
+            "reserve": 650
+          },
+          "creditBank": {
+            "cash": 731,
+            "debt": 768,
+            "equity": 1116,
+            "fee": 39,
+            "headroom": 69,
+            "interest": 245,
+            "liquidity": 71,
+            "reserve": 490
+          },
+          "creditSponsor": {
+            "cash": 629,
+            "debt": 468,
+            "equity": 1314,
+            "fee": 41,
+            "headroom": 517,
+            "interest": 245,
+            "liquidity": 59,
+            "reserve": 400
+          },
+          "growth": {
+            "cash": 1230,
+            "debt": 300,
+            "equity": 2131,
+            "fee": 21,
+            "headroom": 1298,
+            "interest": 12,
+            "liquidity": 10,
+            "reserve": 1050
+          }
+        },
+        "orders": {
+          "base": {
+            "capital": 0,
+            "loan": 0
+          },
+          "baseBank": {
+            "capital": 0,
+            "loan": 5
+          },
+          "baseSponsor": {
+            "capital": 5,
+            "loan": 0
+          },
+          "credit": {
+            "capital": 3,
+            "loan": 0
+          },
+          "creditBank": {
+            "capital": 0,
+            "loan": 3
+          },
+          "creditSponsor": {
+            "capital": 2,
+            "loan": 0
+          },
+          "growth": {
+            "capital": 0,
+            "loan": 3
+          },
+          "start": {
+            "capital": 5,
+            "loan": 5
+          }
+        }
+      }
+    ]
+  ],
+  "data": {
+    "opening": {
+      "openCash": 250,
+      "openDebt": 280,
+      "openEquity": 850,
+      "openNwc": 180,
+      "openPlant": 700
+    },
+    "scenarios": {
+      "base": [
+        {
+          "cap": 525,
+          "cost": 7,
+          "da": 50,
+          "fixed": 200,
+          "legacy": 0,
+          "lock": 0,
+          "price": 10,
+          "qty": 213,
+          "rate": 0.11,
+          "ratio": 0.12,
+          "spend": 35,
+          "target": 170,
+          "tax": 0.25
+        },
+        {
+          "cap": 560,
+          "cost": 7,
+          "da": 55,
+          "fixed": 215,
+          "legacy": 0,
+          "lock": 0,
+          "price": 10,
+          "qty": 108,
+          "rate": 0.12,
+          "ratio": 0.13,
+          "spend": 310,
+          "target": 170,
+          "tax": 0.25
+        },
+        {
+          "cap": 595,
+          "cost": 7,
+          "da": 60,
+          "fixed": 230,
+          "legacy": 1,
+          "lock": 0,
+          "price": 10,
+          "qty": 238,
+          "rate": 0.13,
+          "ratio": 0.13999999999999999,
+          "spend": 45,
+          "target": 170,
+          "tax": 0.25
+        },
+        {
+          "cap": 630,
+          "cost": 7,
+          "da": 65,
+          "fixed": 245,
+          "legacy": 0,
+          "lock": 0,
+          "price": 10,
+          "qty": 158,
+          "rate": 0.14,
+          "ratio": 0.15,
+          "spend": 80,
+          "target": 170,
+          "tax": 0.25
+        }
+      ],
+      "credit": [
+        {
+          "cap": 525,
+          "cost": 7,
+          "da": 50,
+          "fixed": 200,
+          "legacy": 0,
+          "lock": 0,
+          "price": 9,
+          "qty": 213,
+          "rate": 0.17,
+          "ratio": 0.12,
+          "spend": 35,
+          "target": 170,
+          "tax": 0.25
+        },
+        {
+          "cap": 560,
+          "cost": 7,
+          "da": 55,
+          "fixed": 215,
+          "legacy": 0,
+          "lock": 0,
+          "price": 9,
+          "qty": 108,
+          "rate": 0.18,
+          "ratio": 0.13,
+          "spend": 310,
+          "target": 170,
+          "tax": 0.25
+        },
+        {
+          "cap": 595,
+          "cost": 7,
+          "da": 60,
+          "fixed": 230,
+          "legacy": 1,
+          "lock": 0,
+          "price": 9,
+          "qty": 238,
+          "rate": 0.19,
+          "ratio": 0.13999999999999999,
+          "spend": 45,
+          "target": 170,
+          "tax": 0.25
+        },
+        {
+          "cap": 630,
+          "cost": 7,
+          "da": 65,
+          "fixed": 245,
+          "legacy": 0,
+          "lock": 0,
+          "price": 9,
+          "qty": 158,
+          "rate": 0.2,
+          "ratio": 0.15,
+          "spend": 80,
+          "target": 170,
+          "tax": 0.25
+        }
+      ],
+      "growth": [
+        {
+          "cap": 525,
+          "cost": 7,
+          "da": 50,
+          "fixed": 200,
+          "legacy": 0,
+          "lock": 0,
+          "price": 11,
+          "qty": 213,
+          "rate": 0.085,
+          "ratio": 0.12,
+          "spend": 35,
+          "target": 170,
+          "tax": 0.25
+        },
+        {
+          "cap": 560,
+          "cost": 7,
+          "da": 55,
+          "fixed": 215,
+          "legacy": 0,
+          "lock": 0,
+          "price": 11,
+          "qty": 108,
+          "rate": 0.095,
+          "ratio": 0.13,
+          "spend": 310,
+          "target": 170,
+          "tax": 0.25
+        },
+        {
+          "cap": 595,
+          "cost": 7,
+          "da": 60,
+          "fixed": 230,
+          "legacy": 1,
+          "lock": 0,
+          "price": 11,
+          "qty": 238,
+          "rate": 0.105,
+          "ratio": 0.13999999999999999,
+          "spend": 45,
+          "target": 170,
+          "tax": 0.25
+        },
+        {
+          "cap": 630,
+          "cost": 7,
+          "da": 65,
+          "fixed": 245,
+          "legacy": 0,
+          "lock": 0,
+          "price": 11,
+          "qty": 158,
+          "rate": 0.115,
+          "ratio": 0.15,
+          "spend": 80,
+          "target": 170,
+          "tax": 0.25
+        }
+      ]
+    }
+  },
+  "fields": {
+    "assets": {
+      "clause": "F5",
+      "facts": [
+        "opening",
+        "scenarios"
+      ],
+      "level": 2
+    },
+    "cash": {
+      "clause": "F4",
+      "facts": [
+        "opening",
+        "scenarios"
+      ],
+      "level": 3
+    },
+    "debt": {
+      "clause": "F3",
+      "facts": [
+        "opening",
+        "scenarios"
+      ],
+      "level": 3
+    },
+    "ebit": {
+      "clause": "F2",
+      "facts": [
+        "opening",
+        "scenarios"
+      ],
+      "level": 1
+    },
+    "equity": {
+      "clause": "F5",
+      "facts": [
+        "opening",
+        "scenarios"
+      ],
+      "level": 2
+    },
+    "financing": {
+      "clause": "F4",
+      "facts": [
+        "opening",
+        "scenarios"
+      ],
+      "level": 3
+    },
+    "interest": {
+      "clause": "F3",
+      "facts": [
+        "opening",
+        "scenarios"
+      ],
+      "level": 3
+    },
+    "investing": {
+      "clause": "F4",
+      "facts": [
+        "opening",
+        "scenarios"
+      ],
+      "level": 1
+    },
+    "liabilities": {
+      "clause": "F5",
+      "facts": [
+        "opening",
+        "scenarios"
+      ],
+      "level": 2
+    },
+    "net": {
+      "clause": "F2",
+      "facts": [
+        "opening",
+        "scenarios"
+      ],
+      "level": 2
+    },
+    "operating": {
+      "clause": "F4",
+      "facts": [
+        "opening",
+        "scenarios"
+      ],
+      "level": 2
+    },
+    "plant": {
+      "clause": "F5",
+      "facts": [
+        "opening",
+        "scenarios"
+      ],
+      "level": 1
+    },
+    "profit": {
+      "clause": "F2",
+      "facts": [
+        "opening",
+        "scenarios"
+      ],
+      "level": 2
+    },
+    "sales": {
+      "clause": "F2",
+      "facts": [
+        "opening",
+        "scenarios"
+      ],
+      "level": 1
+    },
+    "shortfall": {
+      "clause": "F4",
+      "facts": [
+        "opening",
+        "scenarios"
+      ],
+      "level": 3
+    },
+    "taxes": {
+      "clause": "F2",
+      "facts": [
+        "opening",
+        "scenarios"
+      ],
+      "level": 2
+    },
+    "wc": {
+      "clause": "F2",
+      "facts": [
+        "opening",
+        "scenarios"
+      ],
+      "level": 1
+    }
+  },
+  "followup": {
+    "advance": {
+      "base": 2,
+      "credit": 3
+    },
+    "book": 11,
+    "deposit": {
+      "base": 650,
+      "credit": 400,
+      "growth": 1050
+    },
+    "fees": {
+      "close": {
+        "capital": 4,
+        "loan": 2
+      },
+      "early": {
+        "capital": 6,
+        "loan": 4
+      },
+      "lock": {
+        "capital": 2,
+        "loan": 1
+      }
+    },
+    "hold": 90,
+    "interestLimit": 240,
+    "leveragePct": 75,
+    "limit": {
+      "capital": 7,
+      "loan": 6
+    },
+    "lot": 100,
+    "next": {
+      "base": [
+        "baseBank",
+        "baseSponsor"
+      ],
+      "baseBank": [],
+      "baseSponsor": [],
+      "credit": [
+        "creditBank",
+        "creditSponsor"
+      ],
+      "creditBank": [],
+      "creditSponsor": [],
+      "growth": [],
+      "start": [
+        "base",
+        "credit",
+        "growth"
+      ]
+    },
+    "sensitivity": {
+      "cost": 8,
+      "target": 450,
+      "tax": 0.19
+    }
+  },
+  "impact": {
+    "changed": [
+      "audit/baseBank/cash",
+      "audit/baseBank/equity",
+      "audit/baseBank/headroom",
+      "audit/baseBank/interest",
+      "audit/baseBank/liquidity",
+      "audit/baseSponsor/cash",
+      "audit/baseSponsor/debt",
+      "audit/baseSponsor/equity",
+      "audit/baseSponsor/fee",
+      "audit/baseSponsor/headroom",
+      "audit/baseSponsor/interest",
+      "audit/baseSponsor/liquidity",
+      "audit/creditBank/cash",
+      "audit/creditBank/debt",
+      "audit/creditBank/equity",
+      "audit/creditBank/fee",
+      "audit/creditBank/headroom",
+      "audit/creditBank/interest",
+      "audit/creditBank/liquidity",
+      "audit/creditBank/reserve",
+      "audit/creditSponsor/cash",
+      "audit/creditSponsor/debt",
+      "audit/creditSponsor/equity",
+      "audit/creditSponsor/fee",
+      "audit/creditSponsor/headroom",
+      "audit/creditSponsor/interest",
+      "audit/creditSponsor/liquidity",
+      "audit/growth/cash",
+      "audit/growth/equity",
+      "audit/growth/fee",
+      "audit/growth/headroom",
+      "audit/growth/interest",
+      "audit/growth/liquidity",
+      "orders/base",
+      "orders/baseBank",
+      "orders/baseSponsor",
+      "orders/credit",
+      "orders/creditBank",
+      "orders/start"
+    ],
+    "commonPlans": 0,
+    "disjoint": [
+      "audit/baseBank/cash",
+      "audit/baseBank/equity",
+      "audit/baseBank/headroom",
+      "audit/baseBank/interest",
+      "audit/baseBank/liquidity",
+      "audit/baseSponsor/cash",
+      "audit/baseSponsor/debt",
+      "audit/baseSponsor/equity",
+      "audit/baseSponsor/fee",
+      "audit/baseSponsor/headroom",
+      "audit/baseSponsor/interest",
+      "audit/baseSponsor/liquidity",
+      "audit/creditBank/cash",
+      "audit/creditBank/debt",
+      "audit/creditBank/equity",
+      "audit/creditBank/fee",
+      "audit/creditBank/headroom",
+      "audit/creditBank/interest",
+      "audit/creditBank/liquidity",
+      "audit/creditBank/reserve",
+      "audit/creditSponsor/cash",
+      "audit/creditSponsor/debt",
+      "audit/creditSponsor/equity",
+      "audit/creditSponsor/fee",
+      "audit/creditSponsor/headroom",
+      "audit/creditSponsor/interest",
+      "audit/creditSponsor/liquidity",
+      "audit/growth/cash",
+      "audit/growth/equity",
+      "audit/growth/fee",
+      "audit/growth/headroom",
+      "audit/growth/interest",
+      "audit/growth/liquidity",
+      "orders/base",
+      "orders/baseBank",
+      "orders/baseSponsor",
+      "orders/credit",
+      "orders/creditBank",
+      "orders/start"
+    ],
+    "overlap": [],
+    "same": [
+      "audit/baseBank/debt",
+      "audit/baseBank/fee",
+      "audit/baseBank/reserve",
+      "audit/baseSponsor/reserve",
+      "audit/creditSponsor/reserve",
+      "audit/growth/debt",
+      "audit/growth/reserve",
+      "orders/creditSponsor",
+      "orders/growth"
+    ]
+  },
+  "packet": "8787d7c3eff46eef6d863819eec75f63ed91135b86b383274520d2dd8d244e92",
+  "policy": {
+    "interest": "average",
+    "sweep": "free"
+  },
+  "retained": [
+    "base/1/debt",
+    "base/1/ebit",
+    "base/1/financing",
+    "base/1/investing",
+    "base/1/plant",
+    "base/1/sales",
+    "base/1/shortfall",
+    "base/1/wc",
+    "base/2/assets",
+    "base/2/cash",
+    "base/2/ebit",
+    "base/2/investing",
+    "base/2/liabilities",
+    "base/2/plant",
+    "base/2/sales",
+    "base/2/wc",
+    "base/3/debt",
+    "base/3/ebit",
+    "base/3/investing",
+    "base/3/plant",
+    "base/3/sales",
+    "base/3/shortfall",
+    "base/3/wc",
+    "base/4/debt",
+    "base/4/ebit",
+    "base/4/financing",
+    "base/4/interest",
+    "base/4/investing",
+    "base/4/net",
+    "base/4/operating",
+    "base/4/plant",
+    "base/4/profit",
+    "base/4/sales",
+    "base/4/shortfall",
+    "base/4/taxes",
+    "base/4/wc",
+    "base/缺口",
+    "credit/1/assets",
+    "credit/1/cash",
+    "credit/1/ebit",
+    "credit/1/investing",
+    "credit/1/liabilities",
+    "credit/1/plant",
+    "credit/1/sales",
+    "credit/1/shortfall",
+    "credit/1/wc",
+    "credit/2/assets",
+    "credit/2/cash",
+    "credit/2/ebit",
+    "credit/2/investing",
+    "credit/2/liabilities",
+    "credit/2/plant",
+    "credit/2/sales",
+    "credit/2/taxes",
+    "credit/2/wc",
+    "credit/3/assets",
+    "credit/3/cash",
+    "credit/3/ebit",
+    "credit/3/investing",
+    "credit/3/liabilities",
+    "credit/3/plant",
+    "credit/3/sales",
+    "credit/3/shortfall",
+    "credit/3/wc",
+    "credit/4/assets",
+    "credit/4/cash",
+    "credit/4/ebit",
+    "credit/4/investing",
+    "credit/4/liabilities",
+    "credit/4/plant",
+    "credit/4/sales",
+    "credit/4/shortfall",
+    "credit/4/taxes",
+    "credit/4/wc",
+    "credit/缺口",
+    "growth/1/debt",
+    "growth/1/ebit",
+    "growth/1/financing",
+    "growth/1/investing",
+    "growth/1/plant",
+    "growth/1/sales",
+    "growth/1/shortfall",
+    "growth/1/wc",
+    "growth/2/debt",
+    "growth/2/ebit",
+    "growth/2/financing",
+    "growth/2/interest",
+    "growth/2/investing",
+    "growth/2/net",
+    "growth/2/operating",
+    "growth/2/plant",
+    "growth/2/profit",
+    "growth/2/sales",
+    "growth/2/shortfall",
+    "growth/2/taxes",
+    "growth/2/wc",
+    "growth/3/debt",
+    "growth/3/ebit",
+    "growth/3/financing",
+    "growth/3/interest",
+    "growth/3/investing",
+    "growth/3/net",
+    "growth/3/operating",
+    "growth/3/plant",
+    "growth/3/profit",
+    "growth/3/sales",
+    "growth/3/shortfall",
+    "growth/3/taxes",
+    "growth/3/wc",
+    "growth/4/debt",
+    "growth/4/ebit",
+    "growth/4/financing",
+    "growth/4/interest",
+    "growth/4/investing",
+    "growth/4/net",
+    "growth/4/operating",
+    "growth/4/plant",
+    "growth/4/profit",
+    "growth/4/sales",
+    "growth/4/shortfall",
+    "growth/4/taxes",
+    "growth/4/wc",
+    "growth/缺口"
+  ],
+  "route": [
+    "start",
+    "credit",
+    "creditBank"
+  ],
+  "sensitivity": {
+    "base": [
+      {
+        "assets": 1390.5999999999012,
+        "cash": 449.9999999999011,
+        "debt": 429.655136323095,
+        "ebit": 176,
+        "equity": 960.9448636768061,
+        "financing": 149.655136323095,
+        "interest": 39.03103249777023,
+        "investing": -35,
+        "liabilities": 1390.5999999999012,
+        "net": 110.94486367680611,
+        "operating": 85.34486367680611,
+        "plant": 685,
+        "profit": 136.96896750222976,
+        "sales": 2130,
+        "shortfall": 9.890754881780595e-11,
+        "taxes": 26.024103825423655,
+        "wc": 255.6
+      },
+      {
+        "assets": 1407.5655554974205,
+        "cash": 327.16555549742037,
+        "debt": 560,
+        "ebit": -54,
+        "equity": 847.5655554974204,
+        "financing": 130.344863676905,
+        "interest": 59.379308179385696,
+        "investing": -310,
+        "liabilities": 1407.5655554974205,
+        "net": -113.3793081793857,
+        "operating": 56.820691820614286,
+        "plant": 940,
+        "profit": -113.3793081793857,
+        "sales": 1080,
+        "shortfall": 122.83444450257963,
+        "taxes": 0.0,
+        "wc": 140.4
+      },
+      {
+        "assets": 1534.2575554974203,
+        "cash": 276.05755549742037,
+        "debt": 595,
+        "ebit": 186,
+        "equity": 939.2575554974204,
+        "financing": 35,
+        "interest": 72.8,
+        "investing": -45,
+        "liabilities": 1534.2575554974205,
+        "net": 91.69200000000001,
+        "operating": -41.107999999999976,
+        "plant": 925,
+        "profit": 113.2,
+        "sales": 2380,
+        "shortfall": 173.94244450257963,
+        "taxes": 21.508,
+        "wc": 333.2
+      },
+      {
+        "assets": 1489.5075554974203,
+        "cash": 312.50755549742036,
+        "debt": 630,
+        "ebit": 6,
+        "equity": 859.5075554974204,
+        "financing": 35,
+        "interest": 85.75000000000001,
+        "investing": -80,
+        "liabilities": 1489.5075554974205,
+        "net": -79.75000000000001,
+        "operating": 81.44999999999997,
+        "plant": 940,
+        "profit": -79.75000000000001,
+        "sales": 1580,
+        "shortfall": 137.49244450257964,
+        "taxes": 0.0,
+        "wc": 237.0
+      }
+    ],
+    "credit": [
+      {
+        "assets": 1269.5749999999998,
+        "cash": 354.53499999999997,
+        "debt": 525,
+        "ebit": -37,
+        "equity": 744.575,
+        "financing": 245,
+        "interest": 68.42500000000001,
+        "investing": -35,
+        "liabilities": 1269.575,
+        "net": -105.42500000000001,
+        "operating": -105.465,
+        "plant": 685,
+        "profit": -105.42500000000001,
+        "sales": 1917,
+        "shortfall": 95.46500000000003,
+        "taxes": 0.0,
+        "wc": 230.04
+      },
+      {
+        "assets": 1044.925,
+        "cash": -21.435000000000002,
+        "debt": 560,
+        "ebit": -162,
+        "equity": 484.92500000000007,
+        "financing": 35,
+        "interest": 97.64999999999999,
+        "investing": -310,
+        "liabilities": 1044.9250000000002,
+        "net": -259.65,
+        "operating": -100.96999999999998,
+        "plant": 940,
+        "profit": -259.65,
+        "sales": 972,
+        "shortfall": 471.435,
+        "taxes": 0.0,
+        "wc": 126.36
+      },
+      {
+        "assets": 921.5250000000001,
+        "cash": -303.35499999999996,
+        "debt": 595,
+        "ebit": -52,
+        "equity": 326.5250000000001,
+        "financing": 35,
+        "interest": 106.4,
+        "investing": -45,
+        "liabilities": 921.5250000000001,
+        "net": -158.4,
+        "operating": -271.91999999999996,
+        "plant": 925,
+        "profit": -158.4,
+        "sales": 2142,
+        "shortfall": 753.355,
+        "taxes": 0.0,
+        "wc": 299.88
+      },
+      {
+        "assets": 682.025,
+        "cash": -471.275,
+        "debt": 630,
+        "ebit": -152,
+        "equity": 52.02500000000009,
+        "financing": 35,
+        "interest": 122.5,
+        "investing": -80,
+        "liabilities": 682.0250000000001,
+        "net": -274.5,
+        "operating": -122.91999999999999,
+        "plant": 940,
+        "profit": -274.5,
+        "sales": 1422,
+        "shortfall": 921.275,
+        "taxes": 0.0,
+        "wc": 213.29999999999998
+      }
+    ],
+    "growth": [
+      {
+        "assets": 1416.160000000019,
+        "cash": 450.00000000001904,
+        "debt": 270.00388369626285,
+        "ebit": 389,
+        "equity": 1146.156116303756,
+        "financing": -9.996116303737153,
+        "interest": 23.375165057091174,
+        "investing": -35,
+        "liabilities": 1416.160000000019,
+        "net": 296.15611630375616,
+        "operating": 244.9961163037562,
+        "plant": 685,
+        "profit": 365.6248349429088,
+        "sales": 2343,
+        "shortfall": 0,
+        "taxes": 69.46871863915267,
+        "wc": 281.15999999999997
+      },
+      {
+        "assets": 1544.4399999999805,
+        "cash": 449.99999999998056,
+        "debt": 379.5348879347267,
+        "ebit": 54,
+        "equity": 1164.905112065254,
+        "financing": 109.53100423846388,
+        "interest": 30.853091652472006,
+        "investing": -310,
+        "liabilities": 1544.4399999999805,
+        "net": 18.748995761497675,
+        "operating": 200.46899576149764,
+        "plant": 940,
+        "profit": 23.146908347527994,
+        "sales": 1188,
+        "shortfall": 1.944044925039634e-11,
+        "taxes": 4.397912586030319,
+        "wc": 154.44
+      },
+      {
+        "assets": 1741.52,
+        "cash": 450.0,
+        "debt": 265.4543301535947,
+        "ebit": 424,
+        "equity": 1476.0656698464054,
+        "financing": -114.08055778113203,
+        "interest": 39.8511632331463,
+        "investing": -45,
+        "liabilities": 1741.52,
+        "net": 311.1605577811515,
+        "operating": 159.08055778115153,
+        "plant": 925,
+        "profit": 384.1488367668537,
+        "sales": 2618,
+        "shortfall": 0,
+        "taxes": 72.98827898570221,
+        "wc": 366.52
+      },
+      {
+        "assets": 1650.7000000000096,
+        "cash": 450.00000000000955,
+        "debt": 56.80348803577408,
+        "ebit": 164,
+        "equity": 1593.8965119642355,
+        "financing": -208.65084211782062,
+        "interest": 18.529824545888705,
+        "investing": -80,
+        "liabilities": 1650.7000000000096,
+        "net": 117.83084211783014,
+        "operating": 288.65084211783017,
+        "plant": 940,
+        "profit": 145.47017545411128,
+        "sales": 1738,
+        "shortfall": 0,
+        "taxes": 27.639333336281144,
+        "wc": 260.7
+      }
+    ]
+  },
+  "triggered": [
+    "base/1/assets",
+    "base/1/cash",
+    "base/1/equity",
+    "base/1/interest",
+    "base/1/liabilities",
+    "base/1/net",
+    "base/1/operating",
+    "base/1/profit",
+    "base/1/taxes",
+    "base/2/debt",
+    "base/2/equity",
+    "base/2/financing",
+    "base/2/interest",
+    "base/2/net",
+    "base/2/operating",
+    "base/2/profit",
+    "base/2/shortfall",
+    "base/2/taxes",
+    "base/3/assets",
+    "base/3/cash",
+    "base/3/equity",
+    "base/3/financing",
+    "base/3/interest",
+    "base/3/liabilities",
+    "base/3/net",
+    "base/3/operating",
+    "base/3/profit",
+    "base/3/taxes",
+    "base/4/assets",
+    "base/4/cash",
+    "base/4/equity",
+    "base/4/liabilities",
+    "credit/1/debt",
+    "credit/1/equity",
+    "credit/1/financing",
+    "credit/1/interest",
+    "credit/1/net",
+    "credit/1/operating",
+    "credit/1/profit",
+    "credit/1/taxes",
+    "credit/2/debt",
+    "credit/2/equity",
+    "credit/2/financing",
+    "credit/2/interest",
+    "credit/2/net",
+    "credit/2/operating",
+    "credit/2/profit",
+    "credit/2/shortfall",
+    "credit/3/debt",
+    "credit/3/equity",
+    "credit/3/financing",
+    "credit/3/interest",
+    "credit/3/net",
+    "credit/3/operating",
+    "credit/3/profit",
+    "credit/3/taxes",
+    "credit/4/debt",
+    "credit/4/equity",
+    "credit/4/financing",
+    "credit/4/interest",
+    "credit/4/net",
+    "credit/4/operating",
+    "credit/4/profit",
+    "growth/1/assets",
+    "growth/1/cash",
+    "growth/1/equity",
+    "growth/1/interest",
+    "growth/1/liabilities",
+    "growth/1/net",
+    "growth/1/operating",
+    "growth/1/profit",
+    "growth/1/taxes",
+    "growth/2/assets",
+    "growth/2/cash",
+    "growth/2/equity",
+    "growth/2/liabilities",
+    "growth/3/assets",
+    "growth/3/cash",
+    "growth/3/equity",
+    "growth/3/liabilities",
+    "growth/4/assets",
+    "growth/4/cash",
+    "growth/4/equity",
+    "growth/4/liabilities"
+  ],
+  "values": {
+    "base": [
+      {
+        "assets": 1130.2,
+        "cash": 189.60000000000002,
+        "debt": 0,
+        "ebit": 389,
+        "equity": 1130.2,
+        "financing": -280,
+        "interest": 15.4,
+        "investing": -35,
+        "liabilities": 1130.2,
+        "net": 280.20000000000005,
+        "operating": 254.60000000000005,
+        "plant": 685,
+        "profit": 373.6,
+        "sales": 2130,
+        "shortfall": 0,
+        "taxes": 93.4,
+        "wc": 255.6
+      },
+      {
+        "assets": 1250.3999999999396,
+        "cash": 169.9999999999397,
+        "debt": 83.45549738213577,
+        "ebit": 54,
+        "equity": 1166.944502617804,
+        "financing": 83.45549738213577,
+        "interest": 5.007329842928146,
+        "investing": -310,
+        "liabilities": 1250.3999999999396,
+        "net": 36.74450261780389,
+        "operating": 206.9445026178039,
+        "plant": 940,
+        "profit": 48.992670157071856,
+        "sales": 1080,
+        "shortfall": 6.03108674113173e-11,
+        "taxes": 12.248167539267964,
+        "wc": 140.4
+      },
+      {
+        "assets": 1476.8075916230457,
+        "cash": 218.60759162304572,
+        "debt": 0,
+        "ebit": 424,
+        "equity": 1476.8075916230457,
+        "financing": -83.45549738213577,
+        "interest": 10.849214659677651,
+        "investing": -45,
+        "liabilities": 1476.8075916230457,
+        "net": 309.86308900524176,
+        "operating": 177.06308900524178,
+        "plant": 925,
+        "profit": 413.15078534032233,
+        "sales": 2380,
+        "shortfall": 0,
+        "taxes": 103.28769633508058,
+        "wc": 333.2
+      },
+      {
+        "assets": 1599.8075916230457,
+        "cash": 422.8075916230457,
+        "debt": 0,
+        "ebit": 164,
+        "equity": 1599.8075916230457,
+        "financing": 0,
+        "interest": 0.0,
+        "investing": -80,
+        "liabilities": 1599.8075916230457,
+        "net": 123.0,
+        "operating": 284.2,
+        "plant": 940,
+        "profit": 164.0,
+        "sales": 1580,
+        "shortfall": 0,
+        "taxes": 41.0,
+        "wc": 237.0
+      }
+    ],
+    "credit": [
+      {
+        "assets": 1085.04000000001,
+        "cash": 170.00000000000995,
+        "debt": 129.12149532711345,
+        "ebit": 176,
+        "equity": 955.9185046728965,
+        "financing": -150.87850467288655,
+        "interest": 34.775327102804646,
+        "investing": -35,
+        "liabilities": 1085.04000000001,
+        "net": 105.91850467289652,
+        "operating": 105.87850467289653,
+        "plant": 685,
+        "profit": 141.22467289719535,
+        "sales": 1917,
+        "shortfall": 0,
+        "taxes": 35.30616822429884,
+        "wc": 230.04
+      },
+      {
+        "assets": 1236.3599999999356,
+        "cash": 169.99999999993543,
+        "debt": 380.28838451261447,
+        "ebit": -54,
+        "equity": 856.071615487321,
+        "financing": 251.16688918550102,
+        "interest": 45.84688918557551,
+        "investing": -310,
+        "liabilities": 1236.3599999999356,
+        "net": -99.84688918557552,
+        "operating": 58.83311081442447,
+        "plant": 940,
+        "profit": -99.84688918557552,
+        "sales": 972,
+        "shortfall": 6.45741238258779e-11,
+        "taxes": 0.0,
+        "wc": 126.36
+      },
+      {
+        "assets": 1394.88,
+        "cash": 170.0,
+        "debt": 453.4994793057266,
+        "ebit": 186,
+        "equity": 941.3805206942734,
+        "financing": 73.21109479311212,
+        "interest": 72.25479305739675,
+        "investing": -45,
+        "liabilities": 1394.88,
+        "net": 85.30890520695243,
+        "operating": -28.21109479304755,
+        "plant": 925,
+        "profit": 113.74520694260325,
+        "sales": 2142,
+        "shortfall": 0,
+        "taxes": 28.43630173565081,
+        "wc": 299.88
+      },
+      {
+        "assets": 1323.2999999999868,
+        "cash": 169.99999999998684,
+        "debt": 468.0771413736512,
+        "ebit": 6,
+        "equity": 855.2228586263357,
+        "financing": 14.57766206792462,
+        "interest": 92.15766206793779,
+        "investing": -80,
+        "liabilities": 1323.299999999987,
+        "net": -86.15766206793779,
+        "operating": 65.42233793206222,
+        "plant": 940,
+        "profit": -86.15766206793779,
+        "sales": 1422,
+        "shortfall": 1.3159251466277055e-11,
+        "taxes": 0.0,
+        "wc": 213.29999999999998
+      }
+    ],
+    "growth": [
+      {
+        "assets": 1292.575,
+        "cash": 326.4150000000001,
+        "debt": 0,
+        "ebit": 602,
+        "equity": 1292.575,
+        "financing": -280,
+        "interest": 11.9,
+        "investing": -35,
+        "liabilities": 1292.575,
+        "net": 442.57500000000005,
+        "operating": 391.4150000000001,
+        "plant": 685,
+        "profit": 590.1,
+        "sales": 2343,
+        "shortfall": 0,
+        "taxes": 147.525,
+        "wc": 281.15999999999997
+      },
+      {
+        "assets": 1414.075,
+        "cash": 319.635,
+        "debt": 0,
+        "ebit": 162,
+        "equity": 1414.075,
+        "financing": 0,
+        "interest": 0.0,
+        "investing": -310,
+        "liabilities": 1414.075,
+        "net": 121.5,
+        "operating": 303.21999999999997,
+        "plant": 940,
+        "profit": 162.0,
+        "sales": 1188,
+        "shortfall": 0,
+        "taxes": 40.5,
+        "wc": 154.44
+      },
+      {
+        "assets": 1910.575,
+        "cash": 619.0550000000001,
+        "debt": 0,
+        "ebit": 662,
+        "equity": 1910.575,
+        "financing": 0,
+        "interest": 0.0,
+        "investing": -45,
+        "liabilities": 1910.575,
+        "net": 496.5,
+        "operating": 344.42,
+        "plant": 925,
+        "profit": 662.0,
+        "sales": 2618,
+        "shortfall": 0,
+        "taxes": 165.5,
+        "wc": 366.52
+      },
+      {
+        "assets": 2152.075,
+        "cash": 951.375,
+        "debt": 0,
+        "ebit": 322,
+        "equity": 2152.075,
+        "financing": 0,
+        "interest": 0.0,
+        "investing": -80,
+        "liabilities": 2152.075,
+        "net": 241.5,
+        "operating": 412.32,
+        "plant": 940,
+        "profit": 322.0,
+        "sales": 1738,
+        "shortfall": 0,
+        "taxes": 80.5,
+        "wc": 260.7
+      }
+    ]
+  }
+}

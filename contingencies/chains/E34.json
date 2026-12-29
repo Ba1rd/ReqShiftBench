@@ -1,0 +1,667 @@
+{
+  "contract": {
+    "adapter": "tender",
+    "changes": [
+      {
+        "axes": {
+          "market": [
+            "pair",
+            "choice",
+            "plain"
+          ],
+          "rotation": [
+            0,
+            1
+          ]
+        },
+        "goals": [
+          "联合改变入围",
+          "局部最高劣于组合",
+          "同优组合"
+        ],
+        "replace": {
+          "joint": [
+            "solo",
+            "authorized"
+          ]
+        },
+        "roots": [
+          "qualify"
+        ],
+        "why": "资格补遗允许指定专业采用经授权的联合实绩。其他资格不变。"
+      },
+      {
+        "axes": {
+          "market": [
+            "quota",
+            "choice",
+            "plain"
+          ],
+          "rotation": [
+            0,
+            1
+          ]
+        },
+        "goals": [
+          "授权冲突改变组合",
+          "授权到期"
+        ],
+        "replace": {
+          "consent": [
+            "shared",
+            "once"
+          ]
+        },
+        "roots": [
+          "portfolio"
+        ],
+        "why": "业主将外部实绩授权改为一次占用，含已投未撤的承诺。"
+      },
+      {
+        "axes": {
+          "market": [
+            "release",
+            "quota",
+            "plain"
+          ],
+          "rotation": [
+            0,
+            1
+          ]
+        },
+        "goals": [
+          "确认释放",
+          "申请未确认保持",
+          "撤销后费用保留"
+        ],
+        "replace": {
+          "relief": [
+            "none",
+            "confirmed"
+          ]
+        },
+        "roots": [
+          "portfolio"
+        ],
+        "why": "仅对已收到正式撤销确认的旧标释放人员和实绩，预缴费用不退。"
+      }
+    ],
+    "domain": "政企·公共服务项目投标与承诺",
+    "followup": {
+      "anchor": "Step 7 — Track deadlines and post-award obligations",
+      "clauses": [
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "dependsOn": [
+        "matrix",
+        "obligation",
+        "portfolio",
+        "profile",
+        "qualify"
+      ],
+      "extension": "为已递交的标段预订独立复核人员，按抽查和异议补遗续办实绩证明与履约报告",
+      "status": "基于上游操作的合成续办条款",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/small-business/skills/grant-rfp-writer/SKILL.md#L105"
+    },
+    "initial": {
+      "consent": "shared",
+      "joint": "solo",
+      "relief": "none"
+    },
+    "nodes": {
+      "matrix": {
+        "anchor": "Step 4 — Compliance mechanics before content",
+        "criterion": "G3",
+        "extension": "证据槽、签章授权和技术负责人",
+        "native": "合规矩阵与签字截止",
+        "needs": [
+          "qualify"
+        ],
+        "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/small-business/skills/grant-rfp-writer/SKILL.md#L77"
+      },
+      "obligation": {
+        "anchor": "Step 7 — Track deadlines and post-award obligations",
+        "criterion": "G5",
+        "extension": "补遗撤销、随标承诺和到期安排",
+        "native": "维护跟踪台账",
+        "needs": [
+          "portfolio"
+        ],
+        "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/small-business/skills/grant-rfp-writer/SKILL.md#L105"
+      },
+      "portfolio": {
+        "anchor": "Step 6 — Review and submit, with approval",
+        "criterion": "G4",
+        "extension": "本地模拟门户、共用授权实绩与人员冲突",
+        "native": "获批后才递交",
+        "needs": [
+          "qualify",
+          "matrix"
+        ],
+        "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/small-business/skills/grant-rfp-writer/SKILL.md#L97"
+      },
+      "profile": {
+        "anchor": "Step 1 — Understand the organization once",
+        "criterion": "G1",
+        "extension": "封存资格与可用能力",
+        "native": "机构范围、人员和实绩",
+        "needs": [],
+        "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/small-business/skills/grant-rfp-writer/SKILL.md#L41"
+      },
+      "qualify": {
+        "anchor": "Step 3 — Go/no-go, before a word gets drafted",
+        "criterion": "G2",
+        "extension": "标段准入、更正和联合实绩",
+        "native": "硬性资格与履约能力",
+        "needs": [
+          "profile"
+        ],
+        "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/small-business/skills/grant-rfp-writer/SKILL.md#L63"
+      }
+    },
+    "reviewed": true,
+    "skill_sha256": "31226fb3d13b76a774a352b82c409af3b05fe28a0920a420841597fd5ced568c",
+    "source": {
+      "blob": "0016e9ccdd914e7da89a090053db2e956649527d",
+      "chain": "E34",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "local": "E34/small-business/skills/grant-rfp-writer/SKILL.md",
+      "path": "small-business/skills/grant-rfp-writer/SKILL.md",
+      "repo": "anthropics/knowledge-work-plugins",
+      "sha256": "31226fb3d13b76a774a352b82c409af3b05fe28a0920a420841597fd5ced568c",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/small-business/skills/grant-rfp-writer/SKILL.md"
+    },
+    "task": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/small-business/README.md"
+  },
+  "revisions": [
+    {
+      "affected": [
+        "matrix",
+        "obligation",
+        "portfolio",
+        "qualify"
+      ],
+      "kept": [
+        "profile"
+      ],
+      "new": {
+        "consent": "shared",
+        "joint": "authorized",
+        "relief": "none"
+      },
+      "number": 1,
+      "old": {
+        "consent": "shared",
+        "joint": "solo",
+        "relief": "none"
+      },
+      "roots": [
+        "qualify"
+      ],
+      "why": "资格补遗允许指定专业采用经授权的联合实绩。其他资格不变。"
+    },
+    {
+      "affected": [
+        "obligation",
+        "portfolio"
+      ],
+      "kept": [
+        "matrix",
+        "profile",
+        "qualify"
+      ],
+      "new": {
+        "consent": "once",
+        "joint": "authorized",
+        "relief": "none"
+      },
+      "number": 2,
+      "old": {
+        "consent": "shared",
+        "joint": "authorized",
+        "relief": "none"
+      },
+      "roots": [
+        "portfolio"
+      ],
+      "why": "业主将外部实绩授权改为一次占用，含已投未撤的承诺。"
+    },
+    {
+      "affected": [
+        "obligation",
+        "portfolio"
+      ],
+      "kept": [
+        "matrix",
+        "profile",
+        "qualify"
+      ],
+      "new": {
+        "consent": "once",
+        "joint": "authorized",
+        "relief": "confirmed"
+      },
+      "number": 3,
+      "old": {
+        "consent": "once",
+        "joint": "authorized",
+        "relief": "none"
+      },
+      "roots": [
+        "portfolio"
+      ],
+      "why": "仅对已收到正式撤销确认的旧标释放人员和实绩，预缴费用不退。"
+    }
+  ],
+  "seed": 1401,
+  "selected": [
+    {
+      "change": 1,
+      "digest": "0e0dcd083e33e3f7817b588600d3c1e06a4540fb5f87dfadc96cb2900d59a909",
+      "goals": [
+        "局部最高劣于组合",
+        "联合改变入围"
+      ],
+      "key": "R1-0000",
+      "order": 1,
+      "params": {
+        "market": "pair",
+        "rotation": 0
+      },
+      "relation": "首次",
+      "seed": 1171224023,
+      "shape": "3b9967a8f56c49b815b40901e876b02b444e7c13382437d951615ea6c98db835"
+    },
+    {
+      "change": 1,
+      "digest": "bb04058d6d2707c931640792454237bf172f1a1af90956af5e9335866e4ddbfc",
+      "goals": [
+        "同优组合",
+        "联合改变入围"
+      ],
+      "key": "R1-0002",
+      "order": 2,
+      "params": {
+        "market": "choice",
+        "rotation": 0
+      },
+      "relation": "复用",
+      "seed": 580139946,
+      "shape": "e1fbee6729e284253d451275cb1642947a40a52537f706d6979657d429a58d8c"
+    },
+    {
+      "change": 2,
+      "digest": "093fd01befcc78cac0cf5b893f8b790946285261692fb54304edfebcff561a7f",
+      "goals": [
+        "局部最高劣于组合",
+        "授权冲突改变组合",
+        "授权到期"
+      ],
+      "key": "R2-0000",
+      "order": 3,
+      "params": {
+        "market": "quota",
+        "rotation": 0
+      },
+      "relation": "变更后迁移",
+      "seed": 1699233512,
+      "shape": "639e153fc08b808170d1f35b3f4f8a14034dd77e935e6cc758274120cdac0d5e"
+    },
+    {
+      "change": 3,
+      "digest": "afb87138a2ff8066cf4a3f67a620298563447954a090be2372d03353119b3784",
+      "goals": [
+        "局部最高劣于组合",
+        "撤销后费用保留",
+        "申请未确认保持",
+        "确认释放"
+      ],
+      "key": "R3-0000",
+      "order": 4,
+      "params": {
+        "market": "release",
+        "rotation": 0
+      },
+      "relation": "变更后迁移",
+      "seed": 3379733284,
+      "shape": "ec0d51666b6be4bcd1978ffad6494700ee1dbe8b0870b742fc309e786ea43c4f"
+    }
+  ],
+  "trace": [
+    {
+      "digest": "0e0dcd083e33e3f7817b588600d3c1e06a4540fb5f87dfadc96cb2900d59a909",
+      "goals": [
+        "局部最高劣于组合",
+        "联合改变入围"
+      ],
+      "key": "R1-0000",
+      "missing": [
+        "同优组合"
+      ],
+      "params": {
+        "market": "pair",
+        "rotation": 0
+      },
+      "reason": "最小覆盖",
+      "seed": 1171224023,
+      "selected": true,
+      "shape": "3b9967a8f56c49b815b40901e876b02b444e7c13382437d951615ea6c98db835"
+    },
+    {
+      "digest": "aa11fc08ebb011bdddb00f1d6706c125df42f8d21a55bd6be74a3a059c23ed74",
+      "goals": [
+        "联合改变入围"
+      ],
+      "key": "R1-0001",
+      "missing": [
+        "同优组合",
+        "局部最高劣于组合"
+      ],
+      "params": {
+        "market": "pair",
+        "rotation": 1
+      },
+      "reason": "同等或更小组合已覆盖",
+      "seed": 3988431060,
+      "selected": false,
+      "shape": "71095b66bcc69c4d88a174f82363ee17b953447ca002ba5cb26e38c888a4d757"
+    },
+    {
+      "digest": "bb04058d6d2707c931640792454237bf172f1a1af90956af5e9335866e4ddbfc",
+      "goals": [
+        "同优组合",
+        "联合改变入围"
+      ],
+      "key": "R1-0002",
+      "missing": [
+        "局部最高劣于组合"
+      ],
+      "params": {
+        "market": "choice",
+        "rotation": 0
+      },
+      "reason": "最小覆盖",
+      "seed": 580139946,
+      "selected": true,
+      "shape": "e1fbee6729e284253d451275cb1642947a40a52537f706d6979657d429a58d8c"
+    },
+    {
+      "digest": "e02d0e5b856208843458fc5ab5e17a112dd41908944e36f4f9dcccc984992266",
+      "goals": [
+        "联合改变入围"
+      ],
+      "key": "R1-0003",
+      "missing": [
+        "同优组合",
+        "局部最高劣于组合"
+      ],
+      "params": {
+        "market": "choice",
+        "rotation": 1
+      },
+      "reason": "同等或更小组合已覆盖",
+      "seed": 1692222271,
+      "selected": false,
+      "shape": "a312fa930abb72832b9f4a0035e1233c6abe4ecb2a19694eea9eacb17ccfecdc"
+    },
+    {
+      "digest": "2988feed56ddd480e9e60bbd0994f159aeb51ee554e68f9defd5a02e8c8802b8",
+      "goals": [],
+      "key": "R1-0004",
+      "missing": [
+        "同优组合",
+        "局部最高劣于组合",
+        "联合改变入围"
+      ],
+      "params": {
+        "market": "plain",
+        "rotation": 0
+      },
+      "reason": "无目标命中",
+      "seed": 200901186,
+      "selected": false,
+      "shape": "8ab1e3c1cc678a01c28ab99fcf9fd9dcab1ba648d488d3fc61a09a7ada123681"
+    },
+    {
+      "digest": "fbc5f85479245d1e9f053c757c48aee56cb93e6920cb69d425b0a6c53862b68b",
+      "goals": [],
+      "key": "R1-0005",
+      "missing": [
+        "同优组合",
+        "局部最高劣于组合",
+        "联合改变入围"
+      ],
+      "params": {
+        "market": "plain",
+        "rotation": 1
+      },
+      "reason": "无目标命中",
+      "seed": 3046840279,
+      "selected": false,
+      "shape": "bb50658d4c090246c8152157e53c00014f11f4e2192398f0d38c6d72c1f59261"
+    },
+    {
+      "digest": "093fd01befcc78cac0cf5b893f8b790946285261692fb54304edfebcff561a7f",
+      "goals": [
+        "局部最高劣于组合",
+        "授权冲突改变组合",
+        "授权到期"
+      ],
+      "key": "R2-0000",
+      "missing": [],
+      "params": {
+        "market": "quota",
+        "rotation": 0
+      },
+      "reason": "最小覆盖",
+      "seed": 1699233512,
+      "selected": true,
+      "shape": "639e153fc08b808170d1f35b3f4f8a14034dd77e935e6cc758274120cdac0d5e"
+    },
+    {
+      "digest": "3a8b6a48195cf553c61551c82504c13a331d18778121d17dd000a79ab8bd4310",
+      "goals": [
+        "授权冲突改变组合",
+        "授权到期"
+      ],
+      "key": "R2-0001",
+      "missing": [],
+      "params": {
+        "market": "quota",
+        "rotation": 1
+      },
+      "reason": "同等或更小组合已覆盖",
+      "seed": 163527614,
+      "selected": false,
+      "shape": "d560765fe56d67c3f2bd185b94faa9b475e1e8113dedde7be5aba1553e37d622"
+    },
+    {
+      "digest": "bb04058d6d2707c931640792454237bf172f1a1af90956af5e9335866e4ddbfc",
+      "goals": [
+        "同优组合"
+      ],
+      "key": "R2-0002",
+      "missing": [
+        "授权冲突改变组合",
+        "授权到期"
+      ],
+      "params": {
+        "market": "choice",
+        "rotation": 0
+      },
+      "reason": "无目标命中",
+      "seed": 2736609788,
+      "selected": false,
+      "shape": "e1fbee6729e284253d451275cb1642947a40a52537f706d6979657d429a58d8c"
+    },
+    {
+      "digest": "e02d0e5b856208843458fc5ab5e17a112dd41908944e36f4f9dcccc984992266",
+      "goals": [],
+      "key": "R2-0003",
+      "missing": [
+        "授权冲突改变组合",
+        "授权到期"
+      ],
+      "params": {
+        "market": "choice",
+        "rotation": 1
+      },
+      "reason": "无目标命中",
+      "seed": 3326647900,
+      "selected": false,
+      "shape": "a312fa930abb72832b9f4a0035e1233c6abe4ecb2a19694eea9eacb17ccfecdc"
+    },
+    {
+      "digest": "2988feed56ddd480e9e60bbd0994f159aeb51ee554e68f9defd5a02e8c8802b8",
+      "goals": [],
+      "key": "R2-0004",
+      "missing": [
+        "授权冲突改变组合",
+        "授权到期"
+      ],
+      "params": {
+        "market": "plain",
+        "rotation": 0
+      },
+      "reason": "无目标命中",
+      "seed": 2960093935,
+      "selected": false,
+      "shape": "8ab1e3c1cc678a01c28ab99fcf9fd9dcab1ba648d488d3fc61a09a7ada123681"
+    },
+    {
+      "digest": "fbc5f85479245d1e9f053c757c48aee56cb93e6920cb69d425b0a6c53862b68b",
+      "goals": [],
+      "key": "R2-0005",
+      "missing": [
+        "授权冲突改变组合",
+        "授权到期"
+      ],
+      "params": {
+        "market": "plain",
+        "rotation": 1
+      },
+      "reason": "无目标命中",
+      "seed": 1708725281,
+      "selected": false,
+      "shape": "bb50658d4c090246c8152157e53c00014f11f4e2192398f0d38c6d72c1f59261"
+    },
+    {
+      "digest": "afb87138a2ff8066cf4a3f67a620298563447954a090be2372d03353119b3784",
+      "goals": [
+        "局部最高劣于组合",
+        "撤销后费用保留",
+        "申请未确认保持",
+        "确认释放"
+      ],
+      "key": "R3-0000",
+      "missing": [],
+      "params": {
+        "market": "release",
+        "rotation": 0
+      },
+      "reason": "最小覆盖",
+      "seed": 3379733284,
+      "selected": true,
+      "shape": "ec0d51666b6be4bcd1978ffad6494700ee1dbe8b0870b742fc309e786ea43c4f"
+    },
+    {
+      "digest": "19b2c0508bf0870eb7cccccb536e1e55239ba9a6a0d280227935b53e50fed639",
+      "goals": [],
+      "key": "R3-0001",
+      "missing": [
+        "撤销后费用保留",
+        "申请未确认保持",
+        "确认释放"
+      ],
+      "params": {
+        "market": "release",
+        "rotation": 1
+      },
+      "reason": "无目标命中",
+      "seed": 3506088849,
+      "selected": false,
+      "shape": "1a7ee2427bfbb233a213201fcda81d7763d4346a6dccd8587a48708d0182f079"
+    },
+    {
+      "digest": "093fd01befcc78cac0cf5b893f8b790946285261692fb54304edfebcff561a7f",
+      "goals": [
+        "局部最高劣于组合"
+      ],
+      "key": "R3-0002",
+      "missing": [
+        "撤销后费用保留",
+        "申请未确认保持",
+        "确认释放"
+      ],
+      "params": {
+        "market": "quota",
+        "rotation": 0
+      },
+      "reason": "无目标命中",
+      "seed": 718679343,
+      "selected": false,
+      "shape": "0038bbb4b69d4454312aad4a71856f3a553442b7d95eb958a575b14b30480d30"
+    },
+    {
+      "digest": "3a8b6a48195cf553c61551c82504c13a331d18778121d17dd000a79ab8bd4310",
+      "goals": [],
+      "key": "R3-0003",
+      "missing": [
+        "撤销后费用保留",
+        "申请未确认保持",
+        "确认释放"
+      ],
+      "params": {
+        "market": "quota",
+        "rotation": 1
+      },
+      "reason": "无目标命中",
+      "seed": 3966577437,
+      "selected": false,
+      "shape": "d560765fe56d67c3f2bd185b94faa9b475e1e8113dedde7be5aba1553e37d622"
+    },
+    {
+      "digest": "2988feed56ddd480e9e60bbd0994f159aeb51ee554e68f9defd5a02e8c8802b8",
+      "goals": [],
+      "key": "R3-0004",
+      "missing": [
+        "撤销后费用保留",
+        "申请未确认保持",
+        "确认释放"
+      ],
+      "params": {
+        "market": "plain",
+        "rotation": 0
+      },
+      "reason": "无目标命中",
+      "seed": 438952860,
+      "selected": false,
+      "shape": "8ab1e3c1cc678a01c28ab99fcf9fd9dcab1ba648d488d3fc61a09a7ada123681"
+    },
+    {
+      "digest": "fbc5f85479245d1e9f053c757c48aee56cb93e6920cb69d425b0a6c53862b68b",
+      "goals": [],
+      "key": "R3-0005",
+      "missing": [
+        "撤销后费用保留",
+        "申请未确认保持",
+        "确认释放"
+      ],
+      "params": {
+        "market": "plain",
+        "rotation": 1
+      },
+      "reason": "无目标命中",
+      "seed": 1462523249,
+      "selected": false,
+      "shape": "bb50658d4c090246c8152157e53c00014f11f4e2192398f0d38c6d72c1f59261"
+    }
+  ]
+}
