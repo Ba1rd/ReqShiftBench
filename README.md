@@ -1,4 +1,14 @@
-# SkillEvoBench v0.13.0-pilot.2 · 金融、科算与政企
+# SkillEvoBench v0.13.0-pilot.3 · 工作交接后的需求变更
+
+开工交付后，一批原始凭单被更正，部分对象开始试行新制度。结案前又收到撤回通知。如何保留有效的新事实，只撤指定范围的制度影响，并说明结果为什么改变？
+
+[本版任务入口](change-process/README.md)包含三种工作。金融重建经营差异桥，科算重新标定探头，政企在有限工时内核验合同履约。九对正式委托共十八份，每题依次收件、封存并逐段核查。另有九对只改变格式、条款位置或调档预算的对照。
+
+- [从原始 Skill 到三次交付](change-process/METHOD.md)说明选题、可见范围和核查口径。
+- [原件与合成边界](change-process/SOURCES.md)和[生成契约](change-process/program.json)给出来源、操作及其变化。
+- [单题示例](change-process/tasks-changed/E22/07/)按节点发放。作答者只应收到本题到期材料与指定参考，不得直接访问仓库、未来来件或标准答案。
+
+## 历史试点 v0.13.0-pilot.2 · 金融、科算与政企
 
 从 [三份原始 Skill](verticals/workflows.json) 的实际步骤构建 [经营差异、通道标定和履约凭证核查](verticals/README.md)。本批包括三个需求事件，原始集和变化集各九份作业，另有九对离线对照。
 

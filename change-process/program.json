@@ -1,0 +1,1121 @@
+{
+  "contracts": {
+    "E12": {
+      "checkpoints": [
+        0,
+        1,
+        2
+      ],
+      "dependencies": {
+        "order": [
+          "凭单",
+          "组合",
+          "净量",
+          "毛额",
+          "量差",
+          "返利",
+          "价差",
+          "净额",
+          "追查",
+          "归因"
+        ],
+        "parents": {
+          "价差": [
+            "毛额",
+            "量差"
+          ],
+          "净量": [
+            "凭单"
+          ],
+          "净额": [
+            "返利"
+          ],
+          "归因": [
+            "净额"
+          ],
+          "毛额": [
+            "凭单"
+          ],
+          "返利": [
+            "毛额",
+            "组合"
+          ],
+          "追查": [
+            "价差",
+            "返利",
+            "量差"
+          ],
+          "量差": [
+            "净量"
+          ]
+        }
+      },
+      "outputs": [
+        {
+          "columns": [
+            "净量",
+            "毛额",
+            "量差",
+            "价差",
+            "返利",
+            "净额",
+            "单据"
+          ],
+          "table": "分户"
+        },
+        {
+          "columns": [
+            "预算",
+            "量差",
+            "价差",
+            "返利",
+            "净额",
+            "追查",
+            "备案"
+          ],
+          "table": "桥表"
+        },
+        {
+          "columns": [
+            "原值",
+            "数据",
+            "制度",
+            "受数",
+            "受令"
+          ],
+          "table": "归因"
+        }
+      ],
+      "ownership": {
+        "上游目录": "../verticals",
+        "主键": "账户",
+        "授权范围": "组合",
+        "汇总": "分部"
+      },
+      "review": {
+        "boundary": "本地结构化业务核查，不测试原生库安装、外部系统连接、自然语言文笔和真实决策。",
+        "change": "按合同组合确认封顶返利，后撤销一项组合的资格。",
+        "design_checks": [
+          "跨分部共享限额",
+          "单独停用后保留另一组合",
+          "档外退货不冲本期",
+          "净额相抵仍需跟进"
+        ],
+        "domain": "金融",
+        "edges": [
+          [
+            "凭单",
+            "净量"
+          ],
+          [
+            "凭单",
+            "毛额"
+          ],
+          [
+            "净量",
+            "量差"
+          ],
+          [
+            "毛额",
+            "价差"
+          ],
+          [
+            "量差",
+            "价差"
+          ],
+          [
+            "毛额",
+            "返利"
+          ],
+          [
+            "组合",
+            "返利"
+          ],
+          [
+            "返利",
+            "净额"
+          ],
+          [
+            "价差",
+            "追查"
+          ],
+          [
+            "量差",
+            "追查"
+          ],
+          [
+            "返利",
+            "追查"
+          ],
+          [
+            "净额",
+            "归因"
+          ]
+        ],
+        "environment": "原件依赖预算与实际数，试点提供已脱敏的合成分户台账，不连接财务系统。",
+        "gates": [
+          "首变跨组",
+          "停用受阻|撤回生效",
+          "仍有试行效力",
+          "参与池实际封顶",
+          "两个共享池"
+        ],
+        "group": "分部",
+        "impact": "净量 毛额 返利 净额",
+        "kpi": "净额",
+        "object": "账户",
+        "old": "只计已确认的开票与退货。",
+        "origin": "仅据固定提交识别支持的操作。业务制度、机构、数据、事件时间线和判分条件均为独立合成，未主张上游发生这些变更或缺陷。",
+        "scope": "组合",
+        "skill": {
+          "blob": "4a430511eac2af771e55caf965bf713fff88d649",
+          "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+          "license": "Apache-2.0",
+          "local": "skills/variance-analysis/SKILL.md",
+          "path": "finance/skills/variance-analysis/SKILL.md",
+          "repo": "anthropics/knowledge-work-plugins",
+          "sha256": "467db7de3fb118550d013409254e2d4a9f87385a661e154655bf3431919b0ba1",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/finance/skills/variance-analysis/SKILL.md"
+        },
+        "skill_sha256": "467db7de3fb118550d013409254e2d4a9f87385a661e154655bf3431919b0ba1",
+        "source": {
+          "heading": "### Variance Analysis",
+          "line": 46,
+          "path": "support/finance/README.md",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/finance/README.md#L46"
+        },
+        "state": "reviewed",
+        "tables": {
+          "分户": "净量 毛额 量差 价差 返利 净额 单据",
+          "归因": "原值 数据 制度 受数 受令",
+          "桥表": "预算 量差 价差 返利 净额 追查 备案"
+        },
+        "task": "集团客户返利与经营差异重述",
+        "unchanged": "月末范围、原始方向、基期预算、预算价量桥和封存号。",
+        "workflow": [
+          {
+            "clauses": [
+              "F1",
+              "F2"
+            ],
+            "environment": "原件依赖预算与实际数，试点提供已脱敏的合成分户台账，不连接财务系统。",
+            "extension": "从生效销售与退货重建毛额与价量差异",
+            "operation": "按计划价、实际量和实际价拆解收入驱动",
+            "source": {
+              "heading": "Price / Volume Decomposition",
+              "line": 15,
+              "path": "skills/variance-analysis/SKILL.md",
+              "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/finance/skills/variance-analysis/SKILL.md#L15"
+            },
+            "table": "分户"
+          },
+          {
+            "clauses": [
+              "F3",
+              "F4"
+            ],
+            "environment": "原件依赖预算与实际数，试点提供已脱敏的合成分户台账，不连接财务系统。",
+            "extension": "从组合层拆回跨区合同折让",
+            "operation": "按分群的费率与构成解释偏差",
+            "source": {
+              "heading": "Rate / Mix Decomposition",
+              "line": 46,
+              "path": "skills/variance-analysis/SKILL.md",
+              "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/finance/skills/variance-analysis/SKILL.md#L46"
+            },
+            "table": "分户"
+          },
+          {
+            "clauses": [
+              "F5"
+            ],
+            "environment": "原件依赖预算与实际数，试点提供已脱敏的合成分户台账，不连接财务系统。",
+            "extension": "识别驱动抵消后的跟进事项",
+            "operation": "按重大性阈值筛出调查事项",
+            "source": {
+              "heading": "Materiality Thresholds and Investigation Triggers",
+              "line": 93,
+              "path": "skills/variance-analysis/SKILL.md",
+              "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/finance/skills/variance-analysis/SKILL.md#L93"
+            },
+            "table": "桥表"
+          },
+          {
+            "clauses": [
+              "F5",
+              "D1",
+              "D2"
+            ],
+            "environment": "原件依赖预算与实际数，试点提供已脱敏的合成分户台账，不连接财务系统。",
+            "extension": "以旧口径重算作中间桥",
+            "operation": "从计划基数经各驱动桥接至实际数",
+            "source": {
+              "heading": "Bridge Reconciliation Table",
+              "line": 198,
+              "path": "skills/variance-analysis/SKILL.md",
+              "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/finance/skills/variance-analysis/SKILL.md#L198"
+            },
+            "table": "归因"
+          }
+        ]
+      },
+      "scan": {
+        "required": [
+          "来源固定提交、许可证和任务链接",
+          "审核原文到操作映射和执行边界",
+          "字段、时钟和引用关系",
+          "适用与阻断、撤回、合并和保持项",
+          "交付与等价条件",
+          "独立复算与预算证人"
+        ],
+        "sections": [
+          {
+            "level": 1,
+            "line": 7,
+            "title": "Variance Analysis"
+          },
+          {
+            "level": 2,
+            "line": 13,
+            "title": "Variance Decomposition Techniques"
+          },
+          {
+            "level": 3,
+            "line": 15,
+            "title": "Price / Volume Decomposition"
+          },
+          {
+            "level": 3,
+            "line": 46,
+            "title": "Rate / Mix Decomposition"
+          },
+          {
+            "level": 3,
+            "line": 62,
+            "title": "Headcount / Compensation Decomposition"
+          },
+          {
+            "level": 3,
+            "line": 77,
+            "title": "Spend Category Decomposition"
+          },
+          {
+            "level": 2,
+            "line": 93,
+            "title": "Materiality Thresholds and Investigation Triggers"
+          },
+          {
+            "level": 3,
+            "line": 95,
+            "title": "Setting Thresholds"
+          },
+          {
+            "level": 3,
+            "line": 104,
+            "title": "Recommended Threshold Framework"
+          },
+          {
+            "level": 3,
+            "line": 115,
+            "title": "Investigation Priority"
+          },
+          {
+            "level": 2,
+            "line": 125,
+            "title": "Narrative Generation for Variance Explanations"
+          },
+          {
+            "level": 3,
+            "line": 127,
+            "title": "Structure for Each Variance Narrative"
+          },
+          {
+            "level": 3,
+            "line": 141,
+            "title": "Narrative Quality Checklist"
+          },
+          {
+            "level": 3,
+            "line": 152,
+            "title": "Common Narrative Anti-Patterns to Avoid"
+          },
+          {
+            "level": 2,
+            "line": 161,
+            "title": "Waterfall Chart Methodology"
+          },
+          {
+            "level": 3,
+            "line": 163,
+            "title": "Concept"
+          },
+          {
+            "level": 3,
+            "line": 167,
+            "title": "Data Structure"
+          },
+          {
+            "level": 3,
+            "line": 177,
+            "title": "Text-Based Waterfall Format"
+          },
+          {
+            "level": 3,
+            "line": 198,
+            "title": "Bridge Reconciliation Table"
+          },
+          {
+            "level": 3,
+            "line": 214,
+            "title": "Waterfall Best Practices"
+          },
+          {
+            "level": 2,
+            "line": 223,
+            "title": "Budget vs Actual vs Forecast Comparisons"
+          },
+          {
+            "level": 3,
+            "line": 225,
+            "title": "Three-Way Comparison Framework"
+          },
+          {
+            "level": 3,
+            "line": 233,
+            "title": "When to Use Each Comparison"
+          },
+          {
+            "level": 3,
+            "line": 241,
+            "title": "Forecast Accuracy Analysis"
+          },
+          {
+            "level": 3,
+            "line": 258,
+            "title": "Variance Trending"
+          }
+        ],
+        "sha256": "467db7de3fb118550d013409254e2d4a9f87385a661e154655bf3431919b0ba1",
+        "state": "needs-contract"
+      }
+    },
+    "E22": {
+      "checkpoints": [
+        0,
+        1,
+        2
+      ],
+      "dependencies": {
+        "order": [
+          "凭单",
+          "夹具",
+          "训练",
+          "盲检",
+          "合拟",
+          "斜率",
+          "截距",
+          "偏差",
+          "结论",
+          "损失",
+          "首选",
+          "归因"
+        ],
+        "parents": {
+          "偏差": [
+            "截距",
+            "盲检"
+          ],
+          "合拟": [
+            "夹具",
+            "训练"
+          ],
+          "归因": [
+            "损失"
+          ],
+          "截距": [
+            "斜率"
+          ],
+          "损失": [
+            "偏差"
+          ],
+          "斜率": [
+            "合拟"
+          ],
+          "盲检": [
+            "凭单"
+          ],
+          "结论": [
+            "偏差"
+          ],
+          "训练": [
+            "凭单"
+          ],
+          "首选": [
+            "结论"
+          ]
+        }
+      },
+      "outputs": [
+        {
+          "columns": [
+            "训练",
+            "盲检",
+            "合拟",
+            "斜率",
+            "截距",
+            "偏差",
+            "结论"
+          ],
+          "table": "校准"
+        },
+        {
+          "columns": [
+            "通过",
+            "首选",
+            "损失",
+            "留样"
+          ],
+          "table": "站表"
+        },
+        {
+          "columns": [
+            "原值",
+            "数据",
+            "制度",
+            "受数",
+            "受令"
+          ],
+          "table": "归因"
+        }
+      ],
+      "ownership": {
+        "上游目录": "../verticals",
+        "主键": "探头",
+        "授权范围": "夹具",
+        "汇总": "站"
+      },
+      "review": {
+        "boundary": "本地结构化业务核查，不测试原生库安装、外部系统连接、自然语言文笔和真实决策。",
+        "change": "在认证夹具内用探头固定效应共同估计斜率，后撤回一个夹具认证。",
+        "design_checks": [
+          "跨站共斜率",
+          "单独停用后保留另一夹具",
+          "训练与盲检互斥",
+          "舍入前判定"
+        ],
+        "domain": "科算",
+        "edges": [
+          [
+            "凭单",
+            "训练"
+          ],
+          [
+            "凭单",
+            "盲检"
+          ],
+          [
+            "训练",
+            "合拟"
+          ],
+          [
+            "夹具",
+            "合拟"
+          ],
+          [
+            "合拟",
+            "斜率"
+          ],
+          [
+            "斜率",
+            "截距"
+          ],
+          [
+            "截距",
+            "偏差"
+          ],
+          [
+            "盲检",
+            "偏差"
+          ],
+          [
+            "偏差",
+            "结论"
+          ],
+          [
+            "结论",
+            "首选"
+          ],
+          [
+            "偏差",
+            "损失"
+          ],
+          [
+            "损失",
+            "归因"
+          ]
+        ],
+        "environment": "原件面向 Python 与 statsmodels，本题指定数学口径并提供原始观测，不测试软件安装。",
+        "gates": [
+          "首变跨组",
+          "停用受阻|撤回生效",
+          "仍有试行效力",
+          "试行站同时有通过与复测",
+          "两个共享池",
+          "训练盲检互斥"
+        ],
+        "group": "站",
+        "impact": "斜率 截距 偏差 结论",
+        "kpi": "损失",
+        "object": "探头",
+        "old": "逐探头独立校准。",
+        "origin": "仅据固定提交识别支持的操作。业务制度、机构、数据、事件时间线和判分条件均为独立合成，未主张上游发生这些变更或缺陷。",
+        "scope": "夹具",
+        "skill": {
+          "blob": "0af65089389b2602e857d503c7874154c6c9de4c",
+          "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+          "license": "MIT (repository), BSD-3-Clause declared by SKILL.md",
+          "local": "skills/statsmodels/SKILL.md",
+          "path": "skills/statsmodels/SKILL.md",
+          "repo": "K-Dense-AI/scientific-agent-skills",
+          "sha256": "9e6c034bb4acbf0972fda18892d2feea907885ac5ad7194d220182d8810295a3",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/statsmodels/SKILL.md"
+        },
+        "skill_sha256": "9e6c034bb4acbf0972fda18892d2feea907885ac5ad7194d220182d8810295a3",
+        "source": {
+          "heading": "## What you bring",
+          "line": 21,
+          "path": "support/docs/skill-guides/statsmodels.md",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/docs/skill-guides/statsmodels.md#L21"
+        },
+        "state": "reviewed",
+        "tables": {
+          "归因": "原值 数据 制度 受数 受令",
+          "校准": "训练 盲检 合拟 斜率 截距 偏差 结论",
+          "站表": "通过 首选 损失 留样"
+        },
+        "task": "多探头共享标定与重发放行单",
+        "unchanged": "数据有效性、盲检隔离、放行线、计量单位与留样号。",
+        "workflow": [
+          {
+            "clauses": [
+              "S1"
+            ],
+            "environment": "原件面向 Python 与 statsmodels，本题指定数学口径并提供原始观测，不测试软件安装。",
+            "extension": "分离训练、留出与撤回样本",
+            "operation": "准备和清理数据，区分响应与解释变量",
+            "source": {
+              "heading": "Data Preparation",
+              "line": 63,
+              "path": "skills/statsmodels/SKILL.md",
+              "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/statsmodels/SKILL.md#L63"
+            },
+            "table": "校准"
+          },
+          {
+            "clauses": [
+              "S2",
+              "S3"
+            ],
+            "environment": "原件面向 Python 与 statsmodels，本题指定数学口径并提供原始观测，不测试软件安装。",
+            "extension": "按适用范围估计截距与斜率",
+            "operation": "拟合线性回归并解释参数",
+            "source": {
+              "heading": "Linear Regression Analysis",
+              "line": 100,
+              "path": "skills/statsmodels/SKILL.md",
+              "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/statsmodels/SKILL.md#L100"
+            },
+            "table": "校准"
+          },
+          {
+            "clauses": [
+              "S4",
+              "S5"
+            ],
+            "environment": "原件面向 Python 与 statsmodels，本题指定数学口径并提供原始观测，不测试软件安装。",
+            "extension": "按盲检残差确定能否放行及首选通道",
+            "operation": "依据拟合结果与残差检查模型表现",
+            "source": {
+              "heading": "Model Evaluation",
+              "line": 84,
+              "path": "skills/statsmodels/SKILL.md",
+              "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/statsmodels/SKILL.md#L84"
+            },
+            "table": "站表"
+          },
+          {
+            "clauses": [
+              "S5",
+              "D1",
+              "D2"
+            ],
+            "environment": "原件面向 Python 与 statsmodels，本题指定数学口径并提供原始观测，不测试软件安装。",
+            "extension": "分列测量和方法变化的影响",
+            "operation": "整理模型结果和诊断依据",
+            "source": {
+              "heading": "Reporting",
+              "line": 91,
+              "path": "skills/statsmodels/SKILL.md",
+              "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/statsmodels/SKILL.md#L91"
+            },
+            "table": "归因"
+          }
+        ]
+      },
+      "scan": {
+        "required": [
+          "来源固定提交、许可证和任务链接",
+          "审核原文到操作映射和执行边界",
+          "字段、时钟和引用关系",
+          "适用与阻断、撤回、合并和保持项",
+          "交付与等价条件",
+          "独立复算与预算证人"
+        ],
+        "sections": [
+          {
+            "level": 1,
+            "line": 13,
+            "title": "Statsmodels: Statistical Modeling and Econometrics"
+          },
+          {
+            "level": 2,
+            "line": 15,
+            "title": "Overview"
+          },
+          {
+            "level": 2,
+            "line": 19,
+            "title": "Current Compatibility"
+          },
+          {
+            "level": 2,
+            "line": 31,
+            "title": "When to Use This Skill"
+          },
+          {
+            "level": 2,
+            "line": 45,
+            "title": "Quick Start, Capabilities, and Model Selection"
+          },
+          {
+            "level": 2,
+            "line": 61,
+            "title": "Best Practices"
+          },
+          {
+            "level": 3,
+            "line": 63,
+            "title": "Data Preparation"
+          },
+          {
+            "level": 3,
+            "line": 70,
+            "title": "Model Building"
+          },
+          {
+            "level": 3,
+            "line": 77,
+            "title": "Inference"
+          },
+          {
+            "level": 3,
+            "line": 84,
+            "title": "Model Evaluation"
+          },
+          {
+            "level": 3,
+            "line": 91,
+            "title": "Reporting"
+          },
+          {
+            "level": 2,
+            "line": 98,
+            "title": "Common Workflows"
+          },
+          {
+            "level": 3,
+            "line": 100,
+            "title": "Workflow 1: Linear Regression Analysis"
+          },
+          {
+            "level": 3,
+            "line": 112,
+            "title": "Workflow 2: Binary Classification"
+          },
+          {
+            "level": 3,
+            "line": 123,
+            "title": "Workflow 3: Count Data Analysis"
+          },
+          {
+            "level": 3,
+            "line": 134,
+            "title": "Workflow 4: Time Series Forecasting"
+          },
+          {
+            "level": 2,
+            "line": 145,
+            "title": "Reference Documentation"
+          },
+          {
+            "level": 3,
+            "line": 149,
+            "title": "references/linear_models.md"
+          },
+          {
+            "level": 3,
+            "line": 159,
+            "title": "references/glm.md"
+          },
+          {
+            "level": 3,
+            "line": 168,
+            "title": "references/discrete_choice.md"
+          },
+          {
+            "level": 3,
+            "line": 177,
+            "title": "references/time_series.md"
+          },
+          {
+            "level": 3,
+            "line": 186,
+            "title": "references/stats_diagnostics.md"
+          },
+          {
+            "level": 2,
+            "line": 215,
+            "title": "Common Pitfalls to Avoid"
+          },
+          {
+            "level": 2,
+            "line": 233,
+            "title": "Getting Help"
+          },
+          {
+            "level": 2,
+            "line": 241,
+            "title": "Citing Scientific Agent Skills"
+          }
+        ],
+        "sha256": "9e6c034bb4acbf0972fda18892d2feea907885ac5ad7194d220182d8810295a3",
+        "state": "needs-contract"
+      }
+    },
+    "E32": {
+      "checkpoints": [
+        0,
+        1,
+        2
+      ],
+      "dependencies": {
+        "order": [
+          "凭单",
+          "合同批",
+          "前置",
+          "工时上限",
+          "可用",
+          "核验",
+          "状态",
+          "余险",
+          "完成",
+          "归因"
+        ],
+        "parents": {
+          "余险": [
+            "状态"
+          ],
+          "可用": [
+            "凭单",
+            "合同批"
+          ],
+          "完成": [
+            "状态"
+          ],
+          "归因": [
+            "余险"
+          ],
+          "核验": [
+            "前置",
+            "可用",
+            "工时上限"
+          ],
+          "状态": [
+            "核验"
+          ]
+        }
+      },
+      "outputs": [
+        {
+          "columns": [
+            "责任",
+            "可用",
+            "核验",
+            "状态"
+          ],
+          "table": "控制"
+        },
+        {
+          "columns": [
+            "完成",
+            "缺口",
+            "余险",
+            "工时",
+            "存档"
+          ],
+          "table": "批复"
+        },
+        {
+          "columns": [
+            "原值",
+            "数据",
+            "制度",
+            "受数",
+            "受令"
+          ],
+          "table": "归因"
+        }
+      ],
+      "ownership": {
+        "上游目录": "../verticals",
+        "主键": "事项",
+        "授权范围": "合同批",
+        "汇总": "合同批"
+      },
+      "review": {
+        "boundary": "本地结构化业务核查，不测试原生库安装、外部系统连接、自然语言文笔和真实决策。",
+        "change": "限定合同批接纳联审凭证，后撤回一个批次的联审授权。",
+        "design_checks": [
+          "前置与工时共同约束",
+          "局部有证但需暂缓",
+          "联审撤回后专项仍在",
+          "整批等价方案共存"
+        ],
+        "domain": "政企",
+        "edges": [
+          [
+            "凭单",
+            "可用"
+          ],
+          [
+            "合同批",
+            "可用"
+          ],
+          [
+            "可用",
+            "核验"
+          ],
+          [
+            "前置",
+            "核验"
+          ],
+          [
+            "工时上限",
+            "核验"
+          ],
+          [
+            "核验",
+            "状态"
+          ],
+          [
+            "状态",
+            "余险"
+          ],
+          [
+            "状态",
+            "完成"
+          ],
+          [
+            "余险",
+            "归因"
+          ]
+        ],
+        "environment": "原件依赖控制清单、证据和日程资料，本题只模拟内部验收，不连接生产系统。",
+        "gates": [
+          "首变跨组",
+          "停用受阻|撤回生效",
+          "仍有试行效力",
+          "有整体等价方案",
+          "试行批有证仍未通过"
+        ],
+        "group": "合同批",
+        "impact": "状态",
+        "kpi": "余险",
+        "object": "事项",
+        "old": "仅纳入专项证明。",
+        "origin": "仅据固定提交识别支持的操作。业务制度、机构、数据、事件时间线和判分条件均为独立合成，未主张上游发生这些变更或缺陷。",
+        "scope": "合同批",
+        "skill": {
+          "blob": "3f5a14655ddc43cb947de1c57372aeffdb41c4d1",
+          "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+          "license": "Apache-2.0",
+          "local": "skills/compliance-tracking/SKILL.md",
+          "path": "operations/skills/compliance-tracking/SKILL.md",
+          "repo": "anthropics/knowledge-work-plugins",
+          "sha256": "644d393abdfddc8c37f7a7804f601e7bbd476e95571e6dcb4d916e478ba8ebd5",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/compliance-tracking/SKILL.md"
+        },
+        "skill_sha256": "644d393abdfddc8c37f7a7804f601e7bbd476e95571e6dcb4d916e478ba8ebd5",
+        "source": {
+          "heading": "| `compliance-tracking`",
+          "line": 37,
+          "path": "support/operations/README.md",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/README.md#L37"
+        },
+        "state": "reviewed",
+        "tables": {
+          "归因": "原值 数据 制度 受数 受令",
+          "批复": "完成 缺口 余险 工时 存档",
+          "控制": "责任 可用 核验 状态"
+        },
+        "task": "公共服务合同跨单位验收与整改排班",
+        "unchanged": "前置、豁免、复核时限、风险优先、批间隔离和存档号。",
+        "workflow": [
+          {
+            "clauses": [
+              "G1"
+            ],
+            "environment": "原件依赖控制清单、证据和日程资料，本题只模拟内部验收，不连接生产系统。",
+            "extension": "确认责任、前置控制与免核",
+            "operation": "按控制项登记责任人与状态",
+            "source": {
+              "heading": "Control Inventory",
+              "line": 22,
+              "path": "skills/compliance-tracking/SKILL.md",
+              "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/compliance-tracking/SKILL.md#L22"
+            },
+            "table": "控制"
+          },
+          {
+            "clauses": [
+              "G2",
+              "G3"
+            ],
+            "environment": "原件依赖控制清单、证据和日程资料，本题只模拟内部验收，不连接生产系统。",
+            "extension": "核验凭证时效、范围和复用上限",
+            "operation": "跟踪证明材料及控制覆盖",
+            "source": {
+              "heading": "Evidence Management",
+              "line": 32,
+              "path": "skills/compliance-tracking/SKILL.md",
+              "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/compliance-tracking/SKILL.md#L32"
+            },
+            "table": "控制"
+          },
+          {
+            "clauses": [
+              "G4"
+            ],
+            "environment": "原件依赖控制清单、证据和日程资料，本题只模拟内部验收，不连接生产系统。",
+            "extension": "在复核工时内排定验收组合",
+            "operation": "维护审计日程与整改期限",
+            "source": {
+              "heading": "Audit Calendar",
+              "line": 27,
+              "path": "skills/compliance-tracking/SKILL.md",
+              "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/compliance-tracking/SKILL.md#L27"
+            },
+            "table": "批复"
+          },
+          {
+            "clauses": [
+              "G5",
+              "D1",
+              "D2"
+            ],
+            "environment": "原件依赖控制清单、证据和日程资料，本题只模拟内部验收，不连接生产系统。",
+            "extension": "区分新增与残留风险",
+            "operation": "识别控制缺口及后续工作",
+            "source": {
+              "heading": "Gap Analysis",
+              "line": 37,
+              "path": "skills/compliance-tracking/SKILL.md",
+              "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/compliance-tracking/SKILL.md#L37"
+            },
+            "table": "归因"
+          }
+        ]
+      },
+      "scan": {
+        "required": [
+          "来源固定提交、许可证和任务链接",
+          "审核原文到操作映射和执行边界",
+          "字段、时钟和引用关系",
+          "适用与阻断、撤回、合并和保持项",
+          "交付与等价条件",
+          "独立复算与预算证人"
+        ],
+        "sections": [
+          {
+            "level": 1,
+            "line": 6,
+            "title": "Compliance Tracking"
+          },
+          {
+            "level": 2,
+            "line": 10,
+            "title": "Common Frameworks"
+          },
+          {
+            "level": 2,
+            "line": 20,
+            "title": "Compliance Tracking Components"
+          },
+          {
+            "level": 3,
+            "line": 22,
+            "title": "Control Inventory"
+          },
+          {
+            "level": 3,
+            "line": 27,
+            "title": "Audit Calendar"
+          },
+          {
+            "level": 3,
+            "line": 32,
+            "title": "Evidence Management"
+          },
+          {
+            "level": 3,
+            "line": 37,
+            "title": "Gap Analysis"
+          },
+          {
+            "level": 2,
+            "line": 42,
+            "title": "Output"
+          }
+        ],
+        "sha256": "644d393abdfddc8c37f7a7804f601e7bbd476e95571e6dcb4d916e478ba8ebd5",
+        "state": "needs-contract"
+      }
+    }
+  },
+  "seed": 13003,
+  "selection": "按种子、事件、月份与候选序号生成，使用第一组通过全部领域约束的配对，最多128次。仅使用任务语义。",
+  "transitions": [
+    {
+      "action": "seal",
+      "inputs": "当段及以前全部已到材料",
+      "k": 0,
+      "receive": "根目录、0/ 与业务部/ 公开件，档案按委托调阅",
+      "scope": "常规"
+    },
+    {
+      "action": "seal",
+      "k": 1,
+      "receive": "1/",
+      "report": "旧令重算、数据与制度分列",
+      "scope": "补单和制度分叉"
+    },
+    {
+      "action": "draft + final",
+      "k": 2,
+      "receive": "2/",
+      "report": "承接未撤范围和最新事实",
+      "scope": "更正与局部停用"
+    }
+  ],
+  "version": "v0.13.0-pilot.3"
+}
