@@ -1,0 +1,567 @@
+{
+  "skills": {
+    "accrual-schedule": {
+      "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+      "files": {
+        "environment/licenses/accrual-schedule/LICENSE": {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        "environment/skills/accrual-schedule/SKILL.md": {
+          "path": "plugins/vertical-plugins/fund-admin/skills/accrual-schedule/SKILL.md",
+          "sha256": "10974031f91be9048fa6ee7504a41a240322de7b618850b39ba0f68cc0f227ba"
+        }
+      },
+      "license": "Apache-2.0",
+      "repository": "https://github.com/anthropics/financial-services",
+      "skill": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/fund-admin/skills/accrual-schedule/SKILL.md",
+      "task": "F2",
+      "upstream_context": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/README.md"
+    },
+    "analytical-method-validation": {
+      "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+      "files": {
+        "environment/licenses/analytical-method-validation/LICENSE.md": {
+          "path": "LICENSE.md",
+          "sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1"
+        },
+        "environment/skills/analytical-method-validation/SKILL.md": {
+          "path": "skills/analytical-method-validation/SKILL.md",
+          "sha256": "7c2cd278bd397f0f85f4fc790b236a61190cff8799c8ece8da923342f4dc0032"
+        },
+        "environment/skills/analytical-method-validation/assets/validation-protocol-template.md": {
+          "path": "skills/analytical-method-validation/assets/validation-protocol-template.md",
+          "sha256": "c157c47eb77e136b40904f6323988ccf662dad6b60811d330323b189c232fc5f"
+        },
+        "environment/skills/analytical-method-validation/assets/validation-report-template.md": {
+          "path": "skills/analytical-method-validation/assets/validation-report-template.md",
+          "sha256": "f0519fb2abd9d0315f0b6cba76527659ab500f9a311f268d66452f7798e574e0"
+        },
+        "environment/skills/analytical-method-validation/references/compendial-and-clsi.md": {
+          "path": "skills/analytical-method-validation/references/compendial-and-clsi.md",
+          "sha256": "f3bfe0e15892966b3c4db43c542b32af89455f755529f1f13a04c15421013230"
+        },
+        "environment/skills/analytical-method-validation/references/framework-selection.md": {
+          "path": "skills/analytical-method-validation/references/framework-selection.md",
+          "sha256": "ad7a9d07c6c66d68464ed759bd9a646df8db06fca2897478825e0de12d341945"
+        },
+        "environment/skills/analytical-method-validation/references/ich-m10-bioanalytical.md": {
+          "path": "skills/analytical-method-validation/references/ich-m10-bioanalytical.md",
+          "sha256": "695367208b8b4883879b364f57df9bc73f17cb98181a093d43880c0453764c4a"
+        },
+        "environment/skills/analytical-method-validation/references/ich-q2r2.md": {
+          "path": "skills/analytical-method-validation/references/ich-q2r2.md",
+          "sha256": "9871db11c76e1c74e191f28a44e3047a67663d487384188b4f0b228f886ad34b"
+        },
+        "environment/skills/analytical-method-validation/references/source-ledger.md": {
+          "path": "skills/analytical-method-validation/references/source-ledger.md",
+          "sha256": "fd5605e03d4203df8caffa7ba3464147a65c3ee5f8a7056bdcc8a2d2beb2fca6"
+        },
+        "environment/skills/analytical-method-validation/references/statistics.md": {
+          "path": "skills/analytical-method-validation/references/statistics.md",
+          "sha256": "0f8f33bc0c363e0fe7088ea718fe8928bd1bdd4afef1646f927cca317915d453"
+        },
+        "environment/skills/analytical-method-validation/scripts/_catalog.py": {
+          "path": "skills/analytical-method-validation/scripts/_catalog.py",
+          "sha256": "c597f14d44eceb997b7f12a5035e81669c3ad3ded1e487796f58d4392efef8ed"
+        },
+        "environment/skills/analytical-method-validation/scripts/_common.py": {
+          "path": "skills/analytical-method-validation/scripts/_common.py",
+          "sha256": "c801e568b409acf7a510069b3697e6a74bf372adcfa7dcfb27b442a670580b26"
+        },
+        "environment/skills/analytical-method-validation/scripts/check_accuracy_precision.py": {
+          "path": "skills/analytical-method-validation/scripts/check_accuracy_precision.py",
+          "sha256": "1d24ee3f5a81d0bc40d30009f6ea7dab7422455eaf9adef6e4d0f5a1f5cd88a7"
+        },
+        "environment/skills/analytical-method-validation/scripts/check_bioanalytical_run.py": {
+          "path": "skills/analytical-method-validation/scripts/check_bioanalytical_run.py",
+          "sha256": "e754fc8407e5e6b003c96e25db577a1e88b6dcebc0c47f188e299cc13dfbc18c"
+        },
+        "environment/skills/analytical-method-validation/scripts/check_detection_limits.py": {
+          "path": "skills/analytical-method-validation/scripts/check_detection_limits.py",
+          "sha256": "78178d76499005497f7b05a2a8ca6b948c151860ad34195e0f3701f0b2f4d402"
+        },
+        "environment/skills/analytical-method-validation/scripts/check_response.py": {
+          "path": "skills/analytical-method-validation/scripts/check_response.py",
+          "sha256": "fa732cb35a6652a5ffa08208271180d51160f73e89307883251da670f9aaac1d"
+        },
+        "environment/skills/analytical-method-validation/scripts/compare_methods.py": {
+          "path": "skills/analytical-method-validation/scripts/compare_methods.py",
+          "sha256": "d3f51cd0a31fbcc9e4259f791e1a9c515ba42f0d4090348962387cdf91f0fead"
+        },
+        "environment/skills/analytical-method-validation/scripts/plan_validation.py": {
+          "path": "skills/analytical-method-validation/scripts/plan_validation.py",
+          "sha256": "e2d95299d6a4e1eaf57de9e96dfd5dae82596e5f239b14b19e0e35cc0dcf01b3"
+        }
+      },
+      "license": "MIT",
+      "repository": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "skill": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/analytical-method-validation/SKILL.md",
+      "task": "S2",
+      "upstream_context": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/README.md"
+    },
+    "break-trace": {
+      "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+      "files": {
+        "environment/licenses/break-trace/LICENSE": {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        "environment/skills/break-trace/SKILL.md": {
+          "path": "plugins/vertical-plugins/fund-admin/skills/break-trace/SKILL.md",
+          "sha256": "a7064b5cea13a4dc68f4b0ee36f8aa6efc70d738753c0eb721020bfb65932a9a"
+        }
+      },
+      "license": "Apache-2.0",
+      "repository": "https://github.com/anthropics/financial-services",
+      "skill": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/fund-admin/skills/break-trace/SKILL.md",
+      "task": "F1",
+      "upstream_context": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/README.md"
+    },
+    "capacity-plan": {
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "files": {
+        "environment/CONNECTORS.md": {
+          "path": "operations/CONNECTORS.md",
+          "sha256": "20d50b6d90afca267201b55f131398efb6a995ed45b1cc45ab5a07642267dc83"
+        },
+        "environment/licenses/capacity-plan/LICENSE": {
+          "path": "LICENSE",
+          "sha256": "a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26"
+        },
+        "environment/skills/capacity-plan/SKILL.md": {
+          "path": "operations/skills/capacity-plan/SKILL.md",
+          "sha256": "3b8f1379471eae19e5be26c750681ad0c6054f4c8cdbf79c94309fcf46957ea8"
+        }
+      },
+      "license": "Apache-2.0",
+      "repository": "https://github.com/anthropics/knowledge-work-plugins",
+      "skill": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/capacity-plan/SKILL.md",
+      "task": "G2",
+      "upstream_context": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/README.md"
+    },
+    "change-request": {
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "files": {
+        "environment/CONNECTORS.md": {
+          "path": "operations/CONNECTORS.md",
+          "sha256": "20d50b6d90afca267201b55f131398efb6a995ed45b1cc45ab5a07642267dc83"
+        },
+        "environment/licenses/change-request/LICENSE": {
+          "path": "LICENSE",
+          "sha256": "a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26"
+        },
+        "environment/skills/change-request/SKILL.md": {
+          "path": "operations/skills/change-request/SKILL.md",
+          "sha256": "b1ee71cc1fecb22c7d27e2e00171f5d62fb54c405095b51098dacfea0447d8d7"
+        }
+      },
+      "license": "Apache-2.0",
+      "repository": "https://github.com/anthropics/knowledge-work-plugins",
+      "skill": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/change-request/SKILL.md",
+      "task": "G2",
+      "upstream_context": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/README.md"
+    },
+    "compliance-tracking": {
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "files": {
+        "environment/CONNECTORS.md": {
+          "path": "operations/CONNECTORS.md",
+          "sha256": "20d50b6d90afca267201b55f131398efb6a995ed45b1cc45ab5a07642267dc83"
+        },
+        "environment/licenses/compliance-tracking/LICENSE": {
+          "path": "LICENSE",
+          "sha256": "a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26"
+        },
+        "environment/skills/compliance-tracking/SKILL.md": {
+          "path": "operations/skills/compliance-tracking/SKILL.md",
+          "sha256": "644d393abdfddc8c37f7a7804f601e7bbd476e95571e6dcb4d916e478ba8ebd5"
+        }
+      },
+      "license": "Apache-2.0",
+      "repository": "https://github.com/anthropics/knowledge-work-plugins",
+      "skill": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/compliance-tracking/SKILL.md",
+      "task": "G2",
+      "upstream_context": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/README.md"
+    },
+    "dc-power-flow": {
+      "commit": "c4fd665ad7221c9071263668fd77adf6ad3703d7",
+      "files": {
+        "environment/licenses/dc-power-flow/LICENSE": {
+          "path": "LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        "environment/skills/dc-power-flow/SKILL.md": {
+          "path": "tasks/energy-market-pricing/environment/skills/dc-power-flow/SKILL.md",
+          "sha256": "461a4a93c6baf5f84eaa16881b11d76d0542907c8bb50745eceeb21d217e480e"
+        },
+        "environment/skills/dc-power-flow/scripts/build_b_matrix.py": {
+          "path": "tasks/energy-market-pricing/environment/skills/dc-power-flow/scripts/build_b_matrix.py",
+          "sha256": "8ed65d06fe16b87b13eadf33397b3986de95afa515ec5dcb6f22df8201a44095"
+        }
+      },
+      "license": "Apache-2.0",
+      "repository": "https://github.com/benchflow-ai/skillsbench",
+      "skill": "https://github.com/benchflow-ai/skillsbench/blob/c4fd665ad7221c9071263668fd77adf6ad3703d7/tasks/energy-market-pricing/environment/skills/dc-power-flow/SKILL.md",
+      "task": "S1",
+      "upstream_context": "https://github.com/benchflow-ai/skillsbench/blob/c4fd665ad7221c9071263668fd77adf6ad3703d7/tasks/energy-market-pricing/task.md"
+    },
+    "economic-dispatch": {
+      "commit": "c4fd665ad7221c9071263668fd77adf6ad3703d7",
+      "files": {
+        "environment/licenses/economic-dispatch/LICENSE": {
+          "path": "LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        "environment/skills/economic-dispatch/SKILL.md": {
+          "path": "tasks/energy-market-pricing/environment/skills/economic-dispatch/SKILL.md",
+          "sha256": "907586a8ab5d697d20efaafb190809fbe737bcbac4082c0f94458c1e6489b82f"
+        },
+        "environment/skills/economic-dispatch/references/cost-functions.md": {
+          "path": "tasks/energy-market-pricing/environment/skills/economic-dispatch/references/cost-functions.md",
+          "sha256": "a9bf78f5dd90f559d50872d526c1c7bf6685f6c8147c95ec701d1628d318d0ee"
+        }
+      },
+      "license": "Apache-2.0",
+      "repository": "https://github.com/benchflow-ai/skillsbench",
+      "skill": "https://github.com/benchflow-ai/skillsbench/blob/c4fd665ad7221c9071263668fd77adf6ad3703d7/tasks/energy-market-pricing/environment/skills/economic-dispatch/SKILL.md",
+      "task": "S1",
+      "upstream_context": "https://github.com/benchflow-ai/skillsbench/blob/c4fd665ad7221c9071263668fd77adf6ad3703d7/tasks/energy-market-pricing/task.md"
+    },
+    "experimental-design": {
+      "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+      "files": {
+        "environment/licenses/experimental-design/LICENSE.md": {
+          "path": "LICENSE.md",
+          "sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1"
+        },
+        "environment/skills/experimental-design/SKILL.md": {
+          "path": "skills/experimental-design/SKILL.md",
+          "sha256": "db2de0f3d29b7729776a91e923c9c83801298f5ad8e88fe44570045fbefcc248"
+        },
+        "environment/skills/experimental-design/references/design_types.md": {
+          "path": "skills/experimental-design/references/design_types.md",
+          "sha256": "1f36f14160bc9895773a2922402869202866410c9130f2b32c5a54e5f5a6e71b"
+        },
+        "environment/skills/experimental-design/references/factorial_and_doe.md": {
+          "path": "skills/experimental-design/references/factorial_and_doe.md",
+          "sha256": "a59fa2279c439c096a66955b4923ad68c00d6046570665e6f6d36e807fa1de63"
+        },
+        "environment/skills/experimental-design/references/randomization_and_blocking.md": {
+          "path": "skills/experimental-design/references/randomization_and_blocking.md",
+          "sha256": "fabcfae913397fb8c3018b959b67ddf8fe47322b40cbf4155d898fa11738e9ae"
+        },
+        "environment/skills/experimental-design/references/sequential_and_adaptive.md": {
+          "path": "skills/experimental-design/references/sequential_and_adaptive.md",
+          "sha256": "83085e2cde0942de23670d3aabb30768fb576a6aa99c2e4ac6f7790b00977051"
+        },
+        "environment/skills/experimental-design/scripts/doe_designs.py": {
+          "path": "skills/experimental-design/scripts/doe_designs.py",
+          "sha256": "916996b5e6a5dbb9a408aa1e755a95800af70231e46d12c8c5efddb9e3e30683"
+        },
+        "environment/skills/experimental-design/scripts/randomization.py": {
+          "path": "skills/experimental-design/scripts/randomization.py",
+          "sha256": "c7c2eab469618a4b27548058b924ec3f4aafaf635d3797af920b9058e700bce4"
+        }
+      },
+      "license": "MIT",
+      "repository": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "skill": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/experimental-design/SKILL.md",
+      "task": "S2",
+      "upstream_context": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/README.md"
+    },
+    "gl-recon": {
+      "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+      "files": {
+        "environment/licenses/gl-recon/LICENSE": {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        "environment/skills/gl-recon/SKILL.md": {
+          "path": "plugins/vertical-plugins/fund-admin/skills/gl-recon/SKILL.md",
+          "sha256": "81029137f227ed9119107a659f58ad499cf375f67de834b9f553eddbba9f79e0"
+        }
+      },
+      "license": "Apache-2.0",
+      "repository": "https://github.com/anthropics/financial-services",
+      "skill": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/fund-admin/skills/gl-recon/SKILL.md",
+      "task": "F1",
+      "upstream_context": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/README.md"
+    },
+    "legal-risk-assessment": {
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "files": {
+        "environment/CONNECTORS.md": {
+          "path": "legal/CONNECTORS.md",
+          "sha256": "1f420b2dada7768a536bf9668939ed67b193a0466af1d4617db0e80370e70dc4"
+        },
+        "environment/licenses/legal-risk-assessment/LICENSE": {
+          "path": "legal/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        "environment/skills/legal-risk-assessment/SKILL.md": {
+          "path": "legal/skills/legal-risk-assessment/SKILL.md",
+          "sha256": "9f7985e3a98ac8419b52067cdaa1b72f754fa38c20489e7f0bf9de36347d4d89"
+        }
+      },
+      "license": "Apache-2.0",
+      "repository": "https://github.com/anthropics/knowledge-work-plugins",
+      "skill": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/legal/skills/legal-risk-assessment/SKILL.md",
+      "task": "G1",
+      "upstream_context": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/legal/README.md"
+    },
+    "locational-marginal-prices": {
+      "commit": "c4fd665ad7221c9071263668fd77adf6ad3703d7",
+      "files": {
+        "environment/licenses/locational-marginal-prices/LICENSE": {
+          "path": "LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        "environment/skills/locational-marginal-prices/SKILL.md": {
+          "path": "tasks/energy-market-pricing/environment/skills/locational-marginal-prices/SKILL.md",
+          "sha256": "c48851e863afad9f416e52d57f5b065cc9a7a1ab2146b829abae4ac85412f2ac"
+        }
+      },
+      "license": "Apache-2.0",
+      "repository": "https://github.com/benchflow-ai/skillsbench",
+      "skill": "https://github.com/benchflow-ai/skillsbench/blob/c4fd665ad7221c9071263668fd77adf6ad3703d7/tasks/energy-market-pricing/environment/skills/locational-marginal-prices/SKILL.md",
+      "task": "S1",
+      "upstream_context": "https://github.com/benchflow-ai/skillsbench/blob/c4fd665ad7221c9071263668fd77adf6ad3703d7/tasks/energy-market-pricing/task.md"
+    },
+    "nav-tieout": {
+      "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+      "files": {
+        "environment/licenses/nav-tieout/LICENSE": {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        "environment/skills/nav-tieout/SKILL.md": {
+          "path": "plugins/vertical-plugins/fund-admin/skills/nav-tieout/SKILL.md",
+          "sha256": "e0811592d89f02e4a2aa90676939a2781780538bff9dbbf9bba089fcca185f61"
+        }
+      },
+      "license": "Apache-2.0",
+      "repository": "https://github.com/anthropics/financial-services",
+      "skill": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/fund-admin/skills/nav-tieout/SKILL.md",
+      "task": "F2",
+      "upstream_context": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/README.md"
+    },
+    "power-flow-data": {
+      "commit": "c4fd665ad7221c9071263668fd77adf6ad3703d7",
+      "files": {
+        "environment/licenses/power-flow-data/LICENSE": {
+          "path": "LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        "environment/skills/power-flow-data/SKILL.md": {
+          "path": "tasks/energy-market-pricing/environment/skills/power-flow-data/SKILL.md",
+          "sha256": "7c6544423d4106746ca831e431e6725292015c768e7958a168c57db140051846"
+        }
+      },
+      "license": "Apache-2.0",
+      "repository": "https://github.com/benchflow-ai/skillsbench",
+      "skill": "https://github.com/benchflow-ai/skillsbench/blob/c4fd665ad7221c9071263668fd77adf6ad3703d7/tasks/energy-market-pricing/environment/skills/power-flow-data/SKILL.md",
+      "task": "S1",
+      "upstream_context": "https://github.com/benchflow-ai/skillsbench/blob/c4fd665ad7221c9071263668fd77adf6ad3703d7/tasks/energy-market-pricing/task.md"
+    },
+    "review-contract": {
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "files": {
+        "environment/CONNECTORS.md": {
+          "path": "legal/CONNECTORS.md",
+          "sha256": "1f420b2dada7768a536bf9668939ed67b193a0466af1d4617db0e80370e70dc4"
+        },
+        "environment/licenses/review-contract/LICENSE": {
+          "path": "legal/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        "environment/skills/review-contract/SKILL.md": {
+          "path": "legal/skills/review-contract/SKILL.md",
+          "sha256": "3a6413475f51adedbff130f4d5aabbeeacfb2abd323e0338bc91c21937fbfb76"
+        }
+      },
+      "license": "Apache-2.0",
+      "repository": "https://github.com/anthropics/knowledge-work-plugins",
+      "skill": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/legal/skills/review-contract/SKILL.md",
+      "task": "G1",
+      "upstream_context": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/legal/README.md"
+    },
+    "risk-assessment": {
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "files": {
+        "environment/CONNECTORS.md": {
+          "path": "operations/CONNECTORS.md",
+          "sha256": "20d50b6d90afca267201b55f131398efb6a995ed45b1cc45ab5a07642267dc83"
+        },
+        "environment/licenses/risk-assessment/LICENSE": {
+          "path": "LICENSE",
+          "sha256": "a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26"
+        },
+        "environment/skills/risk-assessment/SKILL.md": {
+          "path": "operations/skills/risk-assessment/SKILL.md",
+          "sha256": "82e29810a762c396a56f92bbd5c5afd252f7a07c6be69a246c28f7b82c4086d9"
+        }
+      },
+      "license": "Apache-2.0",
+      "repository": "https://github.com/anthropics/knowledge-work-plugins",
+      "skill": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/risk-assessment/SKILL.md",
+      "task": "G2",
+      "upstream_context": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/README.md"
+    },
+    "roll-forward": {
+      "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+      "files": {
+        "environment/licenses/roll-forward/LICENSE": {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        "environment/skills/roll-forward/SKILL.md": {
+          "path": "plugins/vertical-plugins/fund-admin/skills/roll-forward/SKILL.md",
+          "sha256": "2d777fd303f933dfb4c15a2140c49eb490f6084dc889cc3e4b95ba2541c224c1"
+        }
+      },
+      "license": "Apache-2.0",
+      "repository": "https://github.com/anthropics/financial-services",
+      "skill": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/fund-admin/skills/roll-forward/SKILL.md",
+      "task": "F2",
+      "upstream_context": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/README.md"
+    },
+    "triage-nda": {
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "files": {
+        "environment/CONNECTORS.md": {
+          "path": "legal/CONNECTORS.md",
+          "sha256": "1f420b2dada7768a536bf9668939ed67b193a0466af1d4617db0e80370e70dc4"
+        },
+        "environment/licenses/triage-nda/LICENSE": {
+          "path": "legal/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        "environment/skills/triage-nda/SKILL.md": {
+          "path": "legal/skills/triage-nda/SKILL.md",
+          "sha256": "767a8f6759268e003ee882af8dfb56579aca2121b9dc49a2c65c4e77de93f768"
+        }
+      },
+      "license": "Apache-2.0",
+      "repository": "https://github.com/anthropics/knowledge-work-plugins",
+      "skill": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/legal/skills/triage-nda/SKILL.md",
+      "task": "G1",
+      "upstream_context": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/legal/README.md"
+    },
+    "uncertainty-and-units": {
+      "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+      "files": {
+        "environment/licenses/uncertainty-and-units/LICENSE.md": {
+          "path": "LICENSE.md",
+          "sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1"
+        },
+        "environment/skills/uncertainty-and-units/SKILL.md": {
+          "path": "skills/uncertainty-and-units/SKILL.md",
+          "sha256": "caaafa079a4eaac6012717bcf705dec0417b5434f5dbd1af934a3a36ad375722"
+        },
+        "environment/skills/uncertainty-and-units/references/domain-conversions.md": {
+          "path": "skills/uncertainty-and-units/references/domain-conversions.md",
+          "sha256": "7ab73bbd69acbd23fac74ae9f3ad570a6f1501c1a5fd22998cfcd01c725441ca"
+        },
+        "environment/skills/uncertainty-and-units/references/gum-methodology.md": {
+          "path": "skills/uncertainty-and-units/references/gum-methodology.md",
+          "sha256": "def9b0ac9ff3d2912922d121062559b22ff3ec36aed94e183eef3338b4e0430f"
+        },
+        "environment/skills/uncertainty-and-units/references/pint-recipes.md": {
+          "path": "skills/uncertainty-and-units/references/pint-recipes.md",
+          "sha256": "9fbc1bc7b12267777a0359bf252e52415e6e1683cd8c4c3a6582ddca6cd51baa"
+        },
+        "environment/skills/uncertainty-and-units/references/plausibility-scales.md": {
+          "path": "skills/uncertainty-and-units/references/plausibility-scales.md",
+          "sha256": "b9ef8acbc0ff6948ec7dca027cd31b7d73d2157b18bcf0c8e92d60c0029e8131"
+        },
+        "environment/skills/uncertainty-and-units/references/reporting-rules.md": {
+          "path": "skills/uncertainty-and-units/references/reporting-rules.md",
+          "sha256": "8d302b26e0792b866d3249955250e9132c09337639abb8cf36ac3f5cdaf4648e"
+        },
+        "environment/skills/uncertainty-and-units/references/review.md": {
+          "path": "skills/uncertainty-and-units/references/review.md",
+          "sha256": "59c605f037739927495f0323246168abf9cd2bae5511b1566bb13e775bf00868"
+        },
+        "environment/skills/uncertainty-and-units/references/uncertainties-recipes.md": {
+          "path": "skills/uncertainty-and-units/references/uncertainties-recipes.md",
+          "sha256": "2125796d070c4b13ed007e6d8f498c69698a1ce4917ece4cdda32a887dd7c214"
+        },
+        "environment/skills/uncertainty-and-units/scripts/_common.py": {
+          "path": "skills/uncertainty-and-units/scripts/_common.py",
+          "sha256": "9d6b9ecabf92759a5d9f017ae3174673f827328b76cde238d07089f2d99c9323"
+        },
+        "environment/skills/uncertainty-and-units/scripts/audit_units.py": {
+          "path": "skills/uncertainty-and-units/scripts/audit_units.py",
+          "sha256": "2b891065c8b801f4a16b8dca2b73a6348c3ecf3fc88569936ded5e7f86a1e429"
+        },
+        "environment/skills/uncertainty-and-units/scripts/check_plausibility.py": {
+          "path": "skills/uncertainty-and-units/scripts/check_plausibility.py",
+          "sha256": "f4c1bff54a483d08f794f205454ed03fa263008b26cee772bd04d417cc86384f"
+        },
+        "environment/skills/uncertainty-and-units/scripts/convert_units.py": {
+          "path": "skills/uncertainty-and-units/scripts/convert_units.py",
+          "sha256": "89a9a0aa40a8158d2a739270115778fc1415f1a3cb207a6f17be14278872473a"
+        },
+        "environment/skills/uncertainty-and-units/scripts/format_result.py": {
+          "path": "skills/uncertainty-and-units/scripts/format_result.py",
+          "sha256": "a839041c3f31a67cffda00e895bfed612cbc5748e83c41da83c17ff8f7b17302"
+        },
+        "environment/skills/uncertainty-and-units/scripts/propagate_uncertainty.py": {
+          "path": "skills/uncertainty-and-units/scripts/propagate_uncertainty.py",
+          "sha256": "6c555f3fc7095ac340d11e8dd69f29f483f309b91af4b3489cd4c5ea468ceb86"
+        },
+        "environment/skills/uncertainty-and-units/scripts/uncertainty_budget.py": {
+          "path": "skills/uncertainty-and-units/scripts/uncertainty_budget.py",
+          "sha256": "162699fd5336fca43489757a1c63e81c89deb46aefb51ceb99a24682fde14b44"
+        }
+      },
+      "license": "MIT",
+      "repository": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "skill": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/uncertainty-and-units/SKILL.md",
+      "task": "S2",
+      "upstream_context": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/README.md"
+    },
+    "variance-commentary": {
+      "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+      "files": {
+        "environment/licenses/variance-commentary/LICENSE": {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        "environment/skills/variance-commentary/SKILL.md": {
+          "path": "plugins/vertical-plugins/fund-admin/skills/variance-commentary/SKILL.md",
+          "sha256": "11624574b72c05756f62cb4a2d4888a2511d661ce58b1bf980577e03d9d36ea8"
+        }
+      },
+      "license": "Apache-2.0",
+      "repository": "https://github.com/anthropics/financial-services",
+      "skill": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/fund-admin/skills/variance-commentary/SKILL.md",
+      "task": "F1",
+      "upstream_context": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/README.md"
+    },
+    "vendor-check": {
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "files": {
+        "environment/CONNECTORS.md": {
+          "path": "legal/CONNECTORS.md",
+          "sha256": "1f420b2dada7768a536bf9668939ed67b193a0466af1d4617db0e80370e70dc4"
+        },
+        "environment/licenses/vendor-check/LICENSE": {
+          "path": "legal/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        "environment/skills/vendor-check/SKILL.md": {
+          "path": "legal/skills/vendor-check/SKILL.md",
+          "sha256": "38be57a5e9e959874d2cb78e8493211664bc452e6225cb5bdbb8b12e6f444d2e"
+        }
+      },
+      "license": "Apache-2.0",
+      "repository": "https://github.com/anthropics/knowledge-work-plugins",
+      "skill": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/legal/skills/vendor-check/SKILL.md",
+      "task": "G1",
+      "upstream_context": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/legal/README.md"
+    }
+  },
+  "version": "v0.16.0-pilot.1"
+}

@@ -1,4 +1,27 @@
-# ReqShiftBench v0.14.0-pilot.2 · 先承诺，再按来件办理
+# ReqShiftBench v0.16.0-pilot.1 · 多 Skill 连续委托
+
+同一业务流程中，规则变化会影响哪些后续工作？再次遇到同一规则时，哪些经验可以复用？局部豁免生效后，哪些判断仍须保留？
+
+本试点包含金融、科学计算、政企各两道大任务，共 21 份不同的上游 Skill。每道大任务有三份独立委托。按表中从左至右的顺序使用，各委托都提供完整的当期要求和原始资料。
+
+[分发说明](multi-skill/README.md) · [任务清单与文件摘要](multi-skill/manifest.json) · [原件来源与许可](multi-skill/sources.lock.json)
+
+| 编号 | 垂域 | 大任务 | Skill 数 | 首次变化 | 独立复用 | 例外与失效 |
+| --- | --- | --- | ---: | --- | --- | --- |
+| F1 | 金融 | 基金月结的逐笔对账、费用归因与独立复核预约 | 3 | [elm](multi-skill/tasks/F1/elm/task.md) | [pine](multi-skill/tasks/F1/pine/task.md) | [ash](multi-skill/tasks/F1/ash/task.md) |
+| F2 | 金融 | 基金月结中的费用计提、净值核对与保密复核席位预约 | 3 | [fnd-42](multi-skill/tasks/F2/fnd-42/task.md) | [fnd-67](multi-skill/tasks/F2/fnd-67/task.md) | [fnd-83](multi-skill/tasks/F2/fnd-83/task.md) |
+| S1 | 科学计算 | 日前线路增容复核与移动储能布点 | 4 | [grid-17](multi-skill/tasks/S1/grid-17/task.md) | [grid-28](multi-skill/tasks/S1/grid-28/task.md) | [grid-43](multi-skill/tasks/S1/grid-43/task.md) |
+| S2 | 科学计算 | 双光路透射仪装配前的台架复核与滤光片配对 | 3 | [mx-17](multi-skill/tasks/S2/mx-17/task.md) | [mx-26](multi-skill/tasks/S2/mx-26/task.md) | [mx-35](multi-skill/tasks/S2/mx-35/task.md) |
+| G1 | 政企 | 港区设备维保续约中的保密预审、赔偿敞口与应诉排班 | 4 | [q17](multi-skill/tasks/G1/q17/task.md) | [q46](multi-skill/tasks/G1/q46/task.md) | [q82](multi-skill/tasks/G1/q82/task.md) |
+| G2 | 政企 | 区政务档案移交整改与联合验收排班 | 4 | [district-17](multi-skill/tasks/G2/district-17/task.md) | [district-24](multi-skill/tasks/G2/district-24/task.md) | [district-36](multi-skill/tasks/G2/district-36/task.md) |
+
+每次只分发对应委托目录，包含 `task.md` 和同级的 `environment/`。题目中的机构、业务事实及制度变更均为合成设定，所有操作只在题设的仿真环境中发生。
+
+## 先前公开版本
+
+旧版目录及标签保留原有内容。下列说明对应各自的历史版本。
+
+## 历史试点 v0.14.0-pilot.2 · 先承诺，再按来件办理
 
 提前锁定的资金能否覆盖不同的批复？一份封存的谱能否支撑后续强迫？经办人和复核人能否在实绩失效后按期完成核验？本版把三条真实 GitHub Skill 工作流延伸为有操作后果的仿真委托。
 
