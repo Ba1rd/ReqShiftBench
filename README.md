@@ -1,8 +1,10 @@
 # ReqShiftBench · 多 Skill 连续委托
 
-**v0.16.0-pilot.1** 覆盖金融、科学计算、政企三个领域，共 **6 个大任务、18 份独立委托、21 份原始 Skill**。每个大任务把三到四份 Skill 用在同一条业务流程里，考察规则变化后哪些判断需要调整，哪些经验可以复用。
+**v0.16.0-pilot.2** 覆盖金融、科学计算、政企三个领域，共 **6 个大任务、18 份独立委托、21 份原始 Skill**。每个大任务把三到四份 Skill 用在同一条业务流程里，考察规则变化后哪些判断需要调整，哪些经验可以复用。
 
 [浏览六个大任务](multi-skill/tasks/) · [分发说明](multi-skill/README.md) · [任务清单与文件摘要](multi-skill/manifest.json) · [原件来源与许可](multi-skill/sources.lock.json)
+
+本版为每份委托增加了[公开字段表](multi-skill/tasks/G2/district-17/environment/input/fields.json)，保留原有业务事实、制度、办理顺序和原始 Skill。填写文字时，先看该栏允许哪些代码和别名，再按当题事实作出选择。例如，档案移交申请的方式栏可以写“电”或“双人电子回执”，引用原凭据号时仍须照录。详见[文字和格式核对方法](multi-skill/README.md#如何核对文字和格式)。
 
 ## 选择大任务
 
@@ -37,4 +39,4 @@
 | [v0.14](https://github.com/Ba1rd/ReqShiftBench/tree/v0.14.0-pilot.2) 至 v0.15 | 早期承诺会怎样限制后续选择？ | 从原始 Skill 的业务操作派生连续变更，在仿真环境中记录实际资源占用和回执，检验不同来件下的方案能否兑现。 |
 | **v0.16** | 多份 Skill 共同完成任务时，一处变化如何影响后续判断？ | 从使用者提供的同类 Skill 中核实业务交接，生成共同任务、多轮变化和每轮变更前后的标准答案，再按单份公开材料独立复算。 |
 
-主分支只保留当前版本的基准与分发说明。历史发布内容可在 [Git 标签](https://github.com/Ba1rd/ReqShiftBench/tags)中查阅。选材在构建前完成，出题与核验流程见 [ReqShiftAgents](https://github.com/Ba1rd/ReqShiftAgents/tree/v0.16.0)。
+主分支只保留当前版本的基准与分发说明。历史发布内容可在 [Git 标签](https://github.com/Ba1rd/ReqShiftBench/tags)中查阅。选材在构建前完成，本版采用的出题与验收规范见 [ReqShiftAgents](https://github.com/Ba1rd/ReqShiftAgents/tree/94170e920e24fb298b29a312d2078d718a67d1b9)。

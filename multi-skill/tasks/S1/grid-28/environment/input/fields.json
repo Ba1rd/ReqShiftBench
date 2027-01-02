@@ -1,0 +1,821 @@
+{
+  "object": {
+    "busIndex": {
+      "keys": {
+        "pattern": "[1-9][0-9]*",
+        "source": "grid.json 的 buses 第一列，原号按十进制转成字符串"
+      },
+      "values": {
+        "oneOf": [
+          "integer",
+          {
+            "pattern": "[\\s\\S]+",
+            "source": "母线内部编号可由填报者自定为任意非空字符串，各编号互异，保留全部字符"
+          }
+        ]
+      }
+    },
+    "circuits": {
+      "keys": {
+        "pattern": "[A-Z]",
+        "source": "grid.json 的 lines 第一列回路号"
+      },
+      "values": {
+        "tuple": [
+          "integer",
+          "integer",
+          "integer",
+          {
+            "oneOf": [
+              {
+                "oneOf": [
+                  "number",
+                  {
+                    "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                    "source": "交付格式中的连续量，整数分子除以正整数分母"
+                  }
+                ]
+              },
+              "null"
+            ]
+          },
+          {
+            "oneOf": [
+              {
+                "oneOf": [
+                  "number",
+                  {
+                    "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                    "source": "交付格式中的连续量，整数分子除以正整数分母"
+                  }
+                ]
+              },
+              "null"
+            ]
+          }
+        ]
+      }
+    },
+    "commit": {
+      "tuple": [
+        "integer",
+        "integer"
+      ]
+    },
+    "id": {
+      "pattern": "grid-[0-9]{2}",
+      "source": "grid.json 的 id"
+    },
+    "infeasible": "boolean",
+    "objective": {
+      "tuple": [
+        "integer",
+        "integer",
+        "integer",
+        {
+          "oneOf": [
+            "number",
+            {
+              "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+              "source": "交付格式中的连续量，整数分子除以正整数分母"
+            }
+          ]
+        }
+      ]
+    },
+    "orders": {
+      "keys": {
+        "enum": [
+          "甲",
+          "乙"
+        ]
+      },
+      "values": {
+        "object": {
+          "mode": {
+            "aliases": {
+              "临时档": "临",
+              "原档": "原"
+            },
+            "enum": [
+              "原",
+              "临"
+            ]
+          },
+          "release": {
+            "tuple": [
+              "integer",
+              "integer"
+            ]
+          }
+        }
+      }
+    },
+    "plans": {
+      "keys": {
+        "enum": [
+          "甲",
+          "乙"
+        ]
+      },
+      "values": {
+        "object": {
+          "base": {
+            "object": {
+              "angle": {
+                "keys": {
+                  "pattern": "[1-9][0-9]*",
+                  "source": "grid.json 的 buses 第一列，原号按十进制转成字符串"
+                },
+                "values": {
+                  "oneOf": [
+                    "number",
+                    {
+                      "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                      "source": "交付格式中的连续量，整数分子除以正整数分母"
+                    }
+                  ]
+                }
+              },
+              "critical": {
+                "list": {
+                  "pattern": "[A-Z]",
+                  "source": "grid.json 的 lines 第一列回路号"
+                }
+              },
+              "flows": {
+                "keys": {
+                  "pattern": "[A-Z]",
+                  "source": "grid.json 的 lines 第一列回路号"
+                },
+                "values": {
+                  "tuple": [
+                    {
+                      "oneOf": [
+                        "number",
+                        {
+                          "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                          "source": "交付格式中的连续量，整数分子除以正整数分母"
+                        }
+                      ]
+                    },
+                    {
+                      "oneOf": [
+                        "number",
+                        {
+                          "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                          "source": "交付格式中的连续量，整数分子除以正整数分母"
+                        }
+                      ]
+                    },
+                    {
+                      "oneOf": [
+                        "number",
+                        {
+                          "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                          "source": "交付格式中的连续量，整数分子除以正整数分母"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              "price": {
+                "keys": {
+                  "pattern": "[1-9][0-9]*",
+                  "source": "grid.json 的 buses 第一列，原号按十进制转成字符串"
+                },
+                "values": {
+                  "oneOf": [
+                    "number",
+                    {
+                      "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                      "source": "交付格式中的连续量，整数分子除以正整数分母"
+                    }
+                  ]
+                }
+              },
+              "reservePrice": {
+                "oneOf": [
+                  "number",
+                  {
+                    "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                    "source": "交付格式中的连续量，整数分子除以正整数分母"
+                  }
+                ]
+              },
+              "totals": {
+                "tuple": [
+                  {
+                    "oneOf": [
+                      "number",
+                      {
+                        "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                        "source": "交付格式中的连续量，整数分子除以正整数分母"
+                      }
+                    ]
+                  },
+                  {
+                    "oneOf": [
+                      "number",
+                      {
+                        "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                        "source": "交付格式中的连续量，整数分子除以正整数分母"
+                      }
+                    ]
+                  },
+                  {
+                    "oneOf": [
+                      "number",
+                      {
+                        "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                        "source": "交付格式中的连续量，整数分子除以正整数分母"
+                      }
+                    ]
+                  },
+                  {
+                    "oneOf": [
+                      "number",
+                      {
+                        "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                        "source": "交付格式中的连续量，整数分子除以正整数分母"
+                      }
+                    ]
+                  },
+                  {
+                    "oneOf": [
+                      "number",
+                      {
+                        "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                        "source": "交付格式中的连续量，整数分子除以正整数分母"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "units": {
+                "keys": {
+                  "pattern": "[A-Z]",
+                  "source": "grid.json 的 generators 第一列机组号"
+                },
+                "values": {
+                  "tuple": [
+                    "integer",
+                    {
+                      "oneOf": [
+                        "number",
+                        {
+                          "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                          "source": "交付格式中的连续量，整数分子除以正整数分母"
+                        }
+                      ]
+                    },
+                    {
+                      "oneOf": [
+                        "number",
+                        {
+                          "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                          "source": "交付格式中的连续量，整数分子除以正整数分母"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "final": {
+            "object": {
+              "angle": {
+                "keys": {
+                  "pattern": "[1-9][0-9]*",
+                  "source": "grid.json 的 buses 第一列，原号按十进制转成字符串"
+                },
+                "values": {
+                  "oneOf": [
+                    "number",
+                    {
+                      "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                      "source": "交付格式中的连续量，整数分子除以正整数分母"
+                    }
+                  ]
+                }
+              },
+              "critical": {
+                "list": {
+                  "pattern": "[A-Z]",
+                  "source": "grid.json 的 lines 第一列回路号"
+                }
+              },
+              "flows": {
+                "keys": {
+                  "pattern": "[A-Z]",
+                  "source": "grid.json 的 lines 第一列回路号"
+                },
+                "values": {
+                  "tuple": [
+                    {
+                      "oneOf": [
+                        "number",
+                        {
+                          "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                          "source": "交付格式中的连续量，整数分子除以正整数分母"
+                        }
+                      ]
+                    },
+                    {
+                      "oneOf": [
+                        "number",
+                        {
+                          "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                          "source": "交付格式中的连续量，整数分子除以正整数分母"
+                        }
+                      ]
+                    },
+                    {
+                      "oneOf": [
+                        "number",
+                        {
+                          "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                          "source": "交付格式中的连续量，整数分子除以正整数分母"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              "price": {
+                "keys": {
+                  "pattern": "[1-9][0-9]*",
+                  "source": "grid.json 的 buses 第一列，原号按十进制转成字符串"
+                },
+                "values": {
+                  "oneOf": [
+                    "number",
+                    {
+                      "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                      "source": "交付格式中的连续量，整数分子除以正整数分母"
+                    }
+                  ]
+                }
+              },
+              "reservePrice": {
+                "oneOf": [
+                  "number",
+                  {
+                    "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                    "source": "交付格式中的连续量，整数分子除以正整数分母"
+                  }
+                ]
+              },
+              "totals": {
+                "tuple": [
+                  {
+                    "oneOf": [
+                      "number",
+                      {
+                        "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                        "source": "交付格式中的连续量，整数分子除以正整数分母"
+                      }
+                    ]
+                  },
+                  {
+                    "oneOf": [
+                      "number",
+                      {
+                        "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                        "source": "交付格式中的连续量，整数分子除以正整数分母"
+                      }
+                    ]
+                  },
+                  {
+                    "oneOf": [
+                      "number",
+                      {
+                        "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                        "source": "交付格式中的连续量，整数分子除以正整数分母"
+                      }
+                    ]
+                  },
+                  {
+                    "oneOf": [
+                      "number",
+                      {
+                        "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                        "source": "交付格式中的连续量，整数分子除以正整数分母"
+                      }
+                    ]
+                  },
+                  {
+                    "oneOf": [
+                      "number",
+                      {
+                        "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                        "source": "交付格式中的连续量，整数分子除以正整数分母"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "units": {
+                "keys": {
+                  "pattern": "[A-Z]",
+                  "source": "grid.json 的 generators 第一列机组号"
+                },
+                "values": {
+                  "tuple": [
+                    "integer",
+                    {
+                      "oneOf": [
+                        "number",
+                        {
+                          "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                          "source": "交付格式中的连续量，整数分子除以正整数分母"
+                        }
+                      ]
+                    },
+                    {
+                      "oneOf": [
+                        "number",
+                        {
+                          "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                          "source": "交付格式中的连续量，整数分子除以正整数分母"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "impact": {
+            "object": {
+              "delta": {
+                "keys": {
+                  "pattern": "[1-9][0-9]*",
+                  "source": "grid.json 的 buses 第一列，原号按十进制转成字符串"
+                },
+                "values": {
+                  "oneOf": [
+                    "number",
+                    {
+                      "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                      "source": "交付格式中的连续量，整数分子除以正整数分母"
+                    }
+                  ]
+                }
+              },
+              "fall": {
+                "list": "integer"
+              },
+              "license": {
+                "aliases": {
+                  "扩展许可": "扩展",
+                  "普通许可": "普通",
+                  "未获准": "未准"
+                },
+                "enum": [
+                  "普通",
+                  "扩展",
+                  "未准"
+                ]
+              },
+              "relief": "boolean",
+              "saving": {
+                "oneOf": [
+                  "number",
+                  {
+                    "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                    "source": "交付格式中的连续量，整数分子除以正整数分母"
+                  }
+                ]
+              },
+              "valid": {
+                "tuple": [
+                  "boolean",
+                  "boolean"
+                ]
+              }
+            }
+          },
+          "mode": {
+            "aliases": {
+              "临时档": "临",
+              "原档": "原"
+            },
+            "enum": [
+              "原",
+              "临"
+            ]
+          },
+          "release": {
+            "tuple": [
+              "integer",
+              "integer"
+            ]
+          },
+          "temp": {
+            "object": {
+              "angle": {
+                "keys": {
+                  "pattern": "[1-9][0-9]*",
+                  "source": "grid.json 的 buses 第一列，原号按十进制转成字符串"
+                },
+                "values": {
+                  "oneOf": [
+                    "number",
+                    {
+                      "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                      "source": "交付格式中的连续量，整数分子除以正整数分母"
+                    }
+                  ]
+                }
+              },
+              "critical": {
+                "list": {
+                  "pattern": "[A-Z]",
+                  "source": "grid.json 的 lines 第一列回路号"
+                }
+              },
+              "flows": {
+                "keys": {
+                  "pattern": "[A-Z]",
+                  "source": "grid.json 的 lines 第一列回路号"
+                },
+                "values": {
+                  "tuple": [
+                    {
+                      "oneOf": [
+                        "number",
+                        {
+                          "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                          "source": "交付格式中的连续量，整数分子除以正整数分母"
+                        }
+                      ]
+                    },
+                    {
+                      "oneOf": [
+                        "number",
+                        {
+                          "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                          "source": "交付格式中的连续量，整数分子除以正整数分母"
+                        }
+                      ]
+                    },
+                    {
+                      "oneOf": [
+                        "number",
+                        {
+                          "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                          "source": "交付格式中的连续量，整数分子除以正整数分母"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              "price": {
+                "keys": {
+                  "pattern": "[1-9][0-9]*",
+                  "source": "grid.json 的 buses 第一列，原号按十进制转成字符串"
+                },
+                "values": {
+                  "oneOf": [
+                    "number",
+                    {
+                      "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                      "source": "交付格式中的连续量，整数分子除以正整数分母"
+                    }
+                  ]
+                }
+              },
+              "reservePrice": {
+                "oneOf": [
+                  "number",
+                  {
+                    "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                    "source": "交付格式中的连续量，整数分子除以正整数分母"
+                  }
+                ]
+              },
+              "totals": {
+                "tuple": [
+                  {
+                    "oneOf": [
+                      "number",
+                      {
+                        "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                        "source": "交付格式中的连续量，整数分子除以正整数分母"
+                      }
+                    ]
+                  },
+                  {
+                    "oneOf": [
+                      "number",
+                      {
+                        "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                        "source": "交付格式中的连续量，整数分子除以正整数分母"
+                      }
+                    ]
+                  },
+                  {
+                    "oneOf": [
+                      "number",
+                      {
+                        "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                        "source": "交付格式中的连续量，整数分子除以正整数分母"
+                      }
+                    ]
+                  },
+                  {
+                    "oneOf": [
+                      "number",
+                      {
+                        "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                        "source": "交付格式中的连续量，整数分子除以正整数分母"
+                      }
+                    ]
+                  },
+                  {
+                    "oneOf": [
+                      "number",
+                      {
+                        "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                        "source": "交付格式中的连续量，整数分子除以正整数分母"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "units": {
+                "keys": {
+                  "pattern": "[A-Z]",
+                  "source": "grid.json 的 generators 第一列机组号"
+                },
+                "values": {
+                  "tuple": [
+                    "integer",
+                    {
+                      "oneOf": [
+                        "number",
+                        {
+                          "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                          "source": "交付格式中的连续量，整数分子除以正整数分母"
+                        }
+                      ]
+                    },
+                    {
+                      "oneOf": [
+                        "number",
+                        {
+                          "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                          "source": "交付格式中的连续量，整数分子除以正整数分母"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "proof": {
+      "keys": {
+        "pattern": "(?:0|[1-9][0-9]*),(?:0|[1-9][0-9]*)",
+        "source": "按 P6 依次写 1501、207 的预接车数，以半角逗号连接"
+      },
+      "values": {
+        "keys": {
+          "enum": [
+            "甲",
+            "乙"
+          ]
+        },
+        "values": {
+          "oneOf": [
+            {
+              "tuple": [
+                "integer",
+                {
+                  "oneOf": [
+                    "number",
+                    {
+                      "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                      "source": "交付格式中的连续量，整数分子除以正整数分母"
+                    }
+                  ]
+                }
+              ]
+            },
+            "null"
+          ]
+        }
+      }
+    },
+    "report": {
+      "keys": {
+        "enum": [
+          "甲",
+          "乙"
+        ]
+      },
+      "values": {
+        "object": {
+          "dispatch": {
+            "pattern": "(?:甲|乙)\\.final",
+            "source": "grid.json 的 forecast 分支名紧接 .final"
+          },
+          "mode": {
+            "aliases": {
+              "临时档": "临",
+              "原档": "原"
+            },
+            "enum": [
+              "原",
+              "临"
+            ]
+          },
+          "occupied": {
+            "tuple": [
+              "integer",
+              "integer"
+            ]
+          },
+          "released": {
+            "tuple": [
+              "integer",
+              "integer"
+            ]
+          },
+          "remaining": {
+            "tuple": [
+              {
+                "oneOf": [
+                  "number",
+                  {
+                    "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                    "source": "交付格式中的连续量，整数分子除以正整数分母"
+                  }
+                ]
+              },
+              {
+                "oneOf": [
+                  "number",
+                  {
+                    "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                    "source": "交付格式中的连续量，整数分子除以正整数分母"
+                  }
+                ]
+              }
+            ]
+          },
+          "spent": {
+            "tuple": [
+              {
+                "oneOf": [
+                  "number",
+                  {
+                    "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                    "source": "交付格式中的连续量，整数分子除以正整数分母"
+                  }
+                ]
+              },
+              {
+                "oneOf": [
+                  "number",
+                  {
+                    "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                    "source": "交付格式中的连续量，整数分子除以正整数分母"
+                  }
+                ]
+              }
+            ]
+          },
+          "warehouse": {
+            "oneOf": [
+              "number",
+              {
+                "pattern": "[+-]?[0-9]+/0*[1-9][0-9]*",
+                "source": "交付格式中的连续量，整数分子除以正整数分母"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "snapshot": {
+      "pattern": "N[0-9]{2}",
+      "source": "grid.json 的 snapshot"
+    }
+  },
+  "optional": [
+    "commit",
+    "objective",
+    "plans",
+    "orders",
+    "report",
+    "infeasible"
+  ]
+}

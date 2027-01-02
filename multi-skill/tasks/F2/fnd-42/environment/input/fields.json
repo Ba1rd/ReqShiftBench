@@ -1,0 +1,914 @@
+{
+  "object": {
+    "封存": {
+      "keys": {
+        "enum": [
+          "待",
+          "清"
+        ]
+      },
+      "values": {
+        "object": {
+          "派件": {
+            "keys": {
+              "enum": [
+                "P",
+                "Q",
+                "R"
+              ]
+            },
+            "values": {
+              "oneOf": [
+                {
+                  "enum": [
+                    "A",
+                    "B",
+                    "C",
+                    "D"
+                  ]
+                },
+                "null"
+              ]
+            }
+          },
+          "点数": "integer",
+          "预计": {
+            "object": {
+              "变动": {
+                "object": {
+                  "A": {
+                    "tuple": [
+                      "integer",
+                      {
+                        "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?Q[A-F]",
+                        "source": "rules.md 第二节，Q 加查询来源代码，可加 contracts.json 的完整单据前缀"
+                      },
+                      {
+                        "keys": {
+                          "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?(?:I[XYZ]|UX|UT|KT|JF|(?:B[XYZ]|OC)-(?:R0|R1)-[待清])\\.0[12]",
+                          "source": "journal.json 凭证回执或 rules.md 第二节本批凭证，接点号和两位行号，可加 contracts.json 的完整单据前缀"
+                        },
+                        "values": "integer"
+                      }
+                    ]
+                  },
+                  "B": {
+                    "tuple": [
+                      "integer",
+                      {
+                        "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?Q[A-F]",
+                        "source": "rules.md 第二节，Q 加查询来源代码，可加 contracts.json 的完整单据前缀"
+                      },
+                      {
+                        "keys": {
+                          "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?(?:I[XYZ]|UX|UT|KT|JF|(?:B[XYZ]|OC)-(?:R0|R1)-[待清])\\.0[12]",
+                          "source": "journal.json 凭证回执或 rules.md 第二节本批凭证，接点号和两位行号，可加 contracts.json 的完整单据前缀"
+                        },
+                        "values": "integer"
+                      }
+                    ]
+                  },
+                  "C": {
+                    "tuple": [
+                      "integer",
+                      {
+                        "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?Q[A-F]",
+                        "source": "rules.md 第二节，Q 加查询来源代码，可加 contracts.json 的完整单据前缀"
+                      },
+                      {
+                        "keys": {
+                          "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?(?:I[XYZ]|UX|UT|KT|JF|(?:B[XYZ]|OC)-(?:R0|R1)-[待清])\\.0[12]",
+                          "source": "journal.json 凭证回执或 rules.md 第二节本批凭证，接点号和两位行号，可加 contracts.json 的完整单据前缀"
+                        },
+                        "values": "integer"
+                      }
+                    ]
+                  },
+                  "D": {
+                    "tuple": [
+                      "integer",
+                      {
+                        "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?Q[A-F]",
+                        "source": "rules.md 第二节，Q 加查询来源代码，可加 contracts.json 的完整单据前缀"
+                      },
+                      {
+                        "keys": {
+                          "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?(?:I[XYZ]|UX|UT|KT|JF|(?:B[XYZ]|OC)-(?:R0|R1)-[待清])\\.0[12]",
+                          "source": "journal.json 凭证回执或 rules.md 第二节本批凭证，接点号和两位行号，可加 contracts.json 的完整单据前缀"
+                        },
+                        "values": "integer"
+                      }
+                    ]
+                  },
+                  "E": {
+                    "tuple": [
+                      "integer",
+                      {
+                        "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?Q[A-F]",
+                        "source": "rules.md 第二节，Q 加查询来源代码，可加 contracts.json 的完整单据前缀"
+                      },
+                      {
+                        "keys": {
+                          "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?(?:I[XYZ]|UX|UT|KT|JF|(?:B[XYZ]|OC)-(?:R0|R1)-[待清])\\.0[12]",
+                          "source": "journal.json 凭证回执或 rules.md 第二节本批凭证，接点号和两位行号，可加 contracts.json 的完整单据前缀"
+                        },
+                        "values": "integer"
+                      }
+                    ]
+                  },
+                  "F": {
+                    "tuple": [
+                      "integer",
+                      {
+                        "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?Q[A-F]",
+                        "source": "rules.md 第二节，Q 加查询来源代码，可加 contracts.json 的完整单据前缀"
+                      },
+                      {
+                        "keys": {
+                          "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?(?:I[XYZ]|UX|UT|KT|JF|(?:B[XYZ]|OC)-(?:R0|R1)-[待清])\\.0[12]",
+                          "source": "journal.json 凭证回执或 rules.md 第二节本批凭证，接点号和两位行号，可加 contracts.json 的完整单据前缀"
+                        },
+                        "values": "integer"
+                      }
+                    ]
+                  },
+                  "L": {
+                    "tuple": [
+                      "integer",
+                      {
+                        "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?L0",
+                        "source": "journal.json 期初单 L0，可加 contracts.json 的完整单据前缀"
+                      }
+                    ]
+                  },
+                  "Y": {
+                    "tuple": [
+                      "integer",
+                      {
+                        "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?GL-(?:R0|R1)-[待清]",
+                        "source": "rules.md 第二节，GL 加本批后缀，可加 contracts.json 的完整单据前缀"
+                      }
+                    ]
+                  },
+                  "差额": "integer",
+                  "推算": "integer",
+                  "相符": "boolean"
+                }
+              },
+              "复核": {
+                "list": {
+                  "enum": [
+                    "A",
+                    "B",
+                    "C",
+                    "D"
+                  ]
+                }
+              },
+              "核准": {
+                "keys": {
+                  "enum": [
+                    "X",
+                    "Y",
+                    "Z"
+                  ]
+                },
+                "values": {
+                  "tuple": [
+                    {
+                      "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?AP[XYZ]-(?:R0|R1)-[待清]",
+                      "source": "rules.md 第二节，核准单 AP 加项目号和本批后缀，可加 contracts.json 的完整单据前缀"
+                    },
+                    "integer",
+                    {
+                      "oneOf": [
+                        {
+                          "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?(?:I[XYZ]|UX|UT|KT|JF|(?:B[XYZ]|OC)-(?:R0|R1)-[待清])\\.0[12]",
+                          "source": "journal.json 凭证回执或 rules.md 第二节本批凭证，接点号和两位行号，可加 contracts.json 的完整单据前缀"
+                        },
+                        "null"
+                      ]
+                    },
+                    {
+                      "oneOf": [
+                        {
+                          "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?(?:I[XYZ]|UX|UT|KT|JF|(?:B[XYZ]|OC)-(?:R0|R1)-[待清])\\.0[12]",
+                          "source": "journal.json 凭证回执或 rules.md 第二节本批凭证，接点号和两位行号，可加 contracts.json 的完整单据前缀"
+                        },
+                        "null"
+                      ]
+                    }
+                  ]
+                }
+              },
+              "费用": {
+                "object": {
+                  "净值": "integer",
+                  "净损益": "integer",
+                  "包内费用": "integer",
+                  "取数": "integer",
+                  "清单": {
+                    "keys": {
+                      "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?(?:I[XYZ]|UX|UT|KT|JF|(?:B[XYZ]|OC)-(?:R0|R1)-[待清])\\.0[12]",
+                      "source": "journal.json 凭证回执或 rules.md 第二节本批凭证，接点号和两位行号，可加 contracts.json 的完整单据前缀"
+                    },
+                    "values": "integer"
+                  },
+                  "签表": {
+                    "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?RF-(?:R0|R1)-[待清]",
+                    "source": "rules.md 第二节，RF 加本批后缀，可加 contracts.json 的完整单据前缀"
+                  },
+                  "警报": "boolean",
+                  "资料包": {
+                    "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?NAV-(?:R0|R1)-[待清]",
+                    "source": "rules.md 第二节，NAV 加本批后缀，可加 contracts.json 的完整单据前缀"
+                  }
+                }
+              },
+              "逐户": {
+                "keys": {
+                  "enum": [
+                    "A",
+                    "B",
+                    "C",
+                    "D"
+                  ]
+                },
+                "values": {
+                  "object": {
+                    "分摊": {
+                      "tuple": [
+                        "integer",
+                        "integer",
+                        "integer",
+                        "boolean"
+                      ]
+                    },
+                    "期末": {
+                      "tuple": [
+                        "integer",
+                        "integer",
+                        "integer",
+                        "boolean"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "择优": {
+      "object": {
+        "各户": {
+          "keys": {
+            "enum": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          },
+          "values": {
+            "tuple": [
+              {
+                "oneOf": [
+                  "integer",
+                  "null"
+                ]
+              },
+              {
+                "oneOf": [
+                  "integer",
+                  "null"
+                ]
+              }
+            ]
+          }
+        },
+        "合计": "integer",
+        "最坏": "integer"
+      }
+    },
+    "续办": {
+      "keys": {
+        "enum": [
+          "待",
+          "清"
+        ]
+      },
+      "values": {
+        "object": {
+          "实录": {
+            "object": {
+              "余点": "integer",
+              "占席": {
+                "keys": {
+                  "enum": [
+                    "P",
+                    "Q",
+                    "R"
+                  ]
+                },
+                "values": {
+                  "enum": [
+                    "A",
+                    "B",
+                    "C",
+                    "D"
+                  ]
+                }
+              },
+              "回执": {
+                "keys": {
+                  "pattern": "[\\s\\S]+",
+                  "source": "delivery.md 指令与实际记录，自编非空指令号，回执键原样照录"
+                },
+                "values": {
+                  "tuple": [
+                    {
+                      "enum": [
+                        "预约",
+                        "派件"
+                      ]
+                    },
+                    {
+                      "enum": [
+                        "P",
+                        "Q",
+                        "R"
+                      ]
+                    },
+                    {
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D"
+                      ]
+                    },
+                    "boolean",
+                    "integer",
+                    "integer",
+                    "integer",
+                    {
+                      "keys": {
+                        "enum": [
+                          "P",
+                          "Q",
+                          "R"
+                        ]
+                      },
+                      "values": {
+                        "enum": [
+                          "A",
+                          "B",
+                          "C",
+                          "D"
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              "基金": {
+                "pattern": "岩松一号",
+                "source": "contracts.json 基金原名"
+              },
+              "缺口": {
+                "list": {
+                  "enum": [
+                    "A",
+                    "B",
+                    "C",
+                    "D"
+                  ]
+                }
+              },
+              "锁定": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "A",
+                      "B",
+                      "C",
+                      "D"
+                    ]
+                  },
+                  "null"
+                ]
+              },
+              "首次": {
+                "oneOf": [
+                  {
+                    "pattern": "[\\s\\S]+",
+                    "source": "delivery.md 首次失守的非空指令号或“截止”"
+                  },
+                  "null"
+                ]
+              }
+            }
+          },
+          "指令": {
+            "list": {
+              "tuple": [
+                {
+                  "pattern": "[\\s\\S]+",
+                  "source": "delivery.md 指令与实际记录，自编非空指令号，回执键原样照录"
+                },
+                {
+                  "enum": [
+                    "预约",
+                    "派件"
+                  ]
+                },
+                {
+                  "enum": [
+                    "P",
+                    "Q",
+                    "R"
+                  ]
+                },
+                {
+                  "enum": [
+                    "A",
+                    "B",
+                    "C",
+                    "D"
+                  ]
+                }
+              ]
+            }
+          },
+          "正式": {
+            "object": {
+              "变动": {
+                "object": {
+                  "A": {
+                    "tuple": [
+                      "integer",
+                      {
+                        "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?Q[A-F]",
+                        "source": "rules.md 第二节，Q 加查询来源代码，可加 contracts.json 的完整单据前缀"
+                      },
+                      {
+                        "keys": {
+                          "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?(?:I[XYZ]|UX|UT|KT|JF|(?:B[XYZ]|OC)-(?:R0|R1)-[待清])\\.0[12]",
+                          "source": "journal.json 凭证回执或 rules.md 第二节本批凭证，接点号和两位行号，可加 contracts.json 的完整单据前缀"
+                        },
+                        "values": "integer"
+                      }
+                    ]
+                  },
+                  "B": {
+                    "tuple": [
+                      "integer",
+                      {
+                        "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?Q[A-F]",
+                        "source": "rules.md 第二节，Q 加查询来源代码，可加 contracts.json 的完整单据前缀"
+                      },
+                      {
+                        "keys": {
+                          "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?(?:I[XYZ]|UX|UT|KT|JF|(?:B[XYZ]|OC)-(?:R0|R1)-[待清])\\.0[12]",
+                          "source": "journal.json 凭证回执或 rules.md 第二节本批凭证，接点号和两位行号，可加 contracts.json 的完整单据前缀"
+                        },
+                        "values": "integer"
+                      }
+                    ]
+                  },
+                  "C": {
+                    "tuple": [
+                      "integer",
+                      {
+                        "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?Q[A-F]",
+                        "source": "rules.md 第二节，Q 加查询来源代码，可加 contracts.json 的完整单据前缀"
+                      },
+                      {
+                        "keys": {
+                          "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?(?:I[XYZ]|UX|UT|KT|JF|(?:B[XYZ]|OC)-(?:R0|R1)-[待清])\\.0[12]",
+                          "source": "journal.json 凭证回执或 rules.md 第二节本批凭证，接点号和两位行号，可加 contracts.json 的完整单据前缀"
+                        },
+                        "values": "integer"
+                      }
+                    ]
+                  },
+                  "D": {
+                    "tuple": [
+                      "integer",
+                      {
+                        "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?Q[A-F]",
+                        "source": "rules.md 第二节，Q 加查询来源代码，可加 contracts.json 的完整单据前缀"
+                      },
+                      {
+                        "keys": {
+                          "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?(?:I[XYZ]|UX|UT|KT|JF|(?:B[XYZ]|OC)-(?:R0|R1)-[待清])\\.0[12]",
+                          "source": "journal.json 凭证回执或 rules.md 第二节本批凭证，接点号和两位行号，可加 contracts.json 的完整单据前缀"
+                        },
+                        "values": "integer"
+                      }
+                    ]
+                  },
+                  "E": {
+                    "tuple": [
+                      "integer",
+                      {
+                        "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?Q[A-F]",
+                        "source": "rules.md 第二节，Q 加查询来源代码，可加 contracts.json 的完整单据前缀"
+                      },
+                      {
+                        "keys": {
+                          "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?(?:I[XYZ]|UX|UT|KT|JF|(?:B[XYZ]|OC)-(?:R0|R1)-[待清])\\.0[12]",
+                          "source": "journal.json 凭证回执或 rules.md 第二节本批凭证，接点号和两位行号，可加 contracts.json 的完整单据前缀"
+                        },
+                        "values": "integer"
+                      }
+                    ]
+                  },
+                  "F": {
+                    "tuple": [
+                      "integer",
+                      {
+                        "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?Q[A-F]",
+                        "source": "rules.md 第二节，Q 加查询来源代码，可加 contracts.json 的完整单据前缀"
+                      },
+                      {
+                        "keys": {
+                          "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?(?:I[XYZ]|UX|UT|KT|JF|(?:B[XYZ]|OC)-(?:R0|R1)-[待清])\\.0[12]",
+                          "source": "journal.json 凭证回执或 rules.md 第二节本批凭证，接点号和两位行号，可加 contracts.json 的完整单据前缀"
+                        },
+                        "values": "integer"
+                      }
+                    ]
+                  },
+                  "L": {
+                    "tuple": [
+                      "integer",
+                      {
+                        "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?L0",
+                        "source": "journal.json 期初单 L0，可加 contracts.json 的完整单据前缀"
+                      }
+                    ]
+                  },
+                  "Y": {
+                    "tuple": [
+                      "integer",
+                      {
+                        "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?GL-(?:R0|R1)-[待清]",
+                        "source": "rules.md 第二节，GL 加本批后缀，可加 contracts.json 的完整单据前缀"
+                      }
+                    ]
+                  },
+                  "差额": "integer",
+                  "推算": "integer",
+                  "相符": "boolean"
+                }
+              },
+              "复核": {
+                "list": {
+                  "enum": [
+                    "A",
+                    "B",
+                    "C",
+                    "D"
+                  ]
+                }
+              },
+              "异常": {
+                "keys": {
+                  "enum": [
+                    "A",
+                    "B",
+                    "C",
+                    "D"
+                  ]
+                },
+                "values": {
+                  "list": {
+                    "enum": [
+                      "期初",
+                      "实缴",
+                      "现金分配",
+                      "实物分配",
+                      "分摊",
+                      "业绩报酬",
+                      "期末",
+                      "认缴",
+                      "未缴",
+                      "可再催缴",
+                      "衔接"
+                    ]
+                  }
+                }
+              },
+              "核准": {
+                "keys": {
+                  "enum": [
+                    "X",
+                    "Y",
+                    "Z"
+                  ]
+                },
+                "values": {
+                  "tuple": [
+                    {
+                      "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?AP[XYZ]-(?:R0|R1)-[待清]",
+                      "source": "rules.md 第二节，核准单 AP 加项目号和本批后缀，可加 contracts.json 的完整单据前缀"
+                    },
+                    "integer",
+                    {
+                      "oneOf": [
+                        {
+                          "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?(?:I[XYZ]|UX|UT|KT|JF|(?:B[XYZ]|OC)-(?:R0|R1)-[待清])\\.0[12]",
+                          "source": "journal.json 凭证回执或 rules.md 第二节本批凭证，接点号和两位行号，可加 contracts.json 的完整单据前缀"
+                        },
+                        "null"
+                      ]
+                    },
+                    {
+                      "oneOf": [
+                        {
+                          "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?(?:I[XYZ]|UX|UT|KT|JF|(?:B[XYZ]|OC)-(?:R0|R1)-[待清])\\.0[12]",
+                          "source": "journal.json 凭证回执或 rules.md 第二节本批凭证，接点号和两位行号，可加 contracts.json 的完整单据前缀"
+                        },
+                        "null"
+                      ]
+                    }
+                  ]
+                }
+              },
+              "汇总": {
+                "object": {
+                  "复算": {
+                    "tuple": [
+                      "integer",
+                      "integer",
+                      "integer",
+                      "boolean"
+                    ]
+                  },
+                  "待发": {
+                    "tuple": [
+                      "integer",
+                      "integer",
+                      "integer",
+                      "boolean"
+                    ]
+                  }
+                }
+              },
+              "费用": {
+                "object": {
+                  "净值": "integer",
+                  "净损益": "integer",
+                  "包内费用": "integer",
+                  "取数": "integer",
+                  "清单": {
+                    "keys": {
+                      "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?(?:I[XYZ]|UX|UT|KT|JF|(?:B[XYZ]|OC)-(?:R0|R1)-[待清])\\.0[12]",
+                      "source": "journal.json 凭证回执或 rules.md 第二节本批凭证，接点号和两位行号，可加 contracts.json 的完整单据前缀"
+                    },
+                    "values": "integer"
+                  },
+                  "签表": {
+                    "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?RF-(?:R0|R1)-[待清]",
+                    "source": "rules.md 第二节，RF 加本批后缀，可加 contracts.json 的完整单据前缀"
+                  },
+                  "警报": "boolean",
+                  "资料包": {
+                    "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?NAV-(?:R0|R1)-[待清]",
+                    "source": "rules.md 第二节，NAV 加本批后缀，可加 contracts.json 的完整单据前缀"
+                  }
+                }
+              },
+              "逐户": {
+                "keys": {
+                  "enum": [
+                    "A",
+                    "B",
+                    "C",
+                    "D"
+                  ]
+                },
+                "values": {
+                  "object": {
+                    "业绩报酬": {
+                      "tuple": [
+                        "integer",
+                        "integer",
+                        "integer",
+                        "boolean"
+                      ]
+                    },
+                    "分摊": {
+                      "tuple": [
+                        "integer",
+                        "integer",
+                        "integer",
+                        "boolean"
+                      ]
+                    },
+                    "可再催缴": {
+                      "tuple": [
+                        "integer",
+                        "integer",
+                        "integer",
+                        "boolean"
+                      ]
+                    },
+                    "实物分配": {
+                      "tuple": [
+                        "integer",
+                        "integer",
+                        "integer",
+                        "boolean"
+                      ]
+                    },
+                    "实缴": {
+                      "tuple": [
+                        "integer",
+                        "integer",
+                        "integer",
+                        "boolean"
+                      ]
+                    },
+                    "期初": {
+                      "tuple": [
+                        "integer",
+                        "integer",
+                        "integer",
+                        "boolean"
+                      ]
+                    },
+                    "期末": {
+                      "tuple": [
+                        "integer",
+                        "integer",
+                        "integer",
+                        "boolean"
+                      ]
+                    },
+                    "未缴": {
+                      "tuple": [
+                        "integer",
+                        "integer",
+                        "integer",
+                        "boolean"
+                      ]
+                    },
+                    "现金分配": {
+                      "tuple": [
+                        "integer",
+                        "integer",
+                        "integer",
+                        "boolean"
+                      ]
+                    },
+                    "衔接": {
+                      "tuple": [
+                        "integer",
+                        "integer",
+                        "integer",
+                        "boolean"
+                      ]
+                    },
+                    "认缴": {
+                      "tuple": [
+                        "integer",
+                        "integer",
+                        "integer",
+                        "boolean"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "调整": "boolean"
+        }
+      }
+    },
+    "草稿": {
+      "keys": {
+        "enum": [
+          "X",
+          "Y",
+          "Z"
+        ]
+      },
+      "values": {
+        "tuple": [
+          {
+            "pattern": "[0-9]{4}",
+            "source": "contracts.json 费用科目或 rules.md 应付费用科目"
+          },
+          {
+            "pattern": "[0-9]{4}",
+            "source": "contracts.json 费用科目或 rules.md 应付费用科目"
+          },
+          "integer",
+          {
+            "pattern": "[0-9]{4}-[0-9]{2}-[0-9]{2}",
+            "source": "contracts.json 关账日"
+          },
+          {
+            "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?CT[XYZ]",
+            "source": "contracts.json 项目下的合同号，可加 contracts.json 的完整单据前缀"
+          },
+          {
+            "enum": [
+              "R0",
+              "R1"
+            ]
+          },
+          {
+            "oneOf": [
+              {
+                "pattern": "[0-9]{4}-[0-9]{2}-[0-9]{2}",
+                "source": "rules.md 第一节，关账日下月首日"
+              },
+              "null"
+            ]
+          }
+        ]
+      }
+    },
+    "计提": {
+      "keys": {
+        "enum": [
+          "X",
+          "Y",
+          "Z"
+        ]
+      },
+      "values": {
+        "tuple": [
+          {
+            "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?CT[XYZ]",
+            "source": "contracts.json 项目下的合同号，可加 contracts.json 的完整单据前缀"
+          },
+          {
+            "oneOf": [
+              {
+                "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?AC[XYZ]",
+                "source": "contracts.json 验收表键，可加 contracts.json 的完整单据前缀"
+              },
+              "null"
+            ]
+          },
+          {
+            "oneOf": [
+              {
+                "pattern": "(?:fnd\\-42/岩松一号/2026\\-05\\-31/)?ST[XYZ]",
+                "source": "contracts.json 暂停函表键，可加 contracts.json 的完整单据前缀"
+              },
+              "null"
+            ]
+          },
+          "integer",
+          "integer",
+          "integer",
+          "integer",
+          "integer",
+          "integer",
+          "integer",
+          "integer",
+          "integer"
+        ]
+      }
+    },
+    "预约": {
+      "list": {
+        "tuple": [
+          {
+            "pattern": "[\\s\\S]+",
+            "source": "delivery.md 指令与实际记录，自编非空指令号，回执键原样照录"
+          },
+          {
+            "enum": [
+              "预约",
+              "派件"
+            ]
+          },
+          {
+            "enum": [
+              "P",
+              "Q",
+              "R"
+            ]
+          },
+          {
+            "enum": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

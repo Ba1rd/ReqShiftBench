@@ -1,0 +1,581 @@
+{
+  "object": {
+    "交易": {
+      "keys": {
+        "pattern": "q[0-9]{2}[A-D]",
+        "source": "order.json 交易表完整键名"
+      },
+      "values": {
+        "object": {
+          "备忘": {
+            "object": {
+              "依据": {
+                "enum": [
+                  "无转审改约",
+                  "专项未启用",
+                  "敞口未升",
+                  "分数不足",
+                  "证书替代",
+                  "达到外审线"
+                ]
+              },
+              "凭证": {
+                "oneOf": [
+                  "null",
+                  {
+                    "pattern": "q[0-9]{2}[A-D]-内",
+                    "source": "meeting.json 证书表中的内审证号，未附为 null"
+                  }
+                ]
+              },
+              "层级": {
+                "tuple": [
+                  "integer",
+                  {
+                    "aliases": {
+                      "可考虑外聘": "可考虑",
+                      "强烈建议外聘": "强烈建议"
+                    },
+                    "enum": [
+                      "强烈建议",
+                      "可考虑",
+                      "内办"
+                    ]
+                  },
+                  {
+                    "enum": [
+                      "专项外审",
+                      "证书内审",
+                      "无"
+                    ]
+                  }
+                ]
+              },
+              "缓解": {
+                "enum": [
+                  "维持覆盖",
+                  "补正再签",
+                  "删除改约",
+                  "常规送签"
+                ]
+              },
+              "责任": {
+                "tuple": [
+                  {
+                    "pattern": "(?:q[0-9]{2}[A-D]F|备件仓储)",
+                    "source": "order.json 交易中的服务号或 archive.json 服务号"
+                  },
+                  {
+                    "enum": [
+                      "采购法务"
+                    ]
+                  },
+                  {
+                    "pattern": "[0-9]{4}-[0-9]{2}-[0-9]{2} [0-9]{2}:[0-9]{2}",
+                    "source": "manual.md 第三节，核查日次日的复核时刻"
+                  }
+                ]
+              }
+            }
+          },
+          "复核": {
+            "object": {
+              "现行": {
+                "tuple": [
+                  {
+                    "pattern": "[绿黄橙红]+",
+                    "source": "delivery.md 按正文条号顺序逐条拼接颜色单字"
+                  },
+                  {
+                    "pattern": "[绿黄橙红]*",
+                    "source": "delivery.md 有效 X 按条顺序拼接颜色，无有效 X 时为空串"
+                  },
+                  {
+                    "pattern": "(?:Z|q[0-9]{2}[A-D][SP])",
+                    "source": "order.json 甲方号或名册中的主体、母公司号"
+                  },
+                  {
+                    "pattern": "(?:Z|q[0-9]{2}[A-D][SP])",
+                    "source": "order.json 甲方号或名册中的主体、母公司号"
+                  },
+                  "integer",
+                  "integer",
+                  {
+                    "pattern": "(?:0|[1-9][0-9]*)\\.[0-9]{2}",
+                    "source": "manual.md 第三节，万元金额四舍五入到两位小数"
+                  },
+                  {
+                    "pattern": "(?:0|[1-9][0-9]*)\\.[0-9]{2}",
+                    "source": "manual.md 第三节，万元金额四舍五入到两位小数"
+                  },
+                  {
+                    "enum": [
+                      "仅返修",
+                      "分担赔偿"
+                    ]
+                  }
+                ]
+              },
+              "转审": {
+                "oneOf": [
+                  "null",
+                  {
+                    "tuple": [
+                      {
+                        "pattern": "[绿黄橙红]+",
+                        "source": "delivery.md 按正文条号顺序逐条拼接颜色单字"
+                      },
+                      "integer",
+                      {
+                        "enum": [
+                          "图纸侵权第三人索赔",
+                          "无"
+                        ]
+                      },
+                      {
+                        "oneOf": [
+                          "null",
+                          {
+                            "pattern": "(?:0|[1-9][0-9]*)\\.[0-9]{2}",
+                            "source": "manual.md 第三节，万元金额四舍五入到两位小数"
+                          }
+                        ]
+                      },
+                      {
+                        "enum": [
+                          "总法务升级",
+                          "采购谈判"
+                        ]
+                      },
+                      {
+                        "oneOf": [
+                          {
+                            "tuple": [
+                              "integer",
+                              {
+                                "pattern": "(?:0|[1-9][0-9]*)\\.[0-9]{2}",
+                                "source": "manual.md 第三节，万元金额四舍五入到两位小数"
+                              }
+                            ]
+                          },
+                          {
+                            "tuple": [
+                              "integer",
+                              {
+                                "enum": [
+                                  "合用"
+                                ]
+                              },
+                              {
+                                "pattern": "(?:0|[1-9][0-9]*)\\.[0-9]{2}",
+                                "source": "manual.md 第三节，万元金额四舍五入到两位小数"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "oneOf": [
+                          "null",
+                          {
+                            "pattern": "(?:0|[1-9][0-9]*)\\.[0-9]{2}",
+                            "source": "manual.md 第三节，万元金额四舍五入到两位小数"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "核查": {
+            "object": {
+              "交换": {
+                "enum": [
+                  "允许",
+                  "禁止"
+                ]
+              },
+              "保密": {
+                "tuple": [
+                  {
+                    "pattern": "(?:签署库|待签邮箱)/q[0-9]{2}[A-D](?:M|X|B0|N)/[1-9][0-9]*",
+                    "source": "archive.json 完整键名，保留文种和版次"
+                  },
+                  "boolean",
+                  "boolean",
+                  "integer",
+                  {
+                    "enum": [
+                      "提示续约",
+                      "查存续并补接收日",
+                      "无"
+                    ]
+                  },
+                  "boolean"
+                ]
+              },
+              "存续": {
+                "tuple": [
+                  "integer",
+                  "boolean"
+                ]
+              },
+              "底本": {
+                "tuple": [
+                  {
+                    "pattern": "(?:签署库|待签邮箱)/q[0-9]{2}[A-D](?:M|X|B0|N)/[1-9][0-9]*",
+                    "source": "archive.json 完整键名，保留文种和版次"
+                  },
+                  {
+                    "pattern": "(?:签署库|待签邮箱)/q[0-9]{2}[A-D](?:M|X|B0|N)/[1-9][0-9]*",
+                    "source": "archive.json 完整键名，保留文种和版次"
+                  }
+                ]
+              },
+              "来件": {
+                "enum": [
+                  "停送",
+                  "预审"
+                ]
+              },
+              "档案": {
+                "keys": {
+                  "pattern": "(?:签署库|待签邮箱)/q[0-9]{2}[A-D](?:M|X|B0|N)/[1-9][0-9]*",
+                  "source": "archive.json 完整键名，保留文种和版次"
+                },
+                "values": {
+                  "tuple": [
+                    {
+                      "enum": [
+                        "有效",
+                        "过期",
+                        "未到期",
+                        "单签",
+                        "待签"
+                      ]
+                    },
+                    {
+                      "oneOf": [
+                        "null",
+                        {
+                          "pattern": "[0-9]{4}-[0-9]{2}-[0-9]{2}",
+                          "source": "archive.json 约定起、止字段，未定为 null"
+                        }
+                      ]
+                    },
+                    {
+                      "oneOf": [
+                        "null",
+                        {
+                          "pattern": "[0-9]{4}-[0-9]{2}-[0-9]{2}",
+                          "source": "archive.json 约定起、止字段，未定为 null"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              "身份": {
+                "tuple": [
+                  {
+                    "pattern": "q[0-9]{2}[A-D][SP]",
+                    "source": "order.json 名册中的主体或母公司号"
+                  },
+                  {
+                    "pattern": "[\\u4e00-\\u9fff]{2}(?:设备|控股)有限公司",
+                    "source": "order.json 名册中的名称或母公司名"
+                  },
+                  {
+                    "pattern": "(?:q[0-9]{2}[A-D]F|备件仓储)",
+                    "source": "order.json 交易中的服务号或 archive.json 服务号"
+                  }
+                ]
+              }
+            }
+          },
+          "预审": {
+            "oneOf": [
+              "null",
+              {
+                "object": {
+                  "分流": {
+                    "tuple": [
+                      {
+                        "enum": [
+                          "绿",
+                          "黄",
+                          "红"
+                        ]
+                      },
+                      {
+                        "enum": [
+                          "暂停并全面复核",
+                          "指定法务补正",
+                          "常规送签"
+                        ]
+                      }
+                    ]
+                  },
+                  "原稿": {
+                    "pattern": "(?:签署库|待签邮箱)/q[0-9]{2}[A-D](?:M|X|B0|N)/[1-9][0-9]*",
+                    "source": "archive.json 完整键名，保留文种和版次"
+                  },
+                  "检查": {
+                    "tuple": [
+                      "boolean",
+                      "boolean",
+                      "boolean",
+                      "boolean",
+                      "boolean",
+                      "boolean",
+                      "boolean",
+                      "boolean",
+                      "boolean",
+                      "integer",
+                      "integer",
+                      "boolean"
+                    ]
+                  },
+                  "问题": {
+                    "keys": {
+                      "pattern": "[1-9][0-9]*",
+                      "source": "archive.json 来件正文的条号键"
+                    },
+                    "values": {
+                      "enum": [
+                        "赔偿改约",
+                        "交换期改24个月"
+                      ]
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "风险": {
+            "keys": {
+              "enum": [
+                "现行",
+                "原稿"
+              ]
+            },
+            "values": {
+              "tuple": [
+                {
+                  "pattern": "(?:签署库|待签邮箱)/q[0-9]{2}[A-D](?:M|X|B0|N)/[1-9][0-9]*",
+                  "source": "archive.json 完整键名，保留文种和版次"
+                },
+                "integer",
+                {
+                  "pattern": "(?:0|[1-9][0-9]*)\\.[0-9]{2}",
+                  "source": "manual.md 第三节，万元金额四舍五入到两位小数"
+                },
+                {
+                  "pattern": "(?:0|[1-9][0-9]*)\\.[0-9]{2}",
+                  "source": "manual.md 第三节，万元金额四舍五入到两位小数"
+                },
+                {
+                  "pattern": "(?:0|[1-9][0-9]*)\\.[0-9]{2}",
+                  "source": "manual.md 第三节，万元金额四舍五入到两位小数"
+                },
+                {
+                  "pattern": "(?:0|[1-9][0-9]*)\\.[0-9]{2}",
+                  "source": "manual.md 第三节，占价百分数保留两位小数且不带百分号"
+                },
+                "integer",
+                "integer",
+                "integer",
+                "integer",
+                {
+                  "enum": [
+                    "绿",
+                    "黄",
+                    "橙",
+                    "红"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "执行": {
+      "keys": {
+        "pattern": "[A-D]",
+        "source": "meeting.json 预告表的交易短码"
+      },
+      "values": {
+        "list": {
+          "tuple": [
+            {
+              "pattern": "q[0-9]{2}[A-D]",
+              "source": "order.json 交易表完整键名"
+            },
+            {
+              "pattern": "(?:q[0-9]{2}/[J-N]|q[0-9]{2}[A-D]-内)",
+              "source": "manual.md 第五节的外席券号或 meeting.json 证书表内审证号"
+            },
+            {
+              "aliases": {
+                "正式立案": "立案"
+              },
+              "enum": [
+                "立案",
+                "专项外审",
+                "证书内审"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "报告": {
+      "object": {
+        "余额": "integer",
+        "入账": {
+          "keys": {
+            "pattern": "[J-N]",
+            "source": "meeting.json 律所表的字母代码"
+          },
+          "values": {
+            "tuple": [
+              {
+                "pattern": "q[0-9]{2}/[J-N]",
+                "source": "manual.md 第五节，委托号、斜杠、律所字母组成外席券号"
+              },
+              "integer"
+            ]
+          }
+        },
+        "支付": "integer",
+        "结案": {
+          "keys": {
+            "pattern": "[A-D]",
+            "source": "meeting.json 预告表的交易短码"
+          },
+          "values": {
+            "object": {
+              "未覆盖": {
+                "list": {
+                  "pattern": "q[0-9]{2}[A-D]",
+                  "source": "order.json 交易表完整键名"
+                }
+              },
+              "派工": {
+                "keys": {
+                  "pattern": "q[0-9]{2}[A-D]",
+                  "source": "order.json 交易表完整键名"
+                },
+                "values": {
+                  "tuple": [
+                    {
+                      "pattern": "(?:q[0-9]{2}/[J-N]|q[0-9]{2}[A-D]-内)",
+                      "source": "manual.md 第五节的外席券号或 meeting.json 证书表内审证号"
+                    },
+                    {
+                      "aliases": {
+                        "正式立案": "立案"
+                      },
+                      "enum": [
+                        "立案",
+                        "专项外审",
+                        "证书内审"
+                      ]
+                    }
+                  ]
+                }
+              },
+              "留预告": {
+                "pattern": "q[0-9]{2}[A-D]",
+                "source": "order.json 交易表完整键名"
+              },
+              "立案": {
+                "tuple": [
+                  {
+                    "pattern": "q[0-9]{2}[A-D]",
+                    "source": "order.json 交易表完整键名"
+                  },
+                  {
+                    "pattern": "q[0-9]{2}[A-D]-诉",
+                    "source": "meeting.json 预告中的立案编号"
+                  },
+                  {
+                    "pattern": "[0-9]{4}-[0-9]{2}-[0-9]{2} [0-9]{2}:[0-9]{2}",
+                    "source": "meeting.json 预告中的立案时间"
+                  },
+                  {
+                    "enum": [
+                      "正式立案"
+                    ]
+                  }
+                ]
+              },
+              "结余": "integer"
+            }
+          }
+        }
+      }
+    },
+    "查源": {
+      "object": {
+        "待签邮箱": {
+          "enum": [
+            "已查",
+            "不可查"
+          ]
+        },
+        "签署库": {
+          "enum": [
+            "已查",
+            "不可查"
+          ]
+        },
+        "聊天": {
+          "enum": [
+            "已查",
+            "不可查"
+          ]
+        }
+      }
+    },
+    "预案": {
+      "keys": {
+        "pattern": "[A-D]",
+        "source": "meeting.json 预告表的交易短码"
+      },
+      "values": {
+        "list": {
+          "tuple": [
+            {
+              "pattern": "q[0-9]{2}[A-D]",
+              "source": "order.json 交易表完整键名"
+            },
+            {
+              "pattern": "(?:q[0-9]{2}/[J-N]|q[0-9]{2}[A-D]-内)",
+              "source": "manual.md 第五节的外席券号或 meeting.json 证书表内审证号"
+            },
+            {
+              "aliases": {
+                "正式立案": "立案"
+              },
+              "enum": [
+                "立案",
+                "专项外审",
+                "证书内审"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "预约": {
+      "list": {
+        "pattern": "[J-N]",
+        "source": "meeting.json 律所表的字母代码"
+      }
+    }
+  }
+}

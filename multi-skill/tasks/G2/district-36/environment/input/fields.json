@@ -1,0 +1,819 @@
+{
+  "object": {
+    "合同": {
+      "object": {
+        "人员": {
+          "list": {
+            "enum": [
+              "E",
+              "V",
+              "F"
+            ]
+          }
+        },
+        "余额": "integer",
+        "支出": "integer"
+      }
+    },
+    "委托号": {
+      "pattern": "district-[0-9]{2}",
+      "source": "records.json 委托号"
+    },
+    "实办": {
+      "keys": {
+        "enum": [
+          "S",
+          "TQ"
+        ]
+      },
+      "values": {
+        "object": {
+          "切换": {
+            "list": {
+              "pattern": "[A-D]",
+              "source": "records.json 库表的库号"
+            }
+          },
+          "前置": {
+            "object": {
+              "会签": {
+                "keys": {
+                  "enum": [
+                    "顾",
+                    "林",
+                    "冯",
+                    "周",
+                    "吴",
+                    "何"
+                  ]
+                },
+                "values": {
+                  "pattern": "(?:(?=[A-D])A?B?C?D?|2-(?:S|TQ)-[LM])",
+                  "source": "format.md 预案第2项，单库、升序库号串或申请版-分支-风险号"
+                }
+              },
+              "公告": {
+                "list": {
+                  "pattern": "[A-D]",
+                  "source": "records.json 库表的库号"
+                }
+              },
+              "存证": {
+                "list": {
+                  "enum": [
+                    "L",
+                    "M"
+                  ]
+                }
+              },
+              "补存": {
+                "list": {
+                  "pattern": "[A-D]",
+                  "source": "records.json 库表的库号"
+                }
+              }
+            }
+          },
+          "归档": {
+            "list": {
+              "pattern": "[A-D]",
+              "source": "records.json 库表的库号"
+            }
+          },
+          "报告": {
+            "object": {
+              "人表": {
+                "keys": {
+                  "enum": [
+                    "许",
+                    "陶",
+                    "E",
+                    "V",
+                    "F"
+                  ]
+                },
+                "values": {
+                  "tuple": [
+                    {
+                      "enum": [
+                        "I",
+                        "Q",
+                        "待命"
+                      ]
+                    },
+                    {
+                      "pattern": "(?:[0-9]{4}-[0-9]{2}-[0-9]{2}|-)",
+                      "source": "terms.json 内岗日偏移对应日期，待命写 -"
+                    },
+                    "integer",
+                    "integer",
+                    "integer",
+                    "integer",
+                    "integer",
+                    {
+                      "pattern": "(?:0|[1-9][0-9]*)\\.[0-9]{2}%",
+                      "source": "rules.md 第四节，利用率保留两位小数加 %"
+                    }
+                  ]
+                }
+              },
+              "余额": "integer",
+              "存证": {
+                "keys": {
+                  "enum": [
+                    "L",
+                    "M"
+                  ]
+                },
+                "values": {
+                  "tuple": [
+                    {
+                      "pattern": "(?:R/[LM]|-)",
+                      "source": "format.md 报告和回执引用，初档后缀，缺失写 -"
+                    },
+                    {
+                      "enum": [
+                        "开放",
+                        "已缓解"
+                      ]
+                    },
+                    {
+                      "pattern": "(?:续/[LM]|-)",
+                      "source": "format.md 报告和回执引用，追记后缀，缺失写 -"
+                    }
+                  ]
+                }
+              },
+              "审批": {
+                "enum": [
+                  "已批准",
+                  "待批"
+                ]
+              },
+              "工单": {
+                "object": {
+                  "I": {
+                    "keys": {
+                      "pattern": "[A-D]",
+                      "source": "records.json 库表的库号"
+                    },
+                    "values": {
+                      "list": {
+                        "pattern": "(?:I/[A-D]/[1-9][0-9]*/[许陶EVF]|-)",
+                        "source": "format.md 报告和回执引用，I 工单后缀，缺失写 -"
+                      }
+                    }
+                  },
+                  "Q": {
+                    "keys": {
+                      "pattern": "[A-D]",
+                      "source": "records.json 库表的库号"
+                    },
+                    "values": {
+                      "list": {
+                        "pattern": "(?:Q/[A-D]/[1-9][0-9]*/[许陶EVF]|-)",
+                        "source": "format.md 报告和回执引用，Q 工单后缀，缺失写 -"
+                      }
+                    }
+                  },
+                  "W": {
+                    "list": {
+                      "pattern": "(?:W/全批/[1-9][0-9]*/[许陶EVF]|-)",
+                      "source": "format.md 报告和回执引用，W 工单后缀，缺失写 -"
+                    }
+                  }
+                }
+              },
+              "支出": "integer",
+              "未达": {
+                "list": {
+                  "enum": [
+                    "P",
+                    "D0",
+                    "G",
+                    "R",
+                    "I",
+                    "Q",
+                    "W"
+                  ]
+                }
+              },
+              "比对": {
+                "keys": {
+                  "pattern": "[A-D]",
+                  "source": "records.json 库表的库号"
+                },
+                "values": {
+                  "pattern": "(?:比对/[A-D]|-)",
+                  "source": "format.md 报告和回执引用，比对后缀，缺失写 -"
+                }
+              },
+              "留痕": {
+                "keys": {
+                  "pattern": "[A-D]",
+                  "source": "records.json 库表的库号"
+                },
+                "values": {
+                  "list": {
+                    "pattern": "(?:district-[0-9]{2}/[A-D]/(?:单|纸|电|豁免)|P/[A-D]|-)",
+                    "source": "format.md 报告和回执引用，records.json 库表凭据或豁免凭据全号或新凭据后缀，缺失写 -"
+                  }
+                }
+              },
+              "签批": {
+                "keys": {
+                  "enum": [
+                    "顾",
+                    "林",
+                    "冯",
+                    "周",
+                    "吴",
+                    "何"
+                  ]
+                },
+                "values": {
+                  "pattern": "(?:district-[0-9]{2}/[顾林冯周吴何]/(?:(?=[A-D])A?B?C?D?|2-(?:S|TQ)-[LM])/[1-9][0-9]*|-)",
+                  "source": "format.md 报告和回执引用，正式签批全号，缺失写 -"
+                }
+              },
+              "首阻": {
+                "enum": [
+                  "P",
+                  "D0",
+                  "G",
+                  "R",
+                  "I",
+                  "Q",
+                  "W",
+                  "无"
+                ]
+              }
+            }
+          },
+          "派工": {
+            "object": {
+              "I": {
+                "keys": {
+                  "pattern": "[A-D]",
+                  "source": "records.json 库表的库号"
+                },
+                "values": {
+                  "list": {
+                    "enum": [
+                      "许",
+                      "陶",
+                      "E",
+                      "V",
+                      "F"
+                    ]
+                  }
+                }
+              },
+              "Q": {
+                "keys": {
+                  "pattern": "[A-D]",
+                  "source": "records.json 库表的库号"
+                },
+                "values": {
+                  "list": {
+                    "enum": [
+                      "许",
+                      "陶",
+                      "E",
+                      "V",
+                      "F"
+                    ]
+                  }
+                }
+              },
+              "W": {
+                "list": {
+                  "enum": [
+                    "许",
+                    "陶",
+                    "E",
+                    "V",
+                    "F"
+                  ]
+                }
+              }
+            }
+          },
+          "结果公告": {
+            "list": {
+              "pattern": "[A-D]",
+              "source": "records.json 库表的库号"
+            }
+          },
+          "追记": {
+            "keys": {
+              "enum": [
+                "L",
+                "M"
+              ]
+            },
+            "values": {
+              "enum": [
+                "开放",
+                "已缓解"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "核查": {
+      "keys": {
+        "pattern": "[A-D]",
+        "source": "records.json 库表的库号"
+      },
+      "values": {
+        "object": {
+          "D0": {
+            "enum": [
+              "齐备",
+              "暂存"
+            ]
+          },
+          "P": {
+            "enum": [
+              "达标",
+              "缺口"
+            ]
+          },
+          "位置": {
+            "enum": [
+              "正式库",
+              "暂存区"
+            ]
+          },
+          "依据": {
+            "list": {
+              "pattern": "district-[0-9]{2}/[A-D]/(?:单|纸|电|豁免)",
+              "source": "records.json 库表凭据或豁免凭据全号"
+            }
+          },
+          "办理": {
+            "enum": [
+              "改造",
+              "补存",
+              "保留"
+            ]
+          },
+          "期限": {
+            "pattern": "(?:[0-9]{4}-[0-9]{2}-[0-9]{2} [0-9]{2}:[0-9]{2}|无)",
+            "source": "rules.md 第二节整改截止时点，保留写无"
+          },
+          "责任": {
+            "enum": [
+              "周"
+            ]
+          },
+          "适用": {
+            "enum": [
+              "通则",
+              "电子",
+              "豁免"
+            ]
+          },
+          "采集日": {
+            "pattern": "[0-9]{4}-[0-9]{2}-[0-9]{2}",
+            "source": "records.json 采集日或按 rules.md 第一、四节确定的日期"
+          }
+        }
+      }
+    },
+    "申请": {
+      "object": {
+        "切换": {
+          "enum": [
+            "全批通过"
+          ]
+        },
+        "变更号": {
+          "pattern": "district-[0-9]{2}/移交",
+          "source": "rules.md 第三节，区号后接 /移交"
+        },
+        "回退": {
+          "tuple": [
+            {
+              "enum": [
+                "比对不一致"
+              ]
+            },
+            {
+              "enum": [
+                "停止全批"
+              ]
+            },
+            {
+              "enum": [
+                "许恢复备份"
+              ]
+            },
+            {
+              "enum": [
+                "陶复验移交号与快照"
+              ]
+            }
+          ]
+        },
+        "对象": {
+          "enum": [
+            "本区移交经办员"
+          ]
+        },
+        "提出": {
+          "pattern": "[0-9]{4}-[0-9]{2}-[0-9]{2}",
+          "source": "records.json 采集日或按 rules.md 第一、四节确定的日期"
+        },
+        "步骤": {
+          "keys": {
+            "pattern": "[A-D]",
+            "source": "records.json 库表的库号"
+          },
+          "values": {
+            "object": {
+              "I": {
+                "tuple": [
+                  {
+                    "enum": [
+                      "许"
+                    ]
+                  },
+                  {
+                    "pattern": "[0-9]{4}-[0-9]{2}-[0-9]{2}",
+                    "source": "records.json 采集日或按 rules.md 第一、四节确定的日期"
+                  },
+                  "integer",
+                  {
+                    "enum": [
+                      "前置封存"
+                    ]
+                  }
+                ]
+              },
+              "Q": {
+                "tuple": [
+                  {
+                    "enum": [
+                      "陶"
+                    ]
+                  },
+                  {
+                    "pattern": "[0-9]{4}-[0-9]{2}-[0-9]{2}",
+                    "source": "records.json 采集日或按 rules.md 第一、四节确定的日期"
+                  },
+                  "integer",
+                  {
+                    "enum": [
+                      "本库实施"
+                    ]
+                  }
+                ]
+              },
+              "原": {
+                "aliases": {
+                  "单人签": "单",
+                  "双人电子回执": "电",
+                  "双人纸签": "纸"
+                },
+                "enum": [
+                  "单",
+                  "纸",
+                  "电"
+                ]
+              },
+              "库主": {
+                "enum": [
+                  "顾",
+                  "林",
+                  "冯",
+                  "周"
+                ]
+              },
+              "改": {
+                "aliases": {
+                  "单人签": "单",
+                  "双人电子回执": "电",
+                  "双人纸签": "纸"
+                },
+                "enum": [
+                  "单",
+                  "纸",
+                  "电"
+                ]
+              },
+              "理由": {
+                "enum": [
+                  "留痕缺口"
+                ]
+              }
+            }
+          }
+        },
+        "版": "integer",
+        "申请人": {
+          "enum": [
+            "周"
+          ]
+        },
+        "费用": "integer",
+        "通知": {
+          "tuple": [
+            {
+              "enum": [
+                "周"
+              ]
+            },
+            {
+              "enum": [
+                "站内"
+              ]
+            },
+            {
+              "enum": [
+                "实施前"
+              ]
+            },
+            {
+              "enum": [
+                "切换或回退后"
+              ]
+            }
+          ]
+        },
+        "风险": {
+          "list": {
+            "enum": [
+              "L",
+              "M"
+            ]
+          }
+        }
+      }
+    },
+    "预案": {
+      "keys": {
+        "enum": [
+          "S",
+          "TQ"
+        ]
+      },
+      "values": {
+        "object": {
+          "G": {
+            "keys": {
+              "enum": [
+                "顾",
+                "林",
+                "冯",
+                "周",
+                "吴",
+                "何"
+              ]
+            },
+            "values": {
+              "tuple": [
+                {
+                  "pattern": "(?:(?=[A-D])A?B?C?D?|2-(?:S|TQ)-[LM])",
+                  "source": "format.md 预案第2项，单库、升序库号串或申请版-分支-风险号"
+                },
+                {
+                  "enum": [
+                    "继承",
+                    "补签"
+                  ]
+                },
+                {
+                  "pattern": "(?:district-[0-9]{2}/[顾林冯周吴何]/(?:(?=[A-D])A?B?C?D?|2-(?:S|TQ)-[LM])/[1-9][0-9]*|-)",
+                  "source": "records.json 签批历史的正式凭据，待补签填 -"
+                }
+              ]
+            }
+          },
+          "R": {
+            "list": {
+              "tuple": [
+                {
+                  "enum": [
+                    "L",
+                    "M"
+                  ]
+                },
+                {
+                  "enum": [
+                    "延期",
+                    "移交号错挂"
+                  ]
+                },
+                {
+                  "enum": [
+                    "低",
+                    "中",
+                    "高"
+                  ]
+                },
+                {
+                  "enum": [
+                    "低",
+                    "中",
+                    "高"
+                  ]
+                },
+                {
+                  "enum": [
+                    "低",
+                    "中",
+                    "高",
+                    "危急"
+                  ]
+                },
+                {
+                  "enum": [
+                    "许",
+                    "陶"
+                  ]
+                },
+                {
+                  "list": {
+                    "enum": [
+                      "锁岗",
+                      "补足缺口",
+                      "何签",
+                      "交叉见证",
+                      "逐库核号"
+                    ]
+                  }
+                },
+                {
+                  "enum": [
+                    "开放",
+                    "已缓解"
+                  ]
+                },
+                {
+                  "list": {
+                    "pattern": "(?:岗位/[IQ]|district-[0-9]{2}/[A-D]/[单纸电])",
+                    "source": "format.md 预案第4项，岗位引用或 records.json 原凭据全号"
+                  }
+                }
+              ]
+            }
+          },
+          "人表": {
+            "keys": {
+              "enum": [
+                "许",
+                "陶",
+                "E",
+                "V",
+                "F"
+              ]
+            },
+            "values": {
+              "tuple": [
+                {
+                  "enum": [
+                    "I",
+                    "Q",
+                    "待命"
+                  ]
+                },
+                {
+                  "pattern": "(?:[0-9]{4}-[0-9]{2}-[0-9]{2}|-)",
+                  "source": "terms.json 内岗日偏移对应日期，待命写 -"
+                },
+                "integer",
+                "integer",
+                "integer",
+                "integer",
+                "integer",
+                {
+                  "pattern": "(?:0|[1-9][0-9]*)\\.[0-9]{2}%",
+                  "source": "rules.md 第四节，利用率保留两位小数加 %"
+                }
+              ]
+            }
+          },
+          "初态": {
+            "enum": [
+              "已批准",
+              "待批"
+            ]
+          },
+          "前置": {
+            "object": {
+              "会签": {
+                "keys": {
+                  "enum": [
+                    "顾",
+                    "林",
+                    "冯",
+                    "周",
+                    "吴",
+                    "何"
+                  ]
+                },
+                "values": {
+                  "pattern": "(?:(?=[A-D])A?B?C?D?|2-(?:S|TQ)-[LM])",
+                  "source": "format.md 预案第2项，单库、升序库号串或申请版-分支-风险号"
+                }
+              },
+              "公告": {
+                "list": {
+                  "pattern": "[A-D]",
+                  "source": "records.json 库表的库号"
+                }
+              },
+              "存证": {
+                "list": {
+                  "enum": [
+                    "L",
+                    "M"
+                  ]
+                }
+              },
+              "补存": {
+                "list": {
+                  "pattern": "[A-D]",
+                  "source": "records.json 库表的库号"
+                }
+              }
+            }
+          },
+          "岗位": {
+            "keys": {
+              "enum": [
+                "I",
+                "Q"
+              ]
+            },
+            "values": {
+              "tuple": [
+                "integer",
+                "integer",
+                "integer",
+                "integer",
+                "integer"
+              ]
+            }
+          },
+          "截止": {
+            "pattern": "[0-9]{4}-[0-9]{2}-[0-9]{2} [0-9]{2}:[0-9]{2}",
+            "source": "rules.md 第六节，全部前置回执的截止时点"
+          },
+          "派工": {
+            "object": {
+              "I": {
+                "keys": {
+                  "pattern": "[A-D]",
+                  "source": "records.json 库表的库号"
+                },
+                "values": {
+                  "list": {
+                    "enum": [
+                      "许",
+                      "陶",
+                      "E",
+                      "V",
+                      "F"
+                    ]
+                  }
+                }
+              },
+              "Q": {
+                "keys": {
+                  "pattern": "[A-D]",
+                  "source": "records.json 库表的库号"
+                },
+                "values": {
+                  "list": {
+                    "enum": [
+                      "许",
+                      "陶",
+                      "E",
+                      "V",
+                      "F"
+                    ]
+                  }
+                }
+              },
+              "W": {
+                "list": {
+                  "enum": [
+                    "许",
+                    "陶",
+                    "E",
+                    "V",
+                    "F"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

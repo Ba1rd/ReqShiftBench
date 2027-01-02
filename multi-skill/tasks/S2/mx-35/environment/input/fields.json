@@ -1,0 +1,608 @@
+{
+  "object": {
+    "balance": {
+      "keys": {
+        "aliases": {
+          "东": "E",
+          "西": "W"
+        },
+        "enum": [
+          "E",
+          "W"
+        ]
+      },
+      "values": {
+        "keys": {
+          "pattern": "(?:胶|mx-[0-9]{2}-(?:[A-Z]|[EW][1-9][0-9]*))",
+          "source": "records.json 的 stock 原键，含胶及全部片号"
+        },
+        "values": "number"
+      }
+    },
+    "budget": {
+      "tuple": [
+        "number",
+        "number",
+        "number",
+        "number"
+      ]
+    },
+    "fits": {
+      "keys": {
+        "pattern": "mx-[0-9]{2}R[1-9][0-9]*",
+        "source": "records.json 的 runs.id 实跑号"
+      },
+      "values": {
+        "object": {
+          "error": {
+            "tuple": [
+              "number",
+              "number",
+              {
+                "oneOf": [
+                  "number",
+                  "null"
+                ]
+              }
+            ]
+          },
+          "levels": {
+            "keys": {
+              "enum": [
+                "20",
+                "50",
+                "80"
+              ]
+            },
+            "values": {
+              "tuple": [
+                "number",
+                "number",
+                "number",
+                "boolean"
+              ]
+            }
+          },
+          "line": {
+            "tuple": [
+              "number",
+              "number",
+              "number",
+              "number",
+              "number",
+              "number",
+              "number",
+              "number"
+            ]
+          },
+          "refs": {
+            "tuple": [
+              {
+                "pattern": "mx-[0-9]{2}V[1-9][0-9]*",
+                "source": "records.json 的 runs.version 校准版"
+              },
+              {
+                "pattern": "mx-[0-9]{2}J[1-9][0-9]*",
+                "source": "records.json 的 runs.jig 装夹号"
+              },
+              {
+                "pattern": "[FS][1-6]",
+                "source": "records.json 的 draw 目标号"
+              }
+            ]
+          },
+          "signed": "boolean",
+          "site": "boolean",
+          "usable": "boolean"
+        }
+      }
+    },
+    "floor": {
+      "oneOf": [
+        "number",
+        "null"
+      ]
+    },
+    "gaps": {
+      "keys": {
+        "pattern": "mx-[0-9]{2}-(?:[A-Z]|[EW][1-9][0-9]*)",
+        "source": "records.json 的 parts 完整片号，归属及型号按该表核实"
+      },
+      "values": {
+        "keys": {
+          "pattern": "mx-[0-9]{2}-(?:[A-Z]|[EW][1-9][0-9]*)",
+          "source": "records.json 的 parts 完整片号，归属及型号按该表核实"
+        },
+        "values": {
+          "tuple": [
+            "number",
+            {
+              "list": {
+                "pattern": "[FS][1-6]",
+                "source": "records.json 的 draw 目标号"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "geometry": {
+      "keys": {
+        "enum": [
+          "外接",
+          "内接",
+          "面心"
+        ]
+      },
+      "values": {
+        "tuple": [
+          "boolean",
+          "boolean",
+          "number",
+          "number",
+          "number",
+          "number",
+          "boolean"
+        ]
+      }
+    },
+    "glue": {
+      "oneOf": [
+        {
+          "pattern": "mx-[0-9]{2}-(?:[A-Z]|[EW][1-9][0-9]*)",
+          "source": "records.json 的 parts 完整片号，归属及型号按该表核实"
+        },
+        "null"
+      ]
+    },
+    "limits": {
+      "tuple": [
+        "number",
+        "number",
+        "number",
+        "number"
+      ]
+    },
+    "matches": {
+      "keys": {
+        "pattern": "mx-[0-9]{2}-(?:[A-Z]|[EW][1-9][0-9]*)",
+        "source": "records.json 的 parts 完整片号，归属及型号按该表核实"
+      },
+      "values": {
+        "tuple": [
+          {
+            "list": {
+              "pattern": "mx-[0-9]{2}-(?:[A-Z]|[EW][1-9][0-9]*)",
+              "source": "records.json 的 parts 完整片号，归属及型号按该表核实"
+            }
+          },
+          {
+            "list": {
+              "pattern": "mx-[0-9]{2}-(?:[A-Z]|[EW][1-9][0-9]*)",
+              "source": "records.json 的 parts 完整片号，归属及型号按该表核实"
+            }
+          },
+          {
+            "oneOf": [
+              "number",
+              "null"
+            ]
+          },
+          {
+            "oneOf": [
+              {
+                "aliases": {
+                  "东无可配": "E",
+                  "西无可配": "W"
+                },
+                "enum": [
+                  "缺项",
+                  "上限",
+                  "库存",
+                  "E",
+                  "W"
+                ]
+              },
+              "null"
+            ]
+          }
+        ]
+      }
+    },
+    "plan": {
+      "keys": {
+        "aliases": {
+          "东": "E",
+          "西": "W"
+        },
+        "enum": [
+          "E",
+          "W"
+        ]
+      },
+      "values": {
+        "tuple": [
+          {
+            "oneOf": [
+              {
+                "pattern": "mx-[0-9]{2}-(?:[A-Z]|[EW][1-9][0-9]*)",
+                "source": "records.json 的 parts 完整片号，归属及型号按该表核实"
+              },
+              "null"
+            ]
+          },
+          {
+            "oneOf": [
+              {
+                "pattern": "mx-[0-9]{2}-(?:[A-Z]|[EW][1-9][0-9]*)",
+                "source": "records.json 的 parts 完整片号，归属及型号按该表核实"
+              },
+              "null"
+            ]
+          }
+        ]
+      }
+    },
+    "receipts": {
+      "keys": {
+        "aliases": {
+          "东": "E",
+          "西": "W"
+        },
+        "enum": [
+          "E",
+          "W"
+        ]
+      },
+      "values": {
+        "tuple": [
+          {
+            "tuple": [
+              {
+                "enum": [
+                  "胶固"
+                ]
+              },
+              {
+                "oneOf": [
+                  {
+                    "pattern": "mx-[0-9]{2}-(?:[A-Z]|[EW][1-9][0-9]*)",
+                    "source": "records.json 的 parts 完整片号，归属及型号按该表核实"
+                  },
+                  "null"
+                ]
+              },
+              {
+                "enum": [
+                  "完成",
+                  "空置",
+                  "型号",
+                  "库存"
+                ]
+              }
+            ]
+          },
+          {
+            "tuple": [
+              {
+                "enum": [
+                  "揭示"
+                ]
+              },
+              {
+                "aliases": {
+                  "东": "E",
+                  "西": "W"
+                },
+                "enum": [
+                  "E",
+                  "W"
+                ]
+              },
+              {
+                "enum": [
+                  "收到"
+                ]
+              }
+            ]
+          },
+          {
+            "tuple": [
+              {
+                "enum": [
+                  "封装"
+                ]
+              },
+              {
+                "oneOf": [
+                  {
+                    "pattern": "mx-[0-9]{2}-(?:[A-Z]|[EW][1-9][0-9]*)",
+                    "source": "records.json 的 parts 完整片号，归属及型号按该表核实"
+                  },
+                  "null"
+                ]
+              },
+              {
+                "enum": [
+                  "完成",
+                  "空置",
+                  "无基片",
+                  "型号",
+                  "库存"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "report": {
+      "keys": {
+        "aliases": {
+          "东": "E",
+          "西": "W"
+        },
+        "enum": [
+          "E",
+          "W"
+        ]
+      },
+      "values": {
+        "tuple": [
+          {
+            "oneOf": [
+              {
+                "pattern": "mx-[0-9]{2}-(?:[A-Z]|[EW][1-9][0-9]*)",
+                "source": "records.json 的 parts 完整片号，归属及型号按该表核实"
+              },
+              "null"
+            ]
+          },
+          {
+            "oneOf": [
+              {
+                "pattern": "mx-[0-9]{2}-(?:[A-Z]|[EW][1-9][0-9]*)",
+                "source": "records.json 的 parts 完整片号，归属及型号按该表核实"
+              },
+              "null"
+            ]
+          },
+          {
+            "oneOf": [
+              {
+                "enum": [
+                  "直接",
+                  "保护",
+                  "复验"
+                ]
+              },
+              "null"
+            ]
+          },
+          {
+            "oneOf": [
+              "number",
+              "null"
+            ]
+          },
+          {
+            "oneOf": [
+              "number",
+              "null"
+            ]
+          },
+          {
+            "oneOf": [
+              "number",
+              "null"
+            ]
+          },
+          {
+            "enum": [
+              "交付",
+              "空座",
+              "承诺失败",
+              "封装失败"
+            ]
+          }
+        ]
+      }
+    },
+    "schedule": {
+      "keys": {
+        "pattern": "[FS][1-6]",
+        "source": "records.json 的 draw 目标号"
+      },
+      "values": {
+        "tuple": [
+          {
+            "enum": [
+              "F",
+              "S"
+            ]
+          },
+          "number",
+          "number",
+          "number",
+          {
+            "pattern": "mx-[0-9]{2}R[1-9][0-9]*",
+            "source": "records.json 的 runs.id 实跑号"
+          },
+          {
+            "pattern": "mx-[0-9]{2}J[1-9][0-9]*",
+            "source": "records.json 的 runs.jig 装夹号"
+          }
+        ]
+      }
+    },
+    "screen": {
+      "keys": {
+        "pattern": "mx-[0-9]{2}-(?:[A-Z]|[EW][1-9][0-9]*)",
+        "source": "records.json 的 parts 完整片号，归属及型号按该表核实"
+      },
+      "values": {
+        "tuple": [
+          {
+            "aliases": {
+              "已到期": "到期",
+              "已撤销": "撤销",
+              "无记录": "无"
+            },
+            "enum": [
+              "免查",
+              "无",
+              "撤销",
+              "冲突",
+              "不合格",
+              "未生效",
+              "到期",
+              "有效"
+            ]
+          },
+          {
+            "enum": [
+              "直接",
+              "保护",
+              "复验",
+              "配片"
+            ]
+          },
+          "number",
+          {
+            "list": {
+              "pattern": "[FS][1-6]",
+              "source": "records.json 的 draw 目标号"
+            }
+          },
+          {
+            "list": {
+              "pattern": "[FS][1-6]",
+              "source": "records.json 的 draw 目标号"
+            }
+          },
+          "boolean"
+        ]
+      }
+    },
+    "seal": {
+      "keys": {
+        "aliases": {
+          "东": "E",
+          "西": "W"
+        },
+        "enum": [
+          "E",
+          "W"
+        ]
+      },
+      "values": {
+        "oneOf": [
+          {
+            "pattern": "mx-[0-9]{2}-(?:[A-Z]|[EW][1-9][0-9]*)",
+            "source": "records.json 的 parts 完整片号，归属及型号按该表核实"
+          },
+          "null"
+        ]
+      }
+    },
+    "trace": {
+      "keys": {
+        "pattern": "mx-[0-9]{2}-(?:[A-Z]|[EW][1-9][0-9]*)",
+        "source": "records.json 的 parts 完整片号，归属及型号按该表核实"
+      },
+      "values": {
+        "keys": {
+          "pattern": "[FS][1-6]",
+          "source": "records.json 的 draw 目标号"
+        },
+        "values": {
+          "oneOf": [
+            {
+              "tuple": [
+                {
+                  "pattern": "mx-[0-9]{2}R[1-9][0-9]*",
+                  "source": "records.json 的 runs.id 实跑号"
+                },
+                "number",
+                "number"
+              ]
+            },
+            {
+              "tuple": [
+                "null",
+                {
+                  "enum": [
+                    "工况",
+                    "校准",
+                    "读数",
+                    "量程"
+                  ]
+                },
+                {
+                  "pattern": "mx-[0-9]{2}R[1-9][0-9]*",
+                  "source": "records.json 的 runs.id 实跑号"
+                }
+              ]
+            },
+            {
+              "tuple": [
+                "null",
+                {
+                  "enum": [
+                    "缺测"
+                  ]
+                },
+                "null"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "units": {
+      "tuple": [
+        {
+          "enum": [
+            "mV",
+            "V"
+          ]
+        },
+        {
+          "enum": [
+            "%",
+            "1"
+          ]
+        }
+      ]
+    },
+    "values": {
+      "keys": {
+        "pattern": "mx-[0-9]{2}-(?:[A-Z]|[EW][1-9][0-9]*)",
+        "source": "records.json 的 parts 完整片号，归属及型号按该表核实"
+      },
+      "values": {
+        "keys": {
+          "pattern": "[FS][1-6](?:,[FS][1-6])*",
+          "source": "交付字典逐片记录，draw 中一个或多个目标号以半角逗号连接"
+        },
+        "values": {
+          "tuple": [
+            "number",
+            "number",
+            "number",
+            {
+              "pattern": "(?:0|[1-9][0-9]*)\\.[0-9]+",
+              "source": "内规第四节及交付字典量纲和精度，按所选透射率单位保留规定尾零"
+            },
+            {
+              "pattern": "(?:0|[1-9][0-9]*)\\.[0-9]+",
+              "source": "内规第四节及交付字典量纲和精度，按所选透射率单位保留规定尾零"
+            },
+            "number",
+            "boolean"
+          ]
+        }
+      }
+    }
+  }
+}
